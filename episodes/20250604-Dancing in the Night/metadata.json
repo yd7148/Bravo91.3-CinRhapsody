@@ -1,0 +1,197 @@
+{
+  "date": "20250604",
+  "theme": "Dancing in the Night",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28561",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28561",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250604星夜狂想曲-「Dancing in the Night」",
+    "program_line": "李欣芸 - 20250604星夜狂想曲-「Dancing in the Night」 06/04 星夜狂想曲「Dancing in the Night」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250604-Dancing in the Night"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。嗯，今天小週末，我們來聽一些比較有律動感、很輕鬆的舞曲好了。嗯，有一些是 City Pop，有一些是復古風的，也有現代風的。好，首先我們來聽聽這個日本的樂團，叫做 Billy Room。來自於日本東京，有六個人組成的樂團，他們的音樂一聽就覺得很開心，聽聽看。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Natural Sense",
+      "artist_zh": "",
+      "artist_en": "Billyrrom",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Once Upon a Night",
+      "artist_zh": "Billyrrom",
+      "artist_en": "",
+      "album_zh": "WiND",
+      "album_en": "",
+      "lyric_time": "10:01",
+      "lyrics_excerpt": "世界を傷つこうと笑い合ったね。Dancing in the night.Dancing in the night.Dancing in the night.Dancing in the night"
+    },
+    {
+      "n": 3,
+      "title": "Eclipse",
+      "artist_zh": "",
+      "artist_en": "Billyrrom",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Ring ring ring",
+      "artist_zh": "SURL",
+      "artist_en": "",
+      "album_zh": "XYRUP",
+      "album_en": "",
+      "lyric_time": "18:22",
+      "lyrics_excerpt": "Sure.Cause you're right.Dancing in the Night。No surprise.Trust is in the ground.Sometimes I wish I could lay on the grou…"
+    },
+    {
+      "n": 5,
+      "title": "Humming For Sunset",
+      "artist_zh": "",
+      "artist_en": "SURL",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Little by Little",
+      "artist_zh": "尼古拉斯·坎賈諾",
+      "artist_en": "Nicholas Cangiano",
+      "album_zh": "New Occasion",
+      "album_en": "New Occasion",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Everybody Loves the Loser",
+      "artist_zh": "尼古拉斯·坎賈諾",
+      "artist_en": "Nicholas Cangiano",
+      "album_zh": "Have You Heard?",
+      "album_en": "Have You Heard?",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Don’t Stop Till You Get Enough",
+      "artist_zh": "麥克・傑可森",
+      "artist_en": "Michael Jackson",
+      "album_zh": "Off the Wall",
+      "album_en": "Off the Wall",
+      "lyric_time": "31:05",
+      "lyrics_excerpt": "The force has got a lot of power.It makes me feel like.You make me feel like"
+    },
+    {
+      "n": 9,
+      "title": "Virtual Insanity",
+      "artist_zh": "傑米羅奎爾",
+      "artist_en": "Jamiroquai",
+      "album_zh": "Traveling Without Moving",
+      "album_en": "Traveling Without Moving",
+      "lyric_time": "37:52",
+      "lyrics_excerpt": "Dancing in the Night.We're magic spells"
+    },
+    {
+      "n": 10,
+      "title": "Canned Heat",
+      "artist_zh": "傑米羅奎爾",
+      "artist_en": "Jamiroquai",
+      "album_zh": "Synchronized",
+      "album_en": "Synchronized",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Falling",
+      "artist_zh": "傑米羅奎爾",
+      "artist_en": "Jamiroquai",
+      "album_zh": "Synchronized",
+      "album_en": "Synchronized",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 76.344,
+      "track": null,
+      "text": "Nature scenes.Dancing in the Night.Dancing in the night."
+    },
+    {
+      "start": 367.256,
+      "track": 1,
+      "text": "Dancing in the Night."
+    },
+    {
+      "start": 556.472,
+      "track": 1,
+      "text": "Eclipse."
+    },
+    {
+      "start": 601.272,
+      "track": 1,
+      "text": "世界を傷つこうと笑い合ったね。Dancing in the night.Dancing in the night.Dancing in the night.Dancing in the night."
+    },
+    {
+      "start": 1102.36,
+      "track": 3,
+      "text": "Sure.Cause you're right.Dancing in the Night。No surprise.Trust is in the ground.Sometimes I wish I could lay on the grou…"
+    },
+    {
+      "start": 1188.664,
+      "track": null,
+      "text": "Survive.Like I don't belong.Dancing in the night.Dancing in the night.It feels like yesterday.And trying to fit in.In th…"
+    },
+    {
+      "start": 1392.632,
+      "track": null,
+      "text": "Little by little."
+    },
+    {
+      "start": 1441.752,
+      "track": null,
+      "text": "In the shiny lights.I need to.I know.Dancing in the night.About me.Cry, see, but everything's coming. Everything's comin…"
+    },
+    {
+      "start": 1497.528,
+      "track": null,
+      "text": "Talk about it.I don't know.Like to be alone.Without it.Filling the whole, the whole world.Yes, I can touch my.My skin.Da…"
+    },
+    {
+      "start": 1865.56,
+      "track": 7,
+      "text": "The force has got a lot of power.It makes me feel like.You make me feel like."
+    },
+    {
+      "start": 2272.344,
+      "track": 8,
+      "text": "Dancing in the Night.We're magic spells."
+    },
+    {
+      "start": 2529.912,
+      "track": null,
+      "text": "再來聽一首 Can't Heat。"
+    }
+  ]
+}

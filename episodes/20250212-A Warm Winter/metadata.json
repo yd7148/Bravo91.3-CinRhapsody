@@ -1,0 +1,272 @@
+{
+  "date": "20250212",
+  "theme": "A Warm Winter",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28112",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28112",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250212星夜狂想曲-「A Warm Winter」",
+    "program_line": "李欣芸 - 20250212星夜狂想曲-「A Warm Winter」 02/12 星夜狂想曲「A Warm Winter」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250212-A Warm Winter"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，最近有沒有感覺到冬天？呃，上個禮拜開始我就覺得臺北都是充滿了寒流哈，好像冬天的衣服真的要拿出來了，那個圍巾啊、手套啊，終於派上用場了。呃，臺北的近郊也是非常的寒冷，像我住的淡水。呃，大家都常說啊，淡水的冬天是不是很冷啊？以前我都很嘴硬，都覺得還好吧。哦，就是躲在屋子裡面不會特別覺得。但是呢，今天覺得真的是這一個禮拜來哈，都被這個寒流所包圍。今天來做一集叫做 A Warm Winter，好，希望呢，呃，雖然說表定這個是二月，應該是春天了，但是呢，在臺灣好像二月還是有一點點的涼意。所以呢，我今天就來做一個反差。我們來聽一些這個節奏跟旋律都可以點亮心情的這種歌。好，我們首先來聽的呢，這個是我非常欣賞的巴西 nova 之父巴西的作曲家 Antonio Carlos Jobin。好，Jobin 的歌曲，我們來欣賞的是 One No Samba。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "One Note Samba",
+      "artist_zh": "安東尼奧·卡洛斯·裘賓、蓋兒·柯絲塔",
+      "artist_en": "Antonio Carlos Jobim、Gal Costa",
+      "album_zh": "里約再續情",
+      "album_en": "Rio Revisited",
+      "lyric_time": "02:53",
+      "lyrics_excerpt": "Is that this is something.A warm winter.A warm winter.A warm winter.A warm winter"
+    },
+    {
+      "n": 2,
+      "title": "Desafinado (Out of Tune)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "09:41",
+      "lyrics_excerpt": "Isa, my.Mas tive medo.Save me.Meu coração.Mais o amor sabe.A warm winter.A warm winter.Coração.A warm winter.Aqua de beb…"
+    },
+    {
+      "n": 3,
+      "title": "Agua De Beber",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Dindi",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Wave",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "18:54",
+      "lyrics_excerpt": "So close your eyes.For that's a lovely way to be.A warm winter.Was meant to see.Never to.Don't try to fight the rising s…"
+    },
+    {
+      "n": 6,
+      "title": "Chega De Saudade (No More Blues)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "27:37",
+      "lyrics_excerpt": "A warm winter.A warm winter.A warm winter.A warm winter.A warm winter"
+    },
+    {
+      "n": 7,
+      "title": "Aguas De Marco",
+      "artist_zh": "安東尼奧·卡洛斯·裘賓、伊利斯·里賈納",
+      "artist_en": "Antonio Carlos Jobim、Elis Regina",
+      "album_zh": "伊利斯",
+      "album_en": "Elis",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Les eaux de mars",
+      "artist_zh": "史黛西·肯特",
+      "artist_en": "Stacey Kent",
+      "album_zh": "聽見‧幸福",
+      "album_en": "Raconte-Moi",
+      "lyric_time": "34:05",
+      "lyrics_excerpt": "Je voudrais une seule.The don't tell it the day.Des photos de.Je voudrais de la lumière.Je veux changer d'atmosphère.A w…"
+    },
+    {
+      "n": 9,
+      "title": "Jardin D'Hiver",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Raconte-Moi",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "L'tang",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "La Venus Du Melo",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 173.24,
+      "track": 0,
+      "text": "Is that this is something.A warm winter.A warm winter.A warm winter.A warm winter."
+    },
+    {
+      "start": 359.736,
+      "track": 1,
+      "text": "You say I'm more.How much this hurts.Perfect beauty."
+    },
+    {
+      "start": 439.896,
+      "track": null,
+      "text": "Me, even though I'm lying.A warm winter.This is a warm winter."
+    },
+    {
+      "start": 494.36,
+      "track": null,
+      "text": "How much I love you.All that matters is the message that I bring."
+    },
+    {
+      "start": 581.496,
+      "track": 1,
+      "text": "Isa, my.Mas tive medo.Save me.Meu coração.Mais o amor sabe.A warm winter.A warm winter.Coração.A warm winter.Aqua de beb…"
+    },
+    {
+      "start": 813.688,
+      "track": null,
+      "text": "So.O tão grande ao céu.E bando de nuvens que passam ligeiras.Para onde elas vão?Ah, eu não sei.Não sei.E o vento que fal…"
+    },
+    {
+      "start": 968.216,
+      "track": null,
+      "text": "If I only had.A warm winter."
+    },
+    {
+      "start": 995.4159999999999,
+      "track": null,
+      "text": "Like a song of the wind.In the tree."
+    },
+    {
+      "start": 1016.76,
+      "track": null,
+      "text": "Each day.Yes, I do.Yes, I do.You go away.If you take me, we.Don't you know?And searching for you.Without.To my.Without.T…"
+    },
+    {
+      "start": 1134.264,
+      "track": 4,
+      "text": "So close your eyes.For that's a lovely way to be.A warm winter.Was meant to see.Never to.Don't try to fight the rising s…"
+    },
+    {
+      "start": 1229.112,
+      "track": null,
+      "text": "I saw you from.The time was half.When you rise that night.It was eternity.A warm winter.The way it saw its way to be.Jus…"
+    },
+    {
+      "start": 1618.744,
+      "track": 5,
+      "text": "A warm winter.A warm winter."
+    },
+    {
+      "start": 1657.08,
+      "track": 5,
+      "text": "A warm winter.A warm winter.A warm winter.A warm winter.A warm winter."
+    },
+    {
+      "start": 1697.4,
+      "track": 5,
+      "text": "A warm winter.Essa é vida.A warm winter."
+    },
+    {
+      "start": 1777.24,
+      "track": null,
+      "text": "Une pierre, un chemin qui chemigne, un reste de résigne. C'est un peu solitaire. C'est un éclat de verre. C'est la vie l…"
+    },
+    {
+      "start": 1905.496,
+      "track": null,
+      "text": "A warm winter.Joseph et c'est Jacques, un sapin qui attaque.Une taille au talon, un pas, une pierre. Chemin que je migne…"
+    },
+    {
+      "start": 2045.176,
+      "track": 7,
+      "text": "Je voudrais une seule.The don't tell it the day.Des photos de.Je voudrais de la lumière.Je veux changer d'atmosphère.A w…"
+    },
+    {
+      "start": 2121.976,
+      "track": null,
+      "text": "Je voudrais du frais d'astre.Go ahead.A Warm Winter.Je suis ouvert."
+    },
+    {
+      "start": 2315.448,
+      "track": null,
+      "text": "La lumière ruisselle.Derrière.Le rideau.Voix des cricell.Il va faire beau.Mais je m'en fous.Des choses de la rue.Y'a nos…"
+    },
+    {
+      "start": 2462.424,
+      "track": null,
+      "text": "These.Telephone.At each step.M'en faut pas.All the things that.Des rendez-vous que tu n'as pas pris.De tes mercredis qui…"
+    },
+    {
+      "start": 2513.624,
+      "track": null,
+      "text": "What.Que j'étais."
+    },
+    {
+      "start": 2563.8,
+      "track": null,
+      "text": "Au bord de l'étang.A warm winter.A Warm Winter.A warm winter.A warm winter.A warm winter.A warm winter.Le ciel.A warm wi…"
+    },
+    {
+      "start": 2883.48,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2899.864,
+      "track": null,
+      "text": "Ah, you know.A warm winter.Avec des yeux couleur d'automne.Des jours qui fondent.Le ventre creux.Qu'est-ce que tu veux? …"
+    },
+    {
+      "start": 3036.92,
+      "track": null,
+      "text": "A warm winter.A warm winter.Qui trouve la faille craque le premier.The new day.Vienna.See.If you.Que je te pren, que je …"
+    }
+  ]
+}

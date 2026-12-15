@@ -1,0 +1,227 @@
+{
+  "date": "20251224",
+  "theme": "Chill Christmas",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29326",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29326",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251224星夜狂想曲-「Chill Christmas」",
+    "program_line": "李欣芸 - 20251224星夜狂想曲-「Chill Christmas」 12/24 星夜狂想曲「Chill Christmas」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251224-Chill Christmas"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是星雲。哇，Christmas is coming！嗯，大家聖誕節的計劃是什麼呢？呃，如果是教友的話，像我自己是Christian，我就會希望哦，這個Christmas的時候可以在教會里面度過。嗯，跟大家一起唱詩歌啊，呃，比較有這個聖誕節的氣氛，而且呢，可以好好的禱告。因為像我這個懶人，我是沒有這個每一個禮拜去教會做禮拜，所以呢，特別會覺得Christmas的時候，嗯，應該走進教會。不曉得聽眾朋友怎麼度過你的聖誕節呢？今天我們來聽這些歌曲啊，呃，題材當然有關於聖誕節啊，或是這個愛。嗯，呃，聖誕節的時候，就是要把自己很多的關心、很多的愛送給你喜愛的人。我們首先來聽，嗯，兩首都這個的歌曲有一點短，所以我們一次聽兩首。This is what New Year feels like, and shine your light.",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "This is what new year feels like + Shine Your Light",
+      "artist_zh": "捷克、福雷斯特·弗蘭克",
+      "artist_en": "JVKE、Forrest Frank",
+      "album_zh": "這就是聖誕節的感覺",
+      "album_en": "This is what christmas feels like",
+      "lyric_time": "02:04",
+      "lyrics_excerpt": "Stars.Feel.It's fine.So kiss me like you miss me like I mean it.Love me like you're never gonna see me again. 'Cause I f…"
+    },
+    {
+      "n": 2,
+      "title": "Snow in California + Winter Things",
+      "artist_zh": "雅瑞安娜·格蘭德",
+      "artist_en": "Ariana Grande",
+      "album_zh": "Christmas Kisses》、《Christmas & Chill",
+      "album_en": "Christmas Kisses》、《Christmas & Chill",
+      "lyric_time": "08:22",
+      "lyrics_excerpt": "This.Ariana No.It's been a while, but I really need your help this year.Let me make this.Been kind of tough 'cause he's …"
+    },
+    {
+      "n": 3,
+      "title": "Christmas Valentine",
+      "artist_zh": "傑森·瑪耶茲、英格麗·麥可森",
+      "artist_en": "Jason Mraz、Ingrid Michaelson",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "15:18",
+      "lyrics_excerpt": "Always come.Brooklyn Bridge.It's quiet all around.Christmas tree.Did I remember?My favorite jacket on the snowflakes in …"
+    },
+    {
+      "n": 4,
+      "title": "Unlonely",
+      "artist_zh": "傑森·瑪耶茲",
+      "artist_en": "Jason Mraz",
+      "album_zh": "Know",
+      "album_en": "Know",
+      "lyric_time": "19:59",
+      "lyrics_excerpt": "I've been chasing summer around, searching for the sunshine, looking for a good time, following the good vibes, listenin…"
+    },
+    {
+      "n": 5,
+      "title": "Wishlist",
+      "artist_zh": "",
+      "artist_en": "flowerovlove",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Merry Christmas, Please Don’t Call",
+      "artist_zh": "",
+      "artist_en": "Bleachers",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "24:10",
+      "lyrics_excerpt": "Christmas.Chill Christmas"
+    },
+    {
+      "n": 7,
+      "title": "Don’t Worry",
+      "artist_zh": "詹姆斯·艾林、PREP",
+      "artist_en": "James Alyn、PREP",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "The Christmas Song",
+      "artist_zh": "奧莉維亞·迪恩",
+      "artist_en": "Olivia Dean",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "36:17",
+      "lyrics_excerpt": "It's not.On and on.Far.Jack Frost nipping at your nose.You take out.Is being sung by a choir.Dressed up like Eskimos.Eve…"
+    },
+    {
+      "n": 9,
+      "title": "canal Street",
+      "artist_zh": "sombr",
+      "artist_en": "",
+      "album_zh": "I Barely Know Her",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "We’re the Lucky Ones",
+      "artist_zh": "",
+      "artist_en": "The Marías",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "All My Love",
+      "artist_zh": "酷玩樂團",
+      "artist_en": "Coldplay",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 124.216,
+      "track": 0,
+      "text": "Stars.Feel.It's fine.So kiss me like you miss me like I mean it.Love me like you're never gonna see me again. 'Cause I f…"
+    },
+    {
+      "start": 163.064,
+      "track": 0,
+      "text": "I know.Chill Christmas."
+    },
+    {
+      "start": 187.032,
+      "track": 0,
+      "text": "Just kiss me like you miss me like you mean it.Love me like you're never gonna see me again.I feel like this is gonna be…"
+    },
+    {
+      "start": 334.808,
+      "track": null,
+      "text": "The light.Turn on the lights.Open up the blinds. Let the flowers bloom.The other night was like déjà vu.Chill Christmas.…"
+    },
+    {
+      "start": 502.968,
+      "track": 1,
+      "text": "This.Ariana No.It's been a while, but I really need your help this year.Let me make this.Been kind of tough 'cause he's …"
+    },
+    {
+      "start": 702.008,
+      "track": null,
+      "text": "I'm from.It's mid July under the sun. My jacket don't get no less. Don't have to know less.Not even a chance to rain.But…"
+    },
+    {
+      "start": 750.648,
+      "track": null,
+      "text": "Till the ice skating break downtown.A hundred degrees. Gotta get out.No chills, no snowman to build.Most of our friends …"
+    },
+    {
+      "start": 804.504,
+      "track": null,
+      "text": "Chill by the fireside.If not.Is less than.We can.Nothing.Turn in the heat.For me and my baby."
+    },
+    {
+      "start": 918.168,
+      "track": 2,
+      "text": "Always come.Brooklyn Bridge.It's quiet all around.Christmas tree.Did I remember?My favorite jacket on the snowflakes in …"
+    },
+    {
+      "start": 986.04,
+      "track": null,
+      "text": "Some are orange.Roses are in bloom, or nothing is at all."
+    },
+    {
+      "start": 1182.648,
+      "track": 3,
+      "text": "Don't you get."
+    },
+    {
+      "start": 1199.384,
+      "track": 3,
+      "text": "I've been chasing summer around, searching for the sunshine, looking for a good time, following the good vibes, listenin…"
+    },
+    {
+      "start": 1339.8,
+      "track": null,
+      "text": "And there's nobody with you, seeing movies by yourself. Let me be your someone else if you're spending time alone. If it…"
+    },
+    {
+      "start": 1450.744,
+      "track": 5,
+      "text": "Christmas.Chill Christmas."
+    },
+    {
+      "start": 2177.624,
+      "track": 7,
+      "text": "It's not.On and on.Far.Jack Frost nipping at your nose.You take out.Is being sung by a choir.Dressed up like Eskimos.Eve…"
+    },
+    {
+      "start": 2388.248,
+      "track": 7,
+      "text": "As I.Nile Street. I see the girls with the low-rise jeans.They do nothing.These are the streets where we used to be.As I…"
+    },
+    {
+      "start": 2962.072,
+      "track": null,
+      "text": "Been through sunshine. Been through snow.Chill Christmas.Others off the way.Been through high.Every corner of the sky.St…"
+    },
+    {
+      "start": 3047.064,
+      "track": null,
+      "text": "Die.Let me hold you if you.Cry.One two three."
+    }
+  ]
+}

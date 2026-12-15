@@ -1,0 +1,222 @@
+{
+  "date": "20260909",
+  "theme": "Yael Naïm",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30325",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30325",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260909星夜狂想曲-「Yael Naïm」",
+    "program_line": "李欣芸 - 20260909星夜狂想曲-「Yael Naïm」 09/09 星夜狂想曲「Yael Naïm」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260909-Yael Naïm"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。上次我們在節目當中，我介紹一個日劇《倒數第二次戀愛》，那因為很喜歡當中的這個插曲啊，然後我就去找很多的資料，發現呢這個亞楠，呃，這個來自於以色列的歌手，其實我以前就很喜歡他，我買過他兩張專輯，但沒有想到他的創作被遙遠的日本的編劇們哈製作人們發現了他的歌，而且放在日劇裡面，哎，也蠻適合的。我們今天就來好好的欣賞亞楠的歌曲，到底是為什麼他的歌曲這麼有魅力？哈，呃，從歐洲飄送到了日本、亞洲來呢？好，我們來欣賞他所帶第一首歌曲《Come Home》。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Come Home",
+      "artist_zh": "Yael Naïm",
+      "artist_en": "",
+      "album_zh": "She Was a Boy",
+      "album_en": "",
+      "lyric_time": "01:36",
+      "lyrics_excerpt": "I'm flying far away to.Free.Try hard to build myself.Please.It's hard.Did you expect?Oh"
+    },
+    {
+      "n": 2,
+      "title": "My Dreams",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "06:23",
+      "lyrics_excerpt": "For you.I know you do.And I've been locked inside.Help me understand.You said you want my head.But now"
+    },
+    {
+      "n": 3,
+      "title": "I Try Hard",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "11:12",
+      "lyrics_excerpt": "My.Stay.I try hard.Yael Naïm.Work.These are reasons why.Sacrifice and lies.The reason we come.The answer is to pray.What…"
+    },
+    {
+      "n": 4,
+      "title": "Solaire",
+      "artist_zh": "Yael Naïm",
+      "artist_en": "",
+      "album_zh": "Solaire",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Wow",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "20:38",
+      "lyrics_excerpt": "New jeans, we got a new car, gonna meet the future. Yeah, it's gonna wow. We got it homemade. We got a new say. We got a…"
+    },
+    {
+      "n": 6,
+      "title": "La fille pas cool",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Paris",
+      "artist_zh": "Yael Naïm",
+      "artist_en": "",
+      "album_zh": "Yael Naïm",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "New Soul",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "31:31",
+      "lyrics_excerpt": "I came.All this rain.Hoping I could learn a bit about how to give and take.But since I gave.Possible"
+    },
+    {
+      "n": 9,
+      "title": "Tell Her",
+      "artist_zh": "Yael Naïm",
+      "artist_en": "",
+      "album_zh": "Mon Bébé OST",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Water",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Moment",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 96.312,
+      "track": 0,
+      "text": "I'm flying far away to.Free.Try hard to build myself.Please.It's hard.Did you expect?Oh."
+    },
+    {
+      "start": 131.128,
+      "track": 0,
+      "text": "To differ."
+    },
+    {
+      "start": 303.448,
+      "track": null,
+      "text": "So it's only.It's hard to bear, and you ask if I."
+    },
+    {
+      "start": 383.704,
+      "track": 1,
+      "text": "For you.I know you do.And I've been locked inside.Help me understand.You said you want my head.But now."
+    },
+    {
+      "start": 672.6,
+      "track": 2,
+      "text": "My.Stay.I try hard.Yael Naïm.Work.These are reasons why.Sacrifice and lies.The reason we come.The answer is to pray.What…"
+    },
+    {
+      "start": 890.136,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1205.336,
+      "track": 4,
+      "text": "Oh my God."
+    },
+    {
+      "start": 1238.168,
+      "track": 4,
+      "text": "New jeans, we got a new car, gonna meet the future. Yeah, it's gonna wow. We got it homemade. We got a new say. We got a…"
+    },
+    {
+      "start": 1338.072,
+      "track": null,
+      "text": "Drink well, think well."
+    },
+    {
+      "start": 1424.024,
+      "track": null,
+      "text": "I'm not the girl who.Je suis pas la fille qui pose.Pas la vie qui fait rire.I don't want to say.Par la vie à l'amour.Jam…"
+    },
+    {
+      "start": 1505.496,
+      "track": null,
+      "text": "Brisez, mais pas trop.Says I'll take you home.A Sofia."
+    },
+    {
+      "start": 1679.064,
+      "track": null,
+      "text": "כי רק יצלחתי ו'אני.How.And good to love all.טוב ותחorus חור בים תורד קסומות מחושפות בלות ATI אני.And the tears, how they…"
+    },
+    {
+      "start": 1730.168,
+      "track": null,
+      "text": "The touch that I have, that I need, forces me. I'm.I'm not afraid to be myself.כל שחלולחש לי מרחוק אני מודגש כי אבוד אחר…"
+    },
+    {
+      "start": 1821.496,
+      "track": null,
+      "text": "Home.אף נחית וענ כפר אני מאושר מחלשל שועלתוחי."
+    },
+    {
+      "start": 1891.384,
+      "track": 7,
+      "text": "I came.All this rain.Hoping I could learn a bit about how to give and take.But since I gave.Possible."
+    },
+    {
+      "start": 2017.112,
+      "track": null,
+      "text": "Strange world, hoping I could learn a.How to give and take.Since I came here.And I'll.Finding myself making every possib…"
+    },
+    {
+      "start": 2152.568,
+      "track": null,
+      "text": "Yael Naïm.Let you.That you know.Be a."
+    }
+  ]
+}

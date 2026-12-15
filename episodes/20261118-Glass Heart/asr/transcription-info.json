@@ -1,0 +1,47 @@
+{
+  "file": "20261118星夜狂想曲-「Glass Heart」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2710.97,
+  "elapsed_sec": 82.11,
+  "rtf": 0.0303,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7537.0,
+      "delta_mb": 7423.0
+    }
+  },
+  "segments": 203,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 86,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 114,
+    "min_dur": 0.76,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2652.0
+    ]
+  },
+  "full_stats": {
+    "cues": 201,
+    "min_dur": 0.08,
+    "max_dur": 7.99,
+    "span": [
+      21.3,
+      2699.4
+    ]
+  },
+  "wall_sec": 95.5,
+  "generated_at": "2026-12-11 09:37:33"
+}

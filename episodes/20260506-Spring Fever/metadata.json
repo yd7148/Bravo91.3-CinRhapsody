@@ -1,0 +1,172 @@
+{
+  "date": "20260506",
+  "theme": "Spring Fever",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29852",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29852",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260506星夜狂想曲-「Spring Fever」",
+    "program_line": "李欣芸 - 20260506星夜狂想曲-「Spring Fever」 05/06 星夜狂想曲「Spring Fever」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260506-Spring Fever"
+  },
+  "summary": "現在收聽的是《星夜狂想曲》哇！最近有沒有覺得這個天氣春天的天氣好像就是人家說有點像後母，就是一下子晴天，一下子又變很冷哈。呃，一下子溫度上升，但是一下子又開始梅雨，呃，捉摸不定的這樣子的季節。好，嗯，我們來聽爵士樂。嗯，今天要準備的幾首曲子裡面也有春天哈，用春天這個季節來譜曲、來寫歌詞。好，呃，不曉得聽眾朋友喜不喜歡春天呢？其實我覺得以前的春天，我們感覺上好像背那個日曆都是二三四月吧，對吧？哈，好像二月慢慢的就遠離了冬天，然後呢，開始有很多的樹啊、植物啊，就開始發芽。可是我不知道這個我們以前背的這個二三四月到底是。這個中國大陸的季節還是臺灣的季節啊？哦，好像近幾年還是因為這個暖化的關係，我總覺得好像二月都還是冬天的感覺。好，然後反而是三四五月，好，我覺得才真的可以進入到這個春天的感覺。好，這只是我個人的感受啦。嗯，我們先來聽這首樂章 I Remember Clifford，由這個 Art Blakey 他的樂團 Jazz Mes…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "I Remember Clifford",
+      "artist_zh": "",
+      "artist_en": "Art Blakey’s Jazz Messengers",
+      "album_zh": "A Night Out with Verve",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "It’s Nice To Be With You",
+      "artist_zh": "吉姆·豪爾",
+      "artist_en": "Jim Hall",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "08:09",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 3,
+      "title": "It Might As Well Be Spring",
+      "artist_zh": "阿斯特魯德·吉爾貝托",
+      "artist_en": "Astrud Gilberto",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "13:23",
+      "lyrics_excerpt": "I'm as jumpy as a puppet on a string.I'd say that I had.Spring fever.But I know.In spring.I'm a starry-eyed and vaguely …"
+    },
+    {
+      "n": 4,
+      "title": "It Might As Well Be Spring",
+      "artist_zh": "史黛西·肯特",
+      "artist_en": "Stacey Kent",
+      "album_zh": "重拾真愛",
+      "album_en": "In Love Again",
+      "lyric_time": "18:07",
+      "lyrics_excerpt": "As restless as a willow.In a windstorm.I'm as jumpy as a puppet on a string.I'd say.That I have spring fever.But I know.…"
+    },
+    {
+      "n": 5,
+      "title": "It Might As Well Be Spring",
+      "artist_zh": "比爾・伊文斯",
+      "artist_en": "Bill Evans",
+      "album_zh": "月光",
+      "album_en": "Moon Beams",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Isn’t It Romantic",
+      "artist_zh": "班尼·卡特",
+      "artist_en": "Benny Carter",
+      "album_zh": "A Night Out with Verve",
+      "album_en": "A Night Out with Verve",
+      "lyric_time": "33:42",
+      "lyrics_excerpt": "Isn't it?Music in the.A dream that.Isn't it?Shadows rise.The oldest.Magic.Tree.Is above.While.All the world.Saying.For.T…"
+    },
+    {
+      "n": 7,
+      "title": "Isn’t It Romantic",
+      "artist_zh": "黛安娜·克瑞兒",
+      "artist_en": "Diana Krall",
+      "album_zh": "Turn Up The Quiet",
+      "album_en": "Turn Up The Quiet",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "But Beautful",
+      "artist_zh": "斯坦·蓋茨與比爾・伊文斯",
+      "artist_en": "Stan Getz & Bill Evans",
+      "album_zh": "A Night Out with Verve",
+      "album_en": "A Night Out with Verve",
+      "lyric_time": "39:28",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 9,
+      "title": "But Beautful",
+      "artist_zh": "娜塔莉·科爾",
+      "artist_en": "Natalie Cole",
+      "album_zh": "永駐心頭",
+      "album_en": "Still Unforgettable",
+      "lyric_time": "46:14",
+      "lyrics_excerpt": "And say what love.As it starts.In the mind, or.The heart.When I hear discussions on what love is.Everybody speaks.A diff…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 489.4,
+      "track": 1,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 803.896,
+      "track": 2,
+      "text": "I'm as jumpy as a puppet on a string.I'd say that I had.Spring fever.But I know.In spring.I'm a starry-eyed and vaguely …"
+    },
+    {
+      "start": 976.792,
+      "track": null,
+      "text": "Busy as a spider spinning daydreams.I'm as giddy as a baby.On a swing.Haven't seen a crocus or a rosebud.As well.It'll b…"
+    },
+    {
+      "start": 1087.672,
+      "track": 3,
+      "text": "As restless as a willow.In a windstorm.I'm as jumpy as a puppet on a string.I'd say.That I have spring fever.But I know.…"
+    },
+    {
+      "start": 1204.12,
+      "track": null,
+      "text": "Is where.Baby spring."
+    },
+    {
+      "start": 1310.776,
+      "track": null,
+      "text": "Broken.Or.A better."
+    },
+    {
+      "start": 2022.264,
+      "track": 5,
+      "text": "Isn't it?Music in the.A dream that.Isn't it?Shadows rise.The oldest.Magic.Tree.Is above.While.All the world.Saying.For.T…"
+    },
+    {
+      "start": 2368.248,
+      "track": 7,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2774.424,
+      "track": 8,
+      "text": "And say what love.As it starts.In the mind, or.The heart.When I hear discussions on what love is.Everybody speaks.A diff…"
+    },
+    {
+      "start": 2888.984,
+      "track": null,
+      "text": "It's gay.It's a problem."
+    },
+    {
+      "start": 2925.848,
+      "track": null,
+      "text": "If you."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "20251008",
+  "theme": "秋日低語",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29037",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29037",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251008星夜狂想曲-「秋日低語」",
+    "program_line": "李欣芸 - 20251008星夜狂想曲-「秋日低語」 10/08 星夜狂想曲「秋日低語」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251008-秋日低語"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，最近有沒有覺得天氣好像稍微涼爽一點？今年的夏天好熱，對不對？嗯，我們今天也來挑選一些歌曲呢，非常適合秋天來聆聽，然後比較慵懶一點，而且呢，可以讓自己慢慢的沉澱下來。首先為大家選播的，嗯，這個是爵士的經典曲哦，這個標準曲《Autumn Nocturne》。好，這個Samarra Joe呢，他就二十四歲耶，嗯，好厲害哦，就可以唱Jazz了。嗯，他的歌詞在唱說，跟對方呢相約在秋天相見，但是呢，另外一個人卻沒有出現。好，所以這個呢變成了一個秋天的記憶。我們來欣賞秋天的夜曲。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Autumn Nocturne",
+      "artist_zh": "薩瑪拉·喬伊",
+      "artist_en": "Samara Joy",
+      "album_zh": "Portrait",
+      "album_en": "Portrait",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Day By Day",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Pi Po Pa",
+      "artist_zh": "大橋三重唱",
+      "artist_en": "Ohashi Trio",
+      "album_zh": "MONO-POLY",
+      "album_en": "MONO-POLY",
+      "lyric_time": "11:29",
+      "lyrics_excerpt": "I can't let you go.Hear Music"
+    },
+    {
+      "n": 4,
+      "title": "りんごの木（蘋果樹）",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Ambient Slide",
+      "artist_zh": "Cigarettes After Sex",
+      "artist_en": "",
+      "album_zh": "X’s",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Hideaway",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "30:40",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 7,
+      "title": "Wind of Tomorrow",
+      "artist_zh": "落日飛車",
+      "artist_en": "Sunset Rollercoaster",
+      "album_zh": "Quit Quiety",
+      "album_en": "Quit Quiety",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Fading Out",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Echo of My Shadow",
+      "artist_zh": "歐若拉",
+      "artist_en": "Aurora",
+      "album_zh": "心靈變奏曲",
+      "album_en": "What Happened to the Heart?",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "The Conflict of the Mind",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 369.784,
+      "track": null,
+      "text": "My love seems to grow.There isn't any end to my devotion.By far, than in the ocean.Can all my dreams come true? So come …"
+    },
+    {
+      "start": 689.048,
+      "track": 2,
+      "text": "I can't let you go.Hear Music."
+    },
+    {
+      "start": 910.136,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 926.68,
+      "track": null,
+      "text": "小さな。Give me.해 taei koto.A red apple.Hala.내 곁으로 미나가라.I'll be waiting for you.When.In my old town.Yōzora miyagate.Shagayak…"
+    },
+    {
+      "start": 1840.248,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2374.872,
+      "track": null,
+      "text": "If I stay."
+    },
+    {
+      "start": 2642.008,
+      "track": null,
+      "text": "The."
+    }
+  ]
+}

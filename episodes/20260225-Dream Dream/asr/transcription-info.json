@@ -1,0 +1,49 @@
+{
+  "file": "20260225星夜狂想曲-「Dream Dream」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3043.85,
+  "elapsed_sec": 48.56,
+  "rtf": 0.016,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 122.0,
+      "peak_mb": 7657.0,
+      "delta_mb": 7535.0
+    }
+  },
+  "segments": 100,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 86,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 100: overlap"
+  ],
+  "host_stats": {
+    "cues": 92,
+    "min_dur": 0.76,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2728.1
+    ]
+  },
+  "full_stats": {
+    "cues": 100,
+    "min_dur": 0.38,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      3003.7
+    ]
+  },
+  "wall_sec": 62.2,
+  "generated_at": "2026-12-11 10:38:19"
+}

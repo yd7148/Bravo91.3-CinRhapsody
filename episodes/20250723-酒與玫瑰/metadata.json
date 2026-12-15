@@ -1,0 +1,202 @@
+{
+  "date": "20250723",
+  "theme": "酒與玫瑰",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28748",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28748",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250723星夜狂想曲-「酒與玫瑰」",
+    "program_line": "李欣芸 - 20250723星夜狂想曲-「酒與玫瑰」 07/23 星夜狂想曲「酒與玫瑰」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250723-酒與玫瑰"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。好久沒有聽 Oscar Peterson 的鋼琴了。這幾天呢，這一個禮拜，我這張 C D 唱片一直陪伴著我。哎，我發現我好像早上醒來放它，呃，或是中午午餐的時候，或是下午茶，甚至要睡前放這張唱片，怎麼都很適合啊。呃，到底是哪一張唱片？今天要介紹的這位，應該算是鋼琴路上，尤其是爵士音樂的偶像吧。嗯，Oscar Peterson，如果有彈這個爵士鋼琴的人，應該都會知道這個 Super Star 哈。呃，這位鋼琴家他的技術很好，但是呢，他又不是那種好像走炫技路線的。我常常覺得聽到他一連串的音群都是絕行雲流水，就覺得好佩服哦。怎麼可以把鋼琴彈的這麼順，這麼 smooth 哈？呃，我們今天來欣賞 Oscar Peterson 的琴聲。今天我要做一個對照，嗯，我做節目還蠻喜歡，就是我們先聽一個歌曲版，然後等一下呢再來聽一個爵士鋼琴版。那這個方式，呃，應該也可以先讓我們熟悉一下這首曲子的主旋律，因為有些這個…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Corcovado (Quiet Nights of Quiet Stars)",
+      "artist_zh": "Stan Getz & Joao Gilberto",
+      "artist_en": "",
+      "album_zh": "Getz/Gilberto",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Corcovado (Quiet Nights Of Quiet Stars)",
+      "artist_zh": "Oscar Peterson",
+      "artist_en": "",
+      "album_zh": "We Get Requests",
+      "album_en": "",
+      "lyric_time": "02:56",
+      "lyrics_excerpt": "Nights of bright stars.Quiet chords from my guitar.Floating on the silence that surrounds.Have such an quiet dream.Quiet…"
+    },
+    {
+      "n": 3,
+      "title": "The Days Of Wine And Roses",
+      "artist_zh": "Ella Fitzgerald 、Joe Pass",
+      "artist_en": "",
+      "album_zh": "Easy Living",
+      "album_en": "",
+      "lyric_time": "11:04",
+      "lyrics_excerpt": "And.Like.And run away.Lie.A child.Through the.A close.Do.A door marked Nevermore.That wasn't there before.Just.Sing.Feel…"
+    },
+    {
+      "n": 4,
+      "title": "The Days Of Wine And Roses",
+      "artist_zh": "Oscar Peterson",
+      "artist_en": "",
+      "album_zh": "We Get Requests",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "My One And Only Love",
+      "artist_zh": "Jamie Cullum",
+      "artist_en": "",
+      "album_zh": "Interlude",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "My One And Only Love",
+      "artist_zh": "Oscar Peterson",
+      "artist_en": "",
+      "album_zh": "We Get Requests",
+      "album_en": "",
+      "lyric_time": "17:35",
+      "lyrics_excerpt": "The very thought of you makes my heart sing.Like an April breeze.On the wings.Of spring.And you appear.Splendor.My one a…"
+    },
+    {
+      "n": 7,
+      "title": "Have You Met Miss Jones?",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "32:43",
+      "lyrics_excerpt": "Que coisa mais linda, mais cheia de graça, ela menina que vem que passa.No doce balanço caminho.Moça do corpo dourado do…"
+    },
+    {
+      "n": 8,
+      "title": "Girl from Ipanema",
+      "artist_zh": "Stan Getz & Joao Gilberto",
+      "artist_en": "",
+      "album_zh": "Getz/Gilberto",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Girl from Ipanema",
+      "artist_zh": "Oscar Peterson",
+      "artist_en": "",
+      "album_zh": "We Get Requests",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "D & E",
+      "artist_zh": "Oscar Peterson",
+      "artist_en": "",
+      "album_zh": "We Get Requests",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "The Days Of Wine And Roses",
+      "artist_zh": "Henry Mancini",
+      "artist_en": "",
+      "album_zh": "Greatest Hits: The Best of Henry Mancini",
+      "album_en": "",
+      "lyric_time": "48:27",
+      "lyrics_excerpt": "Fill"
+    },
+    {
+      "n": 12,
+      "title": "The Days Of Wine And Roses",
+      "artist_zh": "Ann Sally",
+      "artist_en": "",
+      "album_zh": "Hallelujah",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 176.92000000000002,
+      "track": 1,
+      "text": "Nights of bright stars.Quiet chords from my guitar.Floating on the silence that surrounds.Have such an quiet dream.Quiet…"
+    },
+    {
+      "start": 401.624,
+      "track": null,
+      "text": "Scent of this world.Contra você eu conheci.Que é felicidade, meu amor."
+    },
+    {
+      "start": 450.2,
+      "track": 1,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 664.184,
+      "track": 2,
+      "text": "And.Like.And run away.Lie.A child.Through the.A close.Do.A door marked Nevermore.That wasn't there before.Just.Sing.Feel…"
+    },
+    {
+      "start": 747.544,
+      "track": null,
+      "text": "Like a sugar.Through the meadow.Close.Using.Adore my.That wasn't there before.Only night.This.Just.Just to.I'll sing.Fil…"
+    },
+    {
+      "start": 1055.608,
+      "track": 5,
+      "text": "The very thought of you makes my heart sing.Like an April breeze.On the wings.Of spring.And you appear.Splendor.My one a…"
+    },
+    {
+      "start": 1122.424,
+      "track": null,
+      "text": "Touch of your hand.Feels like heaven.That I.No.Blush on your cheek.I speak.A heart with such desire.Every kiss.Sends my …"
+    },
+    {
+      "start": 1226.296,
+      "track": null,
+      "text": "Is.That's my."
+    },
+    {
+      "start": 1963.864,
+      "track": 6,
+      "text": "Que coisa mais linda, mais cheia de graça, ela menina que vem que passa.No doce balanço caminho.Moça do corpo dourado do…"
+    },
+    {
+      "start": 2059.704,
+      "track": null,
+      "text": "When she passes each way."
+    },
+    {
+      "start": 2907.64,
+      "track": 10,
+      "text": "Fill."
+    }
+  ]
+}

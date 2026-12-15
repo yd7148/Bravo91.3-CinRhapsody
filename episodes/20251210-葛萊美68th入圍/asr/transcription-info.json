@@ -1,0 +1,47 @@
+{
+  "file": "20251210星夜狂想曲-「葛萊美68th入圍」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3145.99,
+  "elapsed_sec": 62.18,
+  "rtf": 0.0198,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7659.0,
+      "delta_mb": 7534.0
+    }
+  },
+  "segments": 162,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 84,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 111,
+    "min_dur": 0.57,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2944.2
+    ]
+  },
+  "full_stats": {
+    "cues": 160,
+    "min_dur": 0.16,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2944.2
+    ]
+  },
+  "wall_sec": 75.3,
+  "generated_at": "2026-12-11 10:57:14"
+}

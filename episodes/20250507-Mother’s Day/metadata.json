@@ -1,0 +1,222 @@
+{
+  "date": "20250507",
+  "theme": "Mother’s Day",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28458",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28458",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250507星夜狂想曲-「Mother’s Day」",
+    "program_line": "李欣芸 - 20250507星夜狂想曲-「Mother’s Day」 05/07 星夜狂想曲「Mother’s Day」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250507-Mother’s Day"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，這個 weekend 即將就是母親節了耶！大家呃有想好要送媽媽什麼禮物呢？呃，或是帶她出去走一走？我自己常用這招，因為我常常覺得禮物有什麼東西，其實什麼生日禮物啊都已經送過了。但是我覺得母親節我最想要的，呃，給媽媽也給自己的禮物，其實就是跟媽媽在一起。呃，不管是帶她出去玩，還是我們一起在家裡吃一頓飯，我覺得能夠成為媽媽的陪伴，應該就是最好的禮物吧。好，我們今天我準備了一些跟媽媽有關的歌曲哦。呃，其實有很多的創作人，應該都是承載著媽媽的愛所成長的。那所以當他們寫歌的時候，哎，也多多少少有用媽媽這個主題來寫歌哦。好，我們首先先來聽聽 Michael Blake 所帶來的 Mother。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Mother",
+      "artist_zh": "麥可・布雷",
+      "artist_en": "Michael Buble",
+      "album_zh": "higher",
+      "album_en": "higher",
+      "lyric_time": "01:48",
+      "lyrics_excerpt": "You never took some time. You never needed praise.You would work your hands to the bone.You would work your hands to the…"
+    },
+    {
+      "n": 2,
+      "title": "A Mother’s Prayer",
+      "artist_zh": "席琳・狄翁",
+      "artist_en": "Celine Dion",
+      "album_zh": "奇蹟",
+      "album_en": "Miracle",
+      "lyric_time": "06:56",
+      "lyrics_excerpt": "And watch her where she goes.To be.To let go.Every child"
+    },
+    {
+      "n": 3,
+      "title": "ALL MY LOVE",
+      "artist_zh": "酷玩樂團",
+      "artist_en": "Coldplay",
+      "album_zh": "月球漫遊",
+      "album_en": "Moon Music",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "When God Made You My Mother",
+      "artist_zh": "萊莉・羅斯",
+      "artist_en": "Riley Roth",
+      "album_zh": "當神讓你成為我母親",
+      "album_en": "When God Made You My Mother",
+      "lyric_time": "15:15",
+      "lyrics_excerpt": "Just a little time alone.But you let me be your little shadow.Following wherever you would go.Then I got.And you gave me…"
+    },
+    {
+      "n": 5,
+      "title": "Count On Me",
+      "artist_zh": "惠妮休斯頓、席絲·薇娜斯",
+      "artist_en": "Whitney Houston , CeCe Winans",
+      "album_zh": "Waiting to Exhale",
+      "album_en": "Waiting to Exhale",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Mom",
+      "artist_zh": "梅根·崔娜、凱莉·崔諾",
+      "artist_en": "Meghan Trainor ft. Kelli Trainor",
+      "album_zh": "Thank You",
+      "album_en": "Thank You",
+      "lyric_time": "29:24",
+      "lyrics_excerpt": "Now you.Your baby.Anything cold.And I know you.Think I"
+    },
+    {
+      "n": 7,
+      "title": "Mama's Song",
+      "artist_zh": "凱莉·安德伍",
+      "artist_en": "Carrie Underwood",
+      "album_zh": "夢想啟程",
+      "album_en": "Play On",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Your Mother Should Know",
+      "artist_zh": "披頭四",
+      "artist_en": "The Beatles",
+      "album_zh": "奇幻之旅",
+      "album_en": "Magical Mystery Tour",
+      "lyric_time": "33:24",
+      "lyrics_excerpt": "Was ahead.Before.My heart.So"
+    },
+    {
+      "n": 9,
+      "title": "In My Life",
+      "artist_zh": "披頭四",
+      "artist_en": "The Beatles",
+      "album_zh": "橡皮靈魂",
+      "album_en": "Rubber Soul",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Wind Beneath My Wings",
+      "artist_zh": "貝蒂·蜜勒",
+      "artist_en": "Bette Midler",
+      "album_zh": "情比姊妹身原聲帶",
+      "album_en": "Beaches (Original Soundtrack Recording)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "You Are Not Alone",
+      "artist_zh": "麥可・傑克森",
+      "artist_en": "Michael Jackson",
+      "album_zh": "他的歷史、昨日、今日、明日第一輯",
+      "album_en": "History - Past,Present & Future Book 1",
+      "lyric_time": "45:51",
+      "lyrics_excerpt": "Another day has gone"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 108.47200000000001,
+      "track": 0,
+      "text": "You never took some time. You never needed praise.You would work your hands to the bone.You would work your hands to the…"
+    },
+    {
+      "start": 416.824,
+      "track": 1,
+      "text": "And watch her where she goes.To be.To let go.Every child."
+    },
+    {
+      "start": 461.176,
+      "track": 1,
+      "text": "They swish."
+    },
+    {
+      "start": 523.32,
+      "track": null,
+      "text": "Each.My mind away."
+    },
+    {
+      "start": 554.872,
+      "track": null,
+      "text": "Oh."
+    },
+    {
+      "start": 626.136,
+      "track": null,
+      "text": "Through sunshine, been through snow.All the cars.The way.And through high.Every corner of the sky.And still we're holdin…"
+    },
+    {
+      "start": 701.016,
+      "track": null,
+      "text": "I die.Let me hold you if.One two three."
+    },
+    {
+      "start": 915.096,
+      "track": 3,
+      "text": "Just a little time alone.But you let me be your little shadow.Following wherever you would go.Then I got.And you gave me…"
+    },
+    {
+      "start": 977.752,
+      "track": null,
+      "text": "Was big.My sea.And you never ever try.I'm falling.You give me strength to stand back up.Could separate.Where I don't fee…"
+    },
+    {
+      "start": 1050.232,
+      "track": null,
+      "text": "Who's been"
+    },
+    {
+      "start": 1102.392,
+      "track": null,
+      "text": "Was be。"
+    },
+    {
+      "start": 1220.824,
+      "track": 3,
+      "text": "It's hard.Is it? It's.By you.Just."
+    },
+    {
+      "start": 1444.44,
+      "track": null,
+      "text": "Got a."
+    },
+    {
+      "start": 1764.056,
+      "track": 5,
+      "text": "Now you.Your baby.Anything cold.And I know you.Think I."
+    },
+    {
+      "start": 1823.736,
+      "track": null,
+      "text": "Don't you want?"
+    },
+    {
+      "start": 2004.696,
+      "track": 7,
+      "text": "Was ahead.Before.My heart.So."
+    },
+    {
+      "start": 2751.224,
+      "track": 10,
+      "text": "Another day has gone."
+    }
+  ]
+}

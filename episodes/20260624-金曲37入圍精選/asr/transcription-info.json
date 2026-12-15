@@ -1,0 +1,47 @@
+{
+  "file": "20260624星夜狂想曲-「金曲37入圍精選」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3120.12,
+  "elapsed_sec": 149.7,
+  "rtf": 0.048,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 7837.0,
+      "delta_mb": 4314.0
+    }
+  },
+  "segments": 339,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 83,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 298,
+    "min_dur": 0.08,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3048.3
+    ]
+  },
+  "full_stats": {
+    "cues": 320,
+    "min_dur": 0.08,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3059.6
+    ]
+  },
+  "wall_sec": 163.4,
+  "generated_at": "2026-12-11 10:08:42"
+}

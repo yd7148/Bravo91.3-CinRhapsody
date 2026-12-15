@@ -1,0 +1,152 @@
+{
+  "date": "20251022",
+  "theme": "海灘小屋",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29090",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29090",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251022星夜狂想曲-「海灘小屋」",
+    "program_line": "李欣芸 - 20251022星夜狂想曲-「海灘小屋」 10/22 星夜狂想曲「海灘小屋」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251022-海灘小屋"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。秋天的腳步來了，嗯，過了中秋節，大家會覺得天氣比較涼爽了嗎？嗯，呃，天氣微涼的季節，我非常喜歡聽一些比較夢幻的曲子。好，最近呢，又開始把這個 Beach House 啊，這個呃樂團的音樂拿出來聆聽，那就會發現說，嗯，其實我記得我在美國留學的時候吧，呃，我的同學們就時常跟我推薦他們聽的音樂，然後我會發現，哇，這種所謂的 Dream Pop 好，雖然是流行音樂，但是又不是那種主流派的，嗯，它時常會有很多另類樂團，他們很喜歡這種電吉他去演奏這個分解和絃，然後這個八分音符會讓你覺得，嗯，好像飄飄然。聽了這種 Dream Pop 的音樂，就好像坐上這個白雲哈，遨遊天空的感覺。不曉得，等一下我們一起來聽聽這種 Dreamy 的。嗯，夢幻的音樂，看看你們會不會有這種感覺？我們首先來聽的叫做《Space Song》。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Space Song",
+      "artist_zh": "海灘小屋",
+      "artist_en": "Beach House",
+      "album_zh": "Depression Cherry",
+      "album_en": "Depression Cherry",
+      "lyric_time": "50:44",
+      "lyrics_excerpt": "We'd be the.Love.How far?"
+    },
+    {
+      "n": 2,
+      "title": "Majorette",
+      "artist_zh": "海灘小屋",
+      "artist_en": "Beach House",
+      "album_zh": "Thank Your Lucky Stars",
+      "album_en": "Thank Your Lucky Stars",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "She's So Lovely",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "One Thing",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "The Traveller",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Elegy to the Void",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Myth",
+      "artist_zh": "海灘小屋",
+      "artist_en": "Beach House",
+      "album_zh": "Bloom",
+      "album_en": "Bloom",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Wild",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "The Hours",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Wishes",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "On the Sea",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 1535.416,
+      "track": 0,
+      "text": "Your sons and daughters."
+    },
+    {
+      "start": 2716.376,
+      "track": 0,
+      "text": "Is all."
+    },
+    {
+      "start": 3044.952,
+      "track": 0,
+      "text": "We'd be the.Love.How far?"
+    }
+  ]
+}

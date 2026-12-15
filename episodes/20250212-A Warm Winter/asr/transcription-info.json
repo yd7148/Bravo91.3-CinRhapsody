@@ -1,0 +1,49 @@
+{
+  "file": "20250212星夜狂想曲-「A Warm Winter」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3104.35,
+  "elapsed_sec": 150.7,
+  "rtf": 0.0485,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 7663.0,
+      "delta_mb": 4140.0
+    }
+  },
+  "segments": 474,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 88,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 239: overlap"
+  ],
+  "host_stats": {
+    "cues": 133,
+    "min_dur": 0.44,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2882.7
+    ]
+  },
+  "full_stats": {
+    "cues": 457,
+    "min_dur": 0.05,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3087.2
+    ]
+  },
+  "wall_sec": 163.8,
+  "generated_at": "2026-12-11 12:05:51"
+}

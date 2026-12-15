@@ -1,0 +1,207 @@
+{
+  "date": "20251210",
+  "theme": "葛萊美68th入圍",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29274",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29274",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251210星夜狂想曲-「葛萊美68th入圍」",
+    "program_line": "李欣芸 - 20251210星夜狂想曲-「葛萊美68th入圍」 12/10 星夜狂想曲「葛萊美68th入圍」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251210-葛萊美68th入圍"
+  },
+  "summary": "天文朋友晚安，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。嗯，前一陣子公佈了這個葛萊美獎的入圍名單。嗯，不曉得聽眾朋友有沒有跟我一樣啊？呃，每年其實我最期待的就是看這個，尤其是一二月的時候哈。呃，這個奧斯卡金像獎啊，還有這個葛萊美獎啊的頒獎典禮，都是在這個年初的時候。那嗯，經過了二零二五年，有哪些音樂是值得我們關注，或是有哪些歌曲，說不定我們呃從來沒聽過，哎，結果入圍了。我們來聽聽看。那今天我就收集了這個二零二六即將在二月一號的時候，在這個加州啊洛杉磯，他們每次都是在這個 stadium 體育館裡面會舉辦這個葛萊美獎的頒獎典禮。那我們今天先來聽聽這些入圍的歌曲，到時候看看是誰得獎。好，呃，今天第一首歌曲我要先來播 Lady Gaga，就是大家都熟知也很喜歡的女歌手，而且呢， Lady Gaga 她自己也創作，哈，嗯，我常常會覺得她是一個很有主見、很有主張，然後也很 tough 的女生，哈，就是她不會因為有一些小挫折啊或者是小挫敗啊…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Abracadabra",
+      "artist_zh": "女人卡卡",
+      "artist_en": "Lady GaGa",
+      "album_zh": "MAYHEM",
+      "album_en": "MAYHEM",
+      "lyric_time": "04:29",
+      "lyrics_excerpt": "Watch it burn"
+    },
+    {
+      "n": 2,
+      "title": "Golden",
+      "artist_zh": "HUNTR/X",
+      "artist_en": "HUNTR/X",
+      "album_zh": "Kpop Demon Hunters OST",
+      "album_en": "Kpop獵魔女團",
+      "lyric_time": "08:01",
+      "lyrics_excerpt": "I was a ghost. I was alone.Ha.Keep searching.In the throne, I didn't know.Believe"
+    },
+    {
+      "n": 3,
+      "title": "House Tour",
+      "artist_zh": "莎賓娜·卡本特",
+      "artist_en": "Sabrina Carpenter",
+      "album_zh": "Man’s Best Friend",
+      "album_en": "Man’s Best Friend",
+      "lyric_time": "12:01",
+      "lyrics_excerpt": "Conversation.Drives.Freshenerist.But if you have time, do you want the"
+    },
+    {
+      "n": 4,
+      "title": "Daises、Things You Do",
+      "artist_zh": "小賈斯汀",
+      "artist_en": "Justin Bieber",
+      "album_zh": "SWAG",
+      "album_en": "SWAG",
+      "lyric_time": "15:04",
+      "lyrics_excerpt": "Like, do you love me tonight?Head is spinning and it don't know when to stop.You said forever, babe. Did you mean it or …"
+    },
+    {
+      "n": 5,
+      "title": "Ordinary",
+      "artist_zh": "艾力克斯·華倫",
+      "artist_en": "Alex Warren",
+      "album_zh": "You’ll Be Alright, Kid",
+      "album_en": "You’ll Be Alright, Kid",
+      "lyric_time": "20:12",
+      "lyrics_excerpt": "They say the holy water's watered down, and this town's lost its faith. Our colors will fade eventually, so if our time …"
+    },
+    {
+      "n": 6,
+      "title": "No One Noticed",
+      "artist_zh": "The Marías",
+      "artist_en": "",
+      "album_zh": "Submarine",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Super Mario Praise Break",
+      "artist_zh": "The 8-bit Big Band",
+      "artist_en": "",
+      "album_zh": "Orchestrator Emulator",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Love you too",
+      "artist_zh": "萊迪西",
+      "artist_en": "Ledisi",
+      "album_zh": "The Crown",
+      "album_en": "The Crown",
+      "lyric_time": "33:11",
+      "lyrics_excerpt": "Sometimes we're going through.Please love me. I'll always love you.Always love"
+    },
+    {
+      "n": 9,
+      "title": "Lean on My Love",
+      "artist_zh": "喬恩·巴蒂斯特、安德拉·戴",
+      "artist_en": "Jon Batiste、Andra Day",
+      "album_zh": "Big Money",
+      "album_en": "Big Money",
+      "lyric_time": "36:22",
+      "lyrics_excerpt": "And they.Where you belong.How I know.Where did it go?Ever"
+    },
+    {
+      "n": 10,
+      "title": "Nice To Each Other",
+      "artist_zh": "奧莉維亞·迪恩",
+      "artist_en": "Olivia Dean",
+      "album_zh": "The Art of Loving",
+      "album_en": "The Art of Loving",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Ancient Light",
+      "artist_zh": "I’m With Her",
+      "artist_en": "",
+      "album_zh": "Wild and Clear and Blue",
+      "album_en": "",
+      "lyric_time": "44:15",
+      "lyrics_excerpt": "I'm gonna figure out what I.Making the way.And she's tugging the seat"
+    },
+    {
+      "n": 12,
+      "title": "Mirtazapine",
+      "artist_zh": "海莉·威廉斯",
+      "artist_en": "Hayley Williams",
+      "album_zh": "Ego Death At a Bachelorette Party",
+      "album_en": "Ego Death At a Bachelorette Party",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 269.24,
+      "track": 0,
+      "text": "Watch it burn."
+    },
+    {
+      "start": 481.496,
+      "track": 1,
+      "text": "I was a ghost. I was alone.Ha.Keep searching.In the throne, I didn't know.Believe."
+    },
+    {
+      "start": 574.36,
+      "track": null,
+      "text": "So they all see.Like I'm."
+    },
+    {
+      "start": 721.784,
+      "track": 2,
+      "text": "Conversation.Drives.Freshenerist.But if you have time, do you want the"
+    },
+    {
+      "start": 770.936,
+      "track": null,
+      "text": "Side."
+    },
+    {
+      "start": 904.312,
+      "track": 3,
+      "text": "Like, do you love me tonight?Head is spinning and it don't know when to stop.You said forever, babe. Did you mean it or …"
+    },
+    {
+      "start": 956.376,
+      "track": null,
+      "text": "Kisses like we catch 'em at night.Babe, I'm just.I'm shy."
+    },
+    {
+      "start": 1212.088,
+      "track": 4,
+      "text": "They say the holy water's watered down, and this town's lost its faith. Our colors will fade eventually, so if our time …"
+    },
+    {
+      "start": 1365.976,
+      "track": null,
+      "text": "Edge of you, night.Up in the clouds, are jealous knowing we found."
+    },
+    {
+      "start": 1991.608,
+      "track": 7,
+      "text": "Sometimes we're going through.Please love me. I'll always love you.Always love."
+    },
+    {
+      "start": 2182.84,
+      "track": 8,
+      "text": "And they.Where you belong.How I know.Where did it go?Ever."
+    },
+    {
+      "start": 2655.64,
+      "track": 10,
+      "text": "I'm gonna figure out what I.Making the way.And she's tugging the seat."
+    }
+  ]
+}

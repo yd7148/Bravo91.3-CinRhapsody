@@ -1,0 +1,227 @@
+{
+  "date": "20260729",
+  "theme": "日本戲劇配樂",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30131",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30131",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260729星夜狂想曲-「日本戲劇配樂」",
+    "program_line": "李欣芸 - 20260729星夜狂想曲-「日本戲劇配樂」 07/29 星夜狂想曲「日本戲劇配樂」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260729-日本戲劇配樂"
+  },
+  "summary": "聽眾朋友晚安，我是李欣芸，歡迎收聽今晚的星夜狂想曲。在我們狂想曲當中呢，呃，每一集其實我都希望能夠有一個主題。好，那今天呢，我想要播一些好聽的配樂。好，因為放暑假嘛，那我自己在家裡呢，有時候也會啊，想要晚上放鬆一下，來看看一些日劇啊，呃，看一些影集。哎，最近呢，就發現說這個風城兄弟，不曉得聽眾朋友有沒有人跟我一一樣在追這個大和劇呢？哎，其實大和劇我真的覺得日本人很厲害哈。哈，那其實風城這個題材，其實這些人物也不是第一次拍哈。不過呢，每一次不同的演員或者不同的導演，哇，不同的年代總是會覺得哦，好像又拍出一點新鮮的感覺。那最近在看風城兄弟的時候呢，就特別注意到他的配樂。哎，這個木村秀兵。好，木村拓哉的這個木村秀兵這一位作曲家呢，為《風塵》所做的音樂，哎，我覺得，呃，雖然是也是交響樂啊，但是呢，讓我覺得有很新鮮的感覺，因為呢，它除了這個 orchestra 的部分，它其實也加上吉他，然後也加上一些呃現代的，比如說鋼琴的音色，哎，可是並…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "豊臣兄弟！",
+      "artist_zh": "木村秀彬",
+      "artist_en": "Hideaki Kimura",
+      "album_zh": "大河劇豊臣兄弟！原聲帶 Vol. 1",
+      "album_en": "BROTHERS IN ARMS OST Vol. 1",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "天下一の御兄弟",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "尾張の国中村",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "万事円満じゃ！",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "風の記憶",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Grand Maison Tokyo - Main Theme",
+      "artist_zh": "木村秀彬",
+      "artist_en": "Hideaki Kimura",
+      "album_zh": "天才主廚餐廳 原聲帶",
+      "album_en": "Grand Maison Tokyo OST",
+      "lyric_time": "22:47",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 7,
+      "title": "Grand Maison Paris",
+      "artist_zh": "木村秀彬",
+      "artist_en": "Hideaki Kimura",
+      "album_zh": "型男主廚三星夢巴黎篇 原聲帶",
+      "album_en": "Grand Maison Paris OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "キヨのはなうた オープニングテーマ",
+      "artist_zh": "菅野洋子",
+      "artist_en": "Yoko Kanno",
+      "album_zh": "舞妓家的料理人 原聲帶",
+      "album_en": "The Makanai: Cooking for the Maiko House OST",
+      "lyric_time": "35:46",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 9,
+      "title": "見習いさん",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "紅",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "たつみ橋",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "夏の表紙",
+      "artist_zh": "菅野洋子",
+      "artist_en": "Yoko Kanno",
+      "album_zh": "海街日記原聲帶",
+      "album_en": "Our Little Sister OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "海街diary",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 14,
+      "title": "河鹿沢行き",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 15,
+      "title": "いもうと",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 16,
+      "title": "すずのテーマ~海へ",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 17,
+      "title": "桜トンネル",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 18,
+      "title": "エンドロール",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 674.36,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1367.288,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2146.136,
+      "track": 7,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2407.704,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

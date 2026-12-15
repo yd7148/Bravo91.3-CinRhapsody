@@ -1,0 +1,49 @@
+{
+  "file": "20260902星夜狂想曲-「倒數第二次戀愛」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3356.35,
+  "elapsed_sec": 86.74,
+  "rtf": 0.0258,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 8171.0,
+      "delta_mb": 8057.0
+    }
+  },
+  "segments": 231,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 82,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 112: overlap"
+  ],
+  "host_stats": {
+    "cues": 142,
+    "min_dur": 0.08,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3144.2
+    ]
+  },
+  "full_stats": {
+    "cues": 224,
+    "min_dur": 0.05,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3209.1
+    ]
+  },
+  "wall_sec": 100.3,
+  "generated_at": "2026-12-11 09:54:17"
+}

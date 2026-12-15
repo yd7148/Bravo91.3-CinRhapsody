@@ -1,0 +1,177 @@
+{
+  "date": "20260527",
+  "theme": "浪漫夜",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29908",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29908",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260527星夜狂想曲-「浪漫夜」",
+    "program_line": "李欣芸 - 20260527星夜狂想曲-「浪漫夜」 05/27 星夜狂想曲「浪漫夜」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260527-浪漫夜"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。啊，七點鐘大家在做什麼呢？有沒有在趕路回家的路上？有沒有肚子呃飢腸轆轆啊？今天為大家準備的音樂或許蠻適合這個晚上這個華燈初上的時候來聆聽。嗯，我常覺得七點八點這個時候，呃，有一些人也許在吃晚餐。嗯，說不定今天的音樂可以陪伴大家，會是一個呃很悠閒的感覺。嗯，我今天要來放爵士樂。好，說到這個 tenor saxophone 哈，呃， saxophone 最近因為我在大學裡教書，才發現說，哎，現在的學生音樂系是可以主修 saxophone 的。哦，這個倒是蠻嗯讓我驚訝的。以前我們感覺都是要學習這個小提琴啊、鋼琴啊，啊，就是這種古典樂器。但是呢， saxophone 其實現在呃，我覺得他可以演奏除了古典爵士還有很多跨界的作品。其實薩克斯風這個樂器哈，我覺得它的 range 這個領域其實是可以橫跨很多種風格的。嗯，好，那首先第一首曲子我要介紹的是 Once I Loved，這是當然是一個爵士的名曲…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Once I Loved [Amor Em Paz]",
+      "artist_zh": "Joe Henderson",
+      "artist_en": "",
+      "album_zh": "A Night Out with Verve",
+      "album_en": "",
+      "lyric_time": "08:52",
+      "lyrics_excerpt": "I'll never let you go.His love is the saddest thing.When it goes away"
+    },
+    {
+      "n": 2,
+      "title": "Once I Loved",
+      "artist_zh": "Astrud Gilberto",
+      "artist_en": "",
+      "album_zh": "The Astrud Gilberto Album",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Sarah Vaughan - Isn’t It A Pity",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "A Night Out with Verve",
+      "album_en": "",
+      "lyric_time": "12:56",
+      "lyrics_excerpt": "Isn't it?Cry.My.Island.And.And.A day"
+    },
+    {
+      "n": 4,
+      "title": "Bill Evans - My Foolish Heart",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Ella Fitzgerald - When A Woman Loves A Man",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "22:45",
+      "lyrics_excerpt": "Must.Doing well.Does she care?When a woman loves.Just string along.And then.Till a ship comes in.It's always that way.Wh…"
+    },
+    {
+      "n": 6,
+      "title": "This Can't Be Love",
+      "artist_zh": "Ella Fitzgerald",
+      "artist_en": "",
+      "album_zh": "Ella Fitzgerald Sings The Rodgers And Hart Song Book",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Geroge Searing - This Can't Be Love",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "A Night Out with Verve",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Chet Baker - You Go To My Head",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "37:01",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 9,
+      "title": "Tal Farlow - Autumn In New York",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "43:40",
+      "lyrics_excerpt": "(無歌詞文字)"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 155.608,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 489.336,
+      "track": 0,
+      "text": "After this love.But what.And let you say goodbye.Aha."
+    },
+    {
+      "start": 532.632,
+      "track": 0,
+      "text": "I'll never let you go.His love is the saddest thing.When it goes away."
+    },
+    {
+      "start": 584.344,
+      "track": null,
+      "text": "Cause love is the saddest thing.When it goes away.Because love is the saddest thing.When it goes away."
+    },
+    {
+      "start": 756.472,
+      "track": 2,
+      "text": "Wasting.I wish."
+    },
+    {
+      "start": 776.472,
+      "track": 2,
+      "text": "Isn't it?Cry.My.Island.And.And.A day."
+    },
+    {
+      "start": 834.296,
+      "track": null,
+      "text": "I never knew.Isn't it a pity?"
+    },
+    {
+      "start": 872.984,
+      "track": null,
+      "text": "Isn't it a pity?"
+    },
+    {
+      "start": 924.952,
+      "track": null,
+      "text": "Forget the past.It's an awful."
+    },
+    {
+      "start": 1365.944,
+      "track": 4,
+      "text": "Must.Doing well.Does she care?When a woman loves.Just string along.And then.Till a ship comes in.It's always that way.Wh…"
+    },
+    {
+      "start": 2221.144,
+      "track": 7,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2620.344,
+      "track": 8,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

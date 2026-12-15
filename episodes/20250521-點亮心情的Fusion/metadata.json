@@ -1,0 +1,96 @@
+{
+  "date": "20250521",
+  "theme": "點亮心情的Fusion",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28509",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28509",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250521星夜狂想曲-「點亮心情的Fusion」",
+    "program_line": "李欣芸 - 20250521星夜狂想曲-「點亮心情的Fusion」 05/21 星夜狂想曲「點亮心情的Fusion」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250521-點亮心情的Fusion"
+  },
+  "summary": "歡迎收聽今晚的星夜狂想曲。哇，這一陣子聽了蠻多的這個 fusion 音樂，好，就是這種融合樂。呃，當然我在上課的時候，因為現在在大學任教，有時候呢也想要放各式各樣的型別跟風格給同學們聽。那有一張專輯呢，是我一直以來都非常非常熱愛，而且呢，只要一放上他的音樂，這張專輯就會點亮我的心情，而且呢，會覺得非常的療癒，因為它就像是這個雨後的太陽一樣，非常的閃耀，然後又很明亮。嗯，我相信有很多聽眾應該也會喜歡這種型別的音樂，因為呢，好像聽到一首很輕快的歌曲，其實就像點亮了你的眼睛，然後就會讓心情整個好像開了一朵花一樣。這是誰呢？他的名字叫做 Chuck Magioni。好，呃，是來自於紐約的一個樂手，我們今天要介紹的是 Feel So Good 這張專輯。先來聆聽一點點，就是隻有兩分多鐘的 Theme From Side Street。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Theme from Side Street",
+      "artist_zh": "查克·曼焦恩",
+      "artist_en": "Chuck Mangione",
+      "album_zh": "感覺真好",
+      "album_en": "Feels So Good",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Feels So Good",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Maui-Waui",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Hide and Seek (Ready or Not Here I Come)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Bare Bones",
+      "artist_zh": "Bob James",
+      "artist_en": "",
+      "album_zh": "Grand Piano Canyon",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Restoration",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Last Dance",
+      "artist_zh": "查克·曼焦恩",
+      "artist_en": "Chuck Mangione",
+      "album_zh": "感覺真好",
+      "album_en": "Feels So Good",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": []
+}

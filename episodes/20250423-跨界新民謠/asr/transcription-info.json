@@ -1,0 +1,47 @@
+{
+  "file": "20250423星夜狂想曲-「跨界新民謠」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3183.02,
+  "elapsed_sec": 69.6,
+  "rtf": 0.0219,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 7679.0,
+      "delta_mb": 4156.0
+    }
+  },
+  "segments": 140,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 80,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 134,
+    "min_dur": 0.18,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2890.2
+    ]
+  },
+  "full_stats": {
+    "cues": 137,
+    "min_dur": 0.18,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2890.2
+    ]
+  },
+  "wall_sec": 82.7,
+  "generated_at": "2026-12-11 11:48:36"
+}

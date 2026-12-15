@@ -1,0 +1,232 @@
+{
+  "date": "20251126",
+  "theme": "浮舟吹影",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29221",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29221",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251126星夜狂想曲-「浮舟吹影」",
+    "program_line": "李欣芸 - 20251126星夜狂想曲-「浮舟吹影」 11/26 星夜狂想曲「浮舟吹影」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251126-浮舟吹影"
+  },
+  "summary": "星夜狂想曲，我是李欣芸。哇，這個禮拜六想要跟大家介紹一場音樂會，呃，這個非常難得的有一個跨界的演出在板橋。嗯，這個臺藝大，也就是大觀國際藝術節福州吹影這個節目。好，呃，為什麼我會一開頭就想要跟大家公佈這個音樂會的訊息呢？因為今天我要介紹的曲目有一些呢，就即將會在這個大觀藝術節當中演出的這些歌手跟曲目。好，所以呢，今天在音樂會之前，我們星夜狂想曲的聽眾，我們搶先聽，呃，即將會上場的呢，這個禮拜六下午兩點鐘在臺藝大這個表演廳，呃，即將會有我們的。露露黃露子英哇，她最近好紅哦，對不對？出了自己的這個新專輯，然後呢，這場音樂會就邀請到露露，因為呢，她也是這個臺藝大的學姐哦，哈，這個學姐要來呃回母校來唱歌，所以呢，當然學弟妹也要響應一下。如果有住在這個臺藝大附近的聽眾朋友哈，板橋地區的這些朋友，非常歡迎大家，呃，十一月二十九號這個星期六的下午兩點鐘，可以來到臺藝大的表演廳來聽聽露露的歌曲。好，我們首先就來介紹一下露露的新專輯《泡泡》。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "泡泡",
+      "artist_zh": "Lulu黃路梓茵",
+      "artist_en": "",
+      "album_zh": "日頭公園",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "真正有Sunny",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "無料的飯糰",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "台北行板",
+      "artist_zh": "李欣芸",
+      "artist_en": "",
+      "album_zh": "心情電影院",
+      "album_en": "",
+      "lyric_time": "03:27",
+      "lyrics_excerpt": "The end.It's a.Từ sao đến"
+    },
+    {
+      "n": 5,
+      "title": "十七歲",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "峇里島",
+      "artist_zh": "李英宏",
+      "artist_en": "",
+      "album_zh": "誰先愛上他的 電影原聲帶",
+      "album_en": "",
+      "lyric_time": "07:23",
+      "lyrics_excerpt": "I'm tired.They choose a"
+    },
+    {
+      "n": 7,
+      "title": "東方美人",
+      "artist_zh": "李英宏",
+      "artist_en": "",
+      "album_zh": "東方美人",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "台北直直撞",
+      "artist_zh": "李英宏",
+      "artist_en": "",
+      "album_zh": "台北直直撞",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "那天",
+      "artist_zh": "林頤原",
+      "artist_en": "",
+      "album_zh": "鼓仔燈",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "鼓仔燈",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 156.216,
+      "track": 3,
+      "text": "But."
+    },
+    {
+      "start": 185.656,
+      "track": 3,
+      "text": "Hippos are lending you."
+    },
+    {
+      "start": 207.0,
+      "track": 3,
+      "text": "The end.It's a.Từ sao đến."
+    },
+    {
+      "start": 401.848,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 417.368,
+      "track": 5,
+      "text": "Let's say."
+    },
+    {
+      "start": 443.576,
+      "track": 5,
+      "text": "I'm tired.They choose a."
+    },
+    {
+      "start": 510.744,
+      "track": null,
+      "text": "Ji madi kamu ini."
+    },
+    {
+      "start": 729.336,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 765.656,
+      "track": null,
+      "text": "Pole."
+    },
+    {
+      "start": 789.496,
+      "track": null,
+      "text": "That's."
+    },
+    {
+      "start": 2064.696,
+      "track": null,
+      "text": "Une envie de passer nuits et jours entiers à admirer ton sourire à tes côtés pour qu'une minute me paraisse l'éternité j…"
+    },
+    {
+      "start": 2111.608,
+      "track": null,
+      "text": "You."
+    },
+    {
+      "start": 2212.888,
+      "track": null,
+      "text": "What did long? What did long? What did long? What did long?With my moto.我家的方向就在 West West Shore。"
+    },
+    {
+      "start": 2259.064,
+      "track": null,
+      "text": "Yeah.Beat up.Tittilow.The long way.The long way.Still on.The long way.Dilong what?Love."
+    },
+    {
+      "start": 2463.192,
+      "track": null,
+      "text": "I see a girl.The.Can't you see me?I got to let go.Way."
+    },
+    {
+      "start": 2534.776,
+      "track": null,
+      "text": "Sing with me."
+    },
+    {
+      "start": 2689.976,
+      "track": null,
+      "text": "Sing."
+    },
+    {
+      "start": 2707.256,
+      "track": null,
+      "text": "The.Keep me.I don't care.This."
+    },
+    {
+      "start": 2814.232,
+      "track": null,
+      "text": "Go.In your love.So much.Dark."
+    },
+    {
+      "start": 2959.544,
+      "track": 5,
+      "text": "Hear Music."
+    },
+    {
+      "start": 3003.352,
+      "track": 5,
+      "text": "Gaga.I can't deny."
+    }
+  ]
+}

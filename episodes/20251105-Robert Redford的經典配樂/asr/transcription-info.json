@@ -1,0 +1,47 @@
+{
+  "file": "20251105星夜狂想曲-「Robert Redford的經典配樂」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3122.06,
+  "elapsed_sec": 69.41,
+  "rtf": 0.0222,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 7227.0,
+      "delta_mb": 3704.0
+    }
+  },
+  "segments": 173,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 94,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 124,
+    "min_dur": 0.84,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2849.5
+    ]
+  },
+  "full_stats": {
+    "cues": 165,
+    "min_dur": 0.12,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2944.9
+    ]
+  },
+  "wall_sec": 83.1,
+  "generated_at": "2026-12-11 11:04:40"
+}

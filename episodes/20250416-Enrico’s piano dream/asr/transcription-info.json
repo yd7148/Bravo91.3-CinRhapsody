@@ -1,0 +1,47 @@
+{
+  "file": "20250416星夜狂想曲-「Enrico’s piano dream」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3352.61,
+  "elapsed_sec": 69.58,
+  "rtf": 0.0208,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7671.0,
+      "delta_mb": 7557.0
+    }
+  },
+  "segments": 139,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 95,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 144,
+    "min_dur": 0.51,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      2941.7
+    ]
+  },
+  "full_stats": {
+    "cues": 134,
+    "min_dur": 0.68,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      2941.7
+    ]
+  },
+  "wall_sec": 83.0,
+  "generated_at": "2026-12-11 11:49:59"
+}

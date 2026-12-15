@@ -1,0 +1,187 @@
+{
+  "date": "20260715",
+  "theme": "五輪真弓",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30041",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30041",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260715星夜狂想曲-「五輪真弓」",
+    "program_line": "李欣芸 - 20260715星夜狂想曲-「五輪真弓」 07/15 星夜狂想曲「五輪真弓」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260715-五輪真弓"
+  },
+  "summary": "聽眾朋友晚安，我是李欣芸，歡迎收聽今晚的星夜狂想曲。哇，我們這個狂想曲呢，當然就是每一次節目當中我要端出不一樣的菜。我們今天又狂想到哪裡去了呢？呃，有時候我會播一些民謠，有時候播電子音樂，有時候播搖滾。呃，今天呢，我想要來介紹一位我自己非常欣賞的創作型女藝人哈。呃，說到這個歌手哈，我通常比較佩服的是singer songwriter，好，也就是呢自己寫歌、自己彈吉他、自己唱。哎，我覺得要能夠自彈自唱，真的是要有天分，不是每一個人都可以又寫又唱。呃，所以呢，今天要介紹的這個是來自於日本的artist五輪真弓。嗯，不曉得聽眾朋友有沒有聽過他的歌曲哈？呃，我一直以來從我少女時代吧，就非常欣賞他的這個詞曲創作。那我們今天來回味一下。好，上次有跟聽眾朋友分享說，我最近開始玩黑膠。有一次去日本旅行的時候，然後就陪我小侄子逛這個文具行，然後在蔦屋書店吧裡頭居然有一區是賣這個二手唱片的。哎，於是我就翻著翻著，然後看著這些黑膠，其實都維護的蠻好的…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "潮騒",
+      "artist_zh": "五輪真弓",
+      "artist_en": "",
+      "album_zh": "潮騒",
+      "album_en": "",
+      "lyric_time": "03:30",
+      "lyrics_excerpt": "After.If we listen to the stars.Yorubena sai.Imo koro.I'm tired.Oh, na.Hear Music.That's it.Come"
+    },
+    {
+      "n": 2,
+      "title": "時雨",
+      "artist_zh": "五輪真弓",
+      "artist_en": "",
+      "album_zh": "時の流れに",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "泣かないで",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "春ごころ",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "恋の遊戯",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "遠い汽笛",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "雨色のハイヒール",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "明日から",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "マスカレード・ショー",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "家路",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "時の流れに~鳥になれ~",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 210.808,
+      "track": 0,
+      "text": "After.If we listen to the stars.Yorubena sai.Imo koro.I'm tired.Oh, na.Hear Music.That's it.Come."
+    },
+    {
+      "start": 298.392,
+      "track": null,
+      "text": "After.Utsato.Iteki."
+    },
+    {
+      "start": 533.976,
+      "track": 0,
+      "text": "I'm gonna be your star.Be.Yeah."
+    },
+    {
+      "start": 740.312,
+      "track": null,
+      "text": "Don't cry.I'm."
+    },
+    {
+      "start": 1346.84,
+      "track": null,
+      "text": "My heart.The.Sakura ni rashite.Tengah hari sakit sunyi surat kata.But the.I wish.Koi seru on.Until."
+    },
+    {
+      "start": 1416.984,
+      "track": null,
+      "text": "Mazu akareru.Se ha tocará. Deja solo.ごめんね、私言い忘れたと。I'm in the dark.Now.I see an.Let's."
+    },
+    {
+      "start": 1468.696,
+      "track": null,
+      "text": "Tashi no koto wo.The."
+    },
+    {
+      "start": 2072.92,
+      "track": 0,
+      "text": "I'm the one.Anata wo.So no wakeo.Anata.So no, me.Kokoro mo."
+    },
+    {
+      "start": 2940.376,
+      "track": 0,
+      "text": "No, no, no.Ita se va."
+    },
+    {
+      "start": 2984.12,
+      "track": 0,
+      "text": "Hear Music."
+    }
+  ]
+}

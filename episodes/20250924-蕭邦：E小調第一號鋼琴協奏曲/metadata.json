@@ -1,0 +1,62 @@
+{
+  "date": "20250924",
+  "theme": "蕭邦：E小調第一號鋼琴協奏曲",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28985",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28985",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250924星夜狂想曲-「蕭邦：E小調第一號鋼琴協奏曲」",
+    "program_line": "李欣芸 - 20250924星夜狂想曲-「蕭邦：E小調第一號鋼琴協奏曲」 09/24 星夜狂想曲「蕭邦：E小調第一號鋼琴協奏曲」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250924-蕭邦：E小調第一號鋼琴協奏曲"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，前一陣子這個夏天嘛，有時候晚上、下午、好週末，我就會想說，嗯，有沒有最近有沒有什麼好聽的古典的音樂會啊？哎，翻一翻，居然發現有一個星期天啊，上個月就哎，突然發現了有莊凱敏在中山堂哈，跟這個市交一起合作了有一場音樂會。這曲目恰恰好就是我的愛曲哈，就是我從小到大最喜歡的幾首鋼琴協奏曲之一。所以呢，那天也蠻隨性的，就簡單換個牛仔褲，然後居然就坐了捷運到了中山堂。現在有很多午後的這種音樂會哈，以前我們都覺得哇，音樂會好像都要晚上，呃，就是會要盛裝啊，幹嘛？但是最近好像真的流行六日哈，有時候下午，呃，星期天的下午兩點半，哎，也可以出門看一場演出。那我覺得這個習慣好像大家也慢慢的在調整，在改變，也蠻舒服的。那我那天就一個人哈，因為。我有這個怪癖，我不知道有沒有聽眾朋友跟我一樣。我自己喜歡聽古典的交響樂哦，或是音樂會的時候，我其實很喜歡一個人。好，我也不知道為什麼，就是好像不想跟別人交談，我想要安安靜靜…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "第一樂章：莊嚴的快板",
+      "artist_zh": "克里斯提安·齊瑪曼、Polish Festival Orchestra",
+      "artist_en": "Krystian Zimerman(piano & conductor), Polish Festival Orchestra",
+      "album_zh": "蕭邦第一號及第二號鋼琴協奏曲",
+      "album_en": "Chopin: Piano Concertos Nos. 1 & 2",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "第二樂章：浪漫曲，小緩板",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "第三樂章：生動的輪旋曲",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 2746.84,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

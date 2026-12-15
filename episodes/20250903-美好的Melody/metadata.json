@@ -1,0 +1,227 @@
+{
+  "date": "20250903",
+  "theme": "美好的Melody",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28906",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28906",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250903星夜狂想曲-「美好的Melody」",
+    "program_line": "李欣芸 - 20250903星夜狂想曲-「美好的Melody」 09/03 星夜狂想曲「美好的Melody」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250903-美好的Melody"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。九月到了，嗯，這個秋天的腳步，呃，慢慢的接近了。但是雖然說天氣還是有一點點不穩定哈，這個夏天一下子下了很多的雨，一下子呃又颳風的。不過呢，今天我在節目當中，我們先來預約一下哈，秋天的浪漫。我選播的是啊，有一位創作女歌手，她的名字叫做 Melody Garda。呃，以前應該在節目上也有介紹過她，不過最近呢，我又把她的專輯拿出來聽，我真的覺得每一首真的都是好厲害、好厲害的經典。那因為我的小侄子呢知道我喜歡音樂，所以從這個美國暑假放假回來，哎，居然帶了一本這個 Melody Garda 的樂譜。好，現在蠻多歌手會這樣子，就是他們發了專輯，然後可能裡面的音樂太多人愛了。所以呢，他們會發行這個樂譜，讓更多的愛樂者可以跟著彈，或是哎去研究一下它的和絃呢。那我拿到了這個樂譜以後，我就會覺得，哎，我的小侄子真的都知道我喜歡的音樂的型別哈。然後呢，這個女歌手，我又覺得她不僅僅是會唱歌，而且呢還會寫歌啊。呃…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Baby I'm a Fool",
+      "artist_zh": "美樂蒂・佳朵",
+      "artist_en": "Melody Gardot",
+      "album_zh": "My One and Only Thrill",
+      "album_en": "My One and Only Thrill",
+      "lyric_time": "03:07",
+      "lyrics_excerpt": "Was I to know that this was always only just a little game to you?All the time, I thought you gave your heart. I thought…"
+    },
+    {
+      "n": 2,
+      "title": "If The Stars Were Mine",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "07:25",
+      "lyrics_excerpt": "If the stars were mine, I'd give them all to you.I'd pluck them down right from the sky and leave it only blue. I would …"
+    },
+    {
+      "n": 3,
+      "title": "Who Will Comfort Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "11:26",
+      "lyrics_excerpt": "Who will comfort me?My soul is so weary.My soul is weary.My soul is weary.I said my soul is weary now.My soul is weary a…"
+    },
+    {
+      "n": 4,
+      "title": "Your Heart Is As Black As Night",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "17:32",
+      "lyrics_excerpt": "You're right.Maybe hope.But the story I'm told is your heart.This is black.As night.Your lips may be sweet, such that I …"
+    },
+    {
+      "n": 5,
+      "title": "Lover Undercover",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "21:22",
+      "lyrics_excerpt": "My soul is so weary.My soul is weary.My soul is weary.I said my soul is weary now.My soul is weary and beaten down from …"
+    },
+    {
+      "n": 6,
+      "title": "Les Etoiles",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "雲朵的彼方",
+      "artist_zh": "安佐里",
+      "artist_en": "Ann Sally",
+      "album_zh": "美好時光",
+      "album_en": "Bon Temps",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "為何我如此？",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "無形的姿態",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "美空",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 187.38400000000001,
+      "track": 0,
+      "text": "Was I to know that this was always only just a little game to you?All the time, I thought you gave your heart. I thought…"
+    },
+    {
+      "start": 273.624,
+      "track": null,
+      "text": "A beautiful love, beautiful love.For days, let the.Dum dum dum dum dum dum dum dum.Should hold on just a moment and be s…"
+    },
+    {
+      "start": 445.432,
+      "track": 1,
+      "text": "If the stars were mine, I'd give them all to you.I'd pluck them down right from the sky and leave it only blue. I would …"
+    },
+    {
+      "start": 686.944,
+      "track": 2,
+      "text": "Who will comfort me?My soul is so weary.My soul is weary.My soul is weary.I said my soul is weary now.My soul is weary a…"
+    },
+    {
+      "start": 843.736,
+      "track": null,
+      "text": "A family.And poverty.Yeah.Comfort me.Is a wreckage."
+    },
+    {
+      "start": 1052.472,
+      "track": 3,
+      "text": "You're right.Maybe hope.But the story I'm told is your heart.This is black.As night.Your lips may be sweet, such that I …"
+    },
+    {
+      "start": 1136.76,
+      "track": null,
+      "text": "At such a perfect time.If I let you.To.Lose my mind.Cause your hair.Strong.In our.When your heart is as blue.Your heart …"
+    },
+    {
+      "start": 1282.712,
+      "track": 4,
+      "text": "My soul is so weary.My soul is weary.My soul is weary.I said my soul is weary now.My soul is weary and beaten down from …"
+    },
+    {
+      "start": 1425.656,
+      "track": null,
+      "text": "Imply.In poverty, yeah.La.Comfort me.Package."
+    },
+    {
+      "start": 1582.552,
+      "track": null,
+      "text": "Les étoiles.Les étoiles.These étoiles.Dites-moi étoile.A beautiful melody."
+    },
+    {
+      "start": 1612.568,
+      "track": null,
+      "text": "Toi.Les étoiles.Si seulement je savais.Aidez-moi, étoile, de qui obtenez-vous la lumière?Les étoiles, les étoiles.Qui es…"
+    },
+    {
+      "start": 1707.704,
+      "track": null,
+      "text": "Why."
+    },
+    {
+      "start": 1869.144,
+      "track": null,
+      "text": "Asa.A beautiful melody.Beautiful melody."
+    },
+    {
+      "start": 1900.856,
+      "track": null,
+      "text": "美好的 Melody。"
+    },
+    {
+      "start": 2199.256,
+      "track": null,
+      "text": "夜の幻想の中に一羽の鳩が地に落ちていく。重圧に羽を折った今、天が影をなし、闇が突き刺す。You.Covering.See the seeBeautiful melody.Why should I stay here? Why should …"
+    },
+    {
+      "start": 2298.712,
+      "track": null,
+      "text": "The day.Why should I go?"
+    },
+    {
+      "start": 2430.712,
+      "track": null,
+      "text": "가다지 낙이.その木にひそみ。Hear Music.A wonderful melody.Sugata wo.Beautiful melody.Beautiful melody.Beautiful melody.Beautiful melo…"
+    },
+    {
+      "start": 2521.432,
+      "track": null,
+      "text": "So sad.A.ただそう。Beautiful melody."
+    },
+    {
+      "start": 2561.752,
+      "track": null,
+      "text": "Okyo.This."
+    },
+    {
+      "start": 2798.488,
+      "track": null,
+      "text": "Do not go."
+    }
+  ]
+}

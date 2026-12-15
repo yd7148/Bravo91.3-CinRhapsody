@@ -1,0 +1,232 @@
+{
+  "date": "20261202",
+  "theme": "2026西洋新曲快報",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30607",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30607",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261202星夜狂想曲-「2026西洋新曲快報 」",
+    "program_line": "李欣芸 - 20261202星夜狂想曲-「2026西洋新曲快報 」 12/02 星夜狂想曲「2026西洋新曲快報 」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261202-2026西洋新曲快報"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》。哇，好久沒聽新歌了。我時常都沉醉在這個呃懷舊的哈，這個很有韻味的過去的爵士樂當中。但今天我們來嗯律動一下啊，我們要來聽一聽呃新生代的這些新星們，這些 All Stars。為什麼最近這個 Olivia Rodrigo 這麼的紅？哈，呃，其實他的樂曲真的在串流上面哦。哇，這個第二張專輯的第一天就突破了八千萬次，這個太驚人了哈。這個 Spotify 上面，好，我們首先就來聽 Olivia 所帶來的歌曲 Drop Day。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "drop dead",
+      "artist_zh": "奧莉維亞 • 羅德里戈",
+      "artist_en": "Olivia Rodrigo",
+      "album_zh": "You Seem Pretty Sad for a Girl So in Love",
+      "album_en": "You Seem Pretty Sad for a Girl So in Love",
+      "lyric_time": "01:48",
+      "lyrics_excerpt": "Closes at eleven.Ever fade.Be.Like.You're standing.Oh"
+    },
+    {
+      "n": 2,
+      "title": "nothing",
+      "artist_zh": "史蒂夫 • 萊西",
+      "artist_en": "Steve Lacy",
+      "album_zh": "Oh yeah?",
+      "album_en": "Oh yeah?",
+      "lyric_time": "06:30",
+      "lyrics_excerpt": "I'm still excited.Even though it's one-sided.You could have been something.It's just timing.Like silence when we don't s…"
+    },
+    {
+      "n": 3,
+      "title": "hate that i made you love me",
+      "artist_zh": "亞莉安娜 • 格蘭德",
+      "artist_en": "Ariana Grande",
+      "album_zh": "petal",
+      "album_en": "petal",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "American Girls",
+      "artist_zh": "哈利 • 史泰爾斯",
+      "artist_en": "Harry Styles",
+      "album_zh": "Kiss All The Time. Disco, Occasionally",
+      "album_en": "Kiss All The Time. Disco, Occasionally",
+      "lyric_time": "13:01",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 5,
+      "title": "New Jersey",
+      "artist_zh": "查理 • 普斯 & 拉文 • 萊娜",
+      "artist_en": "Charlie Puth & Ravyn Lenae",
+      "album_zh": "隨機應變",
+      "album_en": "Whatever's Clever!",
+      "lyric_time": "16:57",
+      "lyrics_excerpt": "Jersey, so I don't.Boardwalk.Where you said to me, I'm bored.I always thought that this would be our spot.So you say you…"
+    },
+    {
+      "n": 6,
+      "title": "Risk It ALL",
+      "artist_zh": "火星人布魯諾",
+      "artist_en": "Bruno Mars",
+      "album_zh": "The Romantic",
+      "album_en": "The Romantic",
+      "lyric_time": "19:56",
+      "lyrics_excerpt": "For just a chance.To win your heart.You can set the bar.Beyond the stars.I'll do anything.Ask me.Where you want.Oh.But i…"
+    },
+    {
+      "n": 7,
+      "title": "Boston",
+      "artist_zh": "史黛拉蕾芙緹",
+      "artist_en": "Stella Lefty",
+      "album_zh": "Long way home",
+      "album_en": "Long way home",
+      "lyric_time": "23:19",
+      "lyrics_excerpt": "On a train back to Boston, and we're jumping the gun, and I'm telling you, baby, this is the part I'd run, but I like it…"
+    },
+    {
+      "n": 8,
+      "title": "Dai Dai",
+      "artist_zh": "Shakira、 BurnaBoy",
+      "artist_en": "Shakira、BurnaBoy",
+      "album_zh": "2026年國際足總世界盃官方專輯",
+      "album_en": "Official FIFA World Cup 2026™ Album",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "ALL THE LOVE",
+      "artist_zh": "肯伊 • 威斯特、安德烈 • 特勞特曼",
+      "artist_en": "Kanye West、ANDRÉ TROUTMAN",
+      "album_zh": "Bully",
+      "album_en": "Bully",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "A COLD PLAY",
+      "artist_zh": "樂洛伊小子",
+      "artist_en": "The Kid LAROI",
+      "album_zh": "BEFORE I FORGET",
+      "album_en": "BEFORE I FORGET",
+      "lyric_time": "30:18",
+      "lyrics_excerpt": "We left all the pain behind. We left all the pain behind. We left all the pain behind. We left all the pain behind. We l…"
+    },
+    {
+      "n": 11,
+      "title": "Choosin' Texas",
+      "artist_zh": "艾拉 • 蘭利",
+      "artist_en": "Ella Langley",
+      "album_zh": "Dandelion",
+      "album_en": "Dandelion",
+      "lyric_time": "37:38",
+      "lyrics_excerpt": "Just when I"
+    },
+    {
+      "n": 12,
+      "title": "Orbiter",
+      "artist_zh": "諾亞 • 卡漢",
+      "artist_en": "Noah Kahan",
+      "album_zh": "The Great Divide：The Last Of The Bugs",
+      "album_en": "The Great Divide： The Last Of The Bugs",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Bring Your Love",
+      "artist_zh": "瑪丹娜、莎賓娜 • 卡本特",
+      "artist_en": "Madonna、Sabrina Carpenter",
+      "album_zh": "娜語錄第二章",
+      "album_en": "Confessions II",
+      "lyric_time": "46:38",
+      "lyrics_excerpt": "Ask yourself this"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 108.184,
+      "track": 0,
+      "text": "Closes at eleven.Ever fade.Be.Like.You're standing.Oh."
+    },
+    {
+      "start": 390.904,
+      "track": 1,
+      "text": "I'm still excited.Even though it's one-sided.You could have been something.It's just timing.Like silence when we don't s…"
+    },
+    {
+      "start": 781.912,
+      "track": 3,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1017.816,
+      "track": 4,
+      "text": "Jersey, so I don't.Boardwalk.Where you said to me, I'm bored.I always thought that this would be our spot.So you say you…"
+    },
+    {
+      "start": 1081.432,
+      "track": null,
+      "text": "Go fly high."
+    },
+    {
+      "start": 1174.104,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1196.088,
+      "track": 5,
+      "text": "For just a chance.To win your heart.You can set the bar.Beyond the stars.I'll do anything.Ask me.Where you want.Oh.But i…"
+    },
+    {
+      "start": 1399.384,
+      "track": 6,
+      "text": "On a train back to Boston, and we're jumping the gun, and I'm telling you, baby, this is the part I'd run, but I like it…"
+    },
+    {
+      "start": 1818.488,
+      "track": 9,
+      "text": "We left all the pain behind. We left all the pain behind. We left all the pain behind. We left all the pain behind. We l…"
+    },
+    {
+      "start": 2258.488,
+      "track": 10,
+      "text": "Just when I."
+    },
+    {
+      "start": 2314.712,
+      "track": null,
+      "text": "Just I can tell."
+    },
+    {
+      "start": 2410.456,
+      "track": null,
+      "text": "Two steps."
+    },
+    {
+      "start": 2445.144,
+      "track": null,
+      "text": "Texas, I can tell."
+    },
+    {
+      "start": 2503.096,
+      "track": null,
+      "text": "So stiff and awkward on the outside of the moment.It's not my first time, bitter drunk on a red carpet. My first time lo…"
+    },
+    {
+      "start": 2798.168,
+      "track": 12,
+      "text": "Ask yourself this."
+    }
+  ]
+}

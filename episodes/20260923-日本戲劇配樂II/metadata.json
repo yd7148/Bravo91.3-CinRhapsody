@@ -1,0 +1,197 @@
+{
+  "date": "20260923",
+  "theme": "日本戲劇配樂II",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30344",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30344",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260923星夜狂想曲-「日本戲劇配樂II」",
+    "program_line": "李欣芸 - 20260923星夜狂想曲-「日本戲劇配樂II」 09/23 星夜狂想曲「日本戲劇配樂II」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260923-日本戲劇配樂II"
+  },
+  "summary": "聽眾朋友晚安，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。好，最近不知道聽眾朋友有沒有關注，有一部劇，據說是呃去年這個日劇裡面是排行最厲害的，第一名的。好，我原本看到這個卡司的時候，黑木華我沒有覺得有特別的，因為畢竟她的演技是很棒，但是並不是說啊像這個木村啊或是長井優啊這樣子比較帥哥美女型的呃女主角。但是呢，我一看了第一集以後，哇，我覺得這個劇情啊每一集都越來越精彩。好，我今天就想先來放放，因為這部《銀河的一票》呃這部劇當中呢有很多有趣的歌曲哦。好，我們首先呢，先來播這個哇，這個片頭曲就是有一點點 funk，然後呢，呃，加上黑木華跟整個團隊哈演員，他們找了一個有點像商店街啊這樣子，把它清空出來，然後呢，大家在那邊群舞，大家一起跳舞，然後配上這首歌曲哇，我覺得好有律動感哦，聽聽看，Oh hey。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Oh-hey",
+      "artist_zh": "浜野謙太＆後藤真希 feat. 黒木華＆野呂佳代",
+      "artist_en": "Hamano Kenta & Maki Goto Feat. Haru Kuroki & Kayo Noro",
+      "album_zh": "銀河的一票原聲帶",
+      "album_en": "銀河の一票 (オリジナル・ドラマ・サウンドトラック)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "惡女",
+      "artist_zh": "中島美雪",
+      "artist_en": "Miyuki Nakajima",
+      "album_zh": "寒水魚",
+      "album_en": "寒水魚",
+      "lyric_time": "07:22",
+      "lyrics_excerpt": "Mari, go to the room.Then.Otoko.To see by.I see"
+    },
+    {
+      "n": 3,
+      "title": "星空",
+      "artist_zh": "坂東祐大",
+      "artist_en": "Yuta Bandoh",
+      "album_zh": "銀河的一票原聲帶",
+      "album_en": "銀河の一票 (オリジナル・ドラマ・サウンドトラック)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "念のため",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "あぁ",
+      "artist_zh": "大黒摩季",
+      "artist_en": "Maki Ohguro",
+      "album_zh": "Greatest Hits 1991–2016 ~ All Singles+ ~",
+      "album_en": "Greatest Hits 1991–2016 ~ All Singles+ ~",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "明るい方へ",
+      "artist_zh": "坂東祐大",
+      "artist_en": "Yuta Bandoh",
+      "album_zh": "銀河的一票原聲帶",
+      "album_en": "銀河の一票 (オリジナル・ドラマ・サウンドトラック)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "銀河の一票 メインテーマ",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Unknown Thread",
+      "artist_zh": "Spitz",
+      "artist_en": "",
+      "album_zh": "Unknown Thread",
+      "album_en": "",
+      "lyric_time": "28:29",
+      "lyrics_excerpt": "Magic.Memories.Hatsuri no.Hear Music.Undead, I turn.Can't.Machigai nemu.Sudeni, hasimatteru"
+    },
+    {
+      "n": 9,
+      "title": "silent snow",
+      "artist_zh": "得田真裕",
+      "artist_en": "Masahiro Tokuda",
+      "album_zh": "說不出口的愛原聲帶",
+      "album_en": "ドラマ「silent」オリジナルサウンドトラック",
+      "lyric_time": "39:16",
+      "lyrics_excerpt": "凍りついた心には太陽を、そして僕が君にとってそのポジションを、そんな大分誤まんな思い込みをこじらせてたんだよ。コメンデ。That.Your day.やけどしそらほどのポジティブの冷たさと殘酷さに気づいたんだよ。きっと君に渡したいものはもっと…"
+    },
+    {
+      "n": 10,
+      "title": "一生をかけて愛したい",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Subtitle",
+      "artist_zh": "Official髭男dism",
+      "artist_en": "",
+      "album_zh": "Rejoice",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "魔法のコトバ",
+      "artist_zh": "Spitz",
+      "artist_en": "",
+      "album_zh": "SazanamiCD",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "silent main theme",
+      "artist_zh": "得田真裕",
+      "artist_en": "Masahiro Tokuda",
+      "album_zh": "說不出口的愛原聲帶",
+      "album_en": "ドラマ「silent」オリジナルサウンドトラック",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 120.152,
+      "track": null,
+      "text": "Get to another hope.I'll let.내 터와 지는 호.Are you?"
+    },
+    {
+      "start": 197.496,
+      "track": null,
+      "text": "Did you call?"
+    },
+    {
+      "start": 442.936,
+      "track": 1,
+      "text": "Mari, go to the room.Then.Otoko.To see by.I see."
+    },
+    {
+      "start": 482.52,
+      "track": 1,
+      "text": "Hotel no love."
+    },
+    {
+      "start": 1709.688,
+      "track": 7,
+      "text": "Magic.Memories.Hatsuri no.Hear Music.Undead, I turn.Can't.Machigai nemu.Sudeni, hasimatteru."
+    },
+    {
+      "start": 2356.664,
+      "track": 8,
+      "text": "凍りついた心には太陽を、そして僕が君にとってそのポジションを、そんな大分誤まんな思い込みをこじらせてたんだよ。コメンデ。That.Your day.やけどしそらほどのポジティブの冷たさと殘酷さに気づいたんだよ。きっと君に渡したいものはもっと…"
+    },
+    {
+      "start": 2473.272,
+      "track": null,
+      "text": "Oh, I'm so tired.I'm gonna be the one.Oh, darling.So, don't say anything cruel, even if it's a joke. It's not necessary …"
+    },
+    {
+      "start": 2725.112,
+      "track": 8,
+      "text": "So.Hear Music.But she."
+    }
+  ]
+}

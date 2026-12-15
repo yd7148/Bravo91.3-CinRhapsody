@@ -1,0 +1,127 @@
+{
+  "date": "20260408",
+  "theme": "風與電",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29718",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29718",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260408星夜狂想曲-「風與電」",
+    "program_line": "李欣芸 - 20260408星夜狂想曲-「風與電」 04/08 星夜狂想曲「風與電」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260408-風與電"
+  },
+  "summary": "聽眾朋友好，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。嗯，每次在做節目的時候，都想要有一個主題嘛。那今天呢，想要介紹一些管樂的作品。好，大家都知道我的主修是大提琴嘛。呃，在學校的時候我就很喜歡絃樂器，所以呢，出來編曲或者是做流行音樂、做配樂的時候，我時常都會很喜歡寫cello的solo，或是這個小提琴的表現、絃樂團。但是呢，呃，管樂跟絃樂的確在管弦樂團裡頭是呃非常不一樣的性格哦。然後擔任的這個不同的音色跟角色，其實也各有情趣。所以呢，今天我們來聽聽管樂好了。平常放絃樂放的比較多哈。呃，大家對於管樂的印象，應該都是比如說古典音樂啊，管樂團吶，或是在爵士音樂裡頭。那今天呢，我們要挑選一些呃流行音樂，但是它又有管樂，然後可能融合了一些電子音樂的樂團。好，首先呢，我們來聽卡馬西華盛頓，這個也曾經來過臺灣表演，而且呢，也是一個我覺得非常有特色的演奏家。好，他的形象看起來就是彪形大漢，但是呢，音樂是一個非常有特色、很傑出的長號的演奏家。好…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Lazarus",
+      "artist_zh": "卡馬西·華盛頓",
+      "artist_en": "Kamasi Washington《Lazarus》OST",
+      "album_zh": "拉撒路原聲帶",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Natural",
+      "artist_zh": "SAX MACHINE",
+      "artist_en": "",
+      "album_zh": "SAX TAPE",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "I CAN SHOW YOU",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "14:32",
+      "lyrics_excerpt": "That you're open, don't let go. Yeah, 그 자리에 모두 나 밖에 처져.Watch your step, and I'm not gonna let you go.So far, I'm not eno…"
+    },
+    {
+      "n": 4,
+      "title": "ET Two",
+      "artist_zh": "艾瑞克・特魯法茲",
+      "artist_en": "Erik Truffaz",
+      "album_zh": "Lune rouge",
+      "album_en": "Lune rouge",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Five On the Floor",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Storytellers",
+      "artist_zh": "艾瑞克・特魯法茲、CORBAAL",
+      "artist_en": "Erik Truffaz、CORBAAL",
+      "album_zh": "What’s my name",
+      "album_en": "What’s my name",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Heceta Head、Zef",
+      "artist_zh": "20syl、克里斯托夫·潘扎尼",
+      "artist_en": "20syl、Christophe Panzani",
+      "album_zh": "Sula Bassana",
+      "album_en": "Sula Bassana",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Silhouette",
+      "artist_zh": "摩根·蓋倫",
+      "artist_en": "Morgan Guerin",
+      "album_zh": "Tales Of the Facade",
+      "album_en": "Tales Of the Facade",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Atrium",
+      "artist_zh": "Jazzrausch Bigband",
+      "artist_en": "",
+      "album_zh": "Bergson’s Rise",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 872.792,
+      "track": 2,
+      "text": "That you're open, don't let go. Yeah, 그 자리에 모두 나 밖에 처져.Watch your step, and I'm not gonna let you go.So far, I'm not eno…"
+    },
+    {
+      "start": 977.784,
+      "track": null,
+      "text": "Dream.I'm a machine.Drink with me.Color, bass, drop."
+    }
+  ]
+}

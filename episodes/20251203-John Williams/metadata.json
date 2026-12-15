@@ -1,0 +1,126 @@
+{
+  "date": "20251203",
+  "theme": "John Williams",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29248",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29248",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251203星夜狂想曲-「John Williams」",
+    "program_line": "李欣芸 - 20251203星夜狂想曲-「John Williams」 12/03 星夜狂想曲「John Williams」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251203-John Williams"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。每天在計劃哈，下禮拜要播什麼給你們聽？好，這個禮拜我選了一張我好喜歡的唱片，嗯，actually是兩張，我們上下半場各要聽。呃，雖然說這隻有聽兩張唱片哈，但是這唱片裡面每一張裡面都收錄了，呃，這個作曲家。他的精華作品，OK，第一張唱片，我們好久沒有聽這個古典樂哈，這是 John Williams 這個呃很擅長做電影配樂的這個古典大師，好，John Williams 這個作曲家，呃，他邀請了穆特，好，我們大家應該很熟悉的小提琴家吧，好，這個美女提琴家，兩個人的合作哈，呃，這張唱片讓我非常的驚豔，因為呢，我們平常聽很多電影配樂，呃，John Williams 的作品都是這種交響樂，但是呢，很少說，哎，有一個女主角擔任這個主旋律的部分，也就是這張唱片邀請到穆特來呃演奏 John Williams 的經典作品，好，我們首先先來聽的，當然第一首就是一定要一定要欣賞的 Star Wars 星際大戰當…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Rey’s Theme",
+      "artist_zh": "約翰·威廉斯、安-蘇菲·慕特",
+      "artist_en": "John Williams and Anne-Sophie Mutter",
+      "album_zh": "Across The Stars",
+      "album_en": "Across The Stars",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Yoda’s Theme",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Hedwig’s Theme",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Across the Stars (Love Theme)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Donnybrook Fair",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Sayuri’s Theme",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Theme from \"Laura\"",
+      "artist_zh": "約翰·威廉斯、伊薩克·帕爾曼",
+      "artist_en": "John Williams and Itzhak Perlman",
+      "album_zh": "Cinema Serenade 2",
+      "album_en": "Cinema Serenade 2",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Theme from Now, Voyager",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Smile from \"Modern Times\"",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "As Time Goes By from \"Casablanca\"",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": []
+}

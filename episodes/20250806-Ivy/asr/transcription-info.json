@@ -1,0 +1,47 @@
+{
+  "file": "20250806星夜狂想曲-「Ivy」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2943.26,
+  "elapsed_sec": 50.85,
+  "rtf": 0.0173,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7301.0,
+      "delta_mb": 7176.0
+    }
+  },
+  "segments": 117,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 78,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 101,
+    "min_dur": 0.3,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2731.5
+    ]
+  },
+  "full_stats": {
+    "cues": 116,
+    "min_dur": 0.05,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2782.4
+    ]
+  },
+  "wall_sec": 64.1,
+  "generated_at": "2026-12-11 11:25:05"
+}

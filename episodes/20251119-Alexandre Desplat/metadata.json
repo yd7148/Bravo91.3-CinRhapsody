@@ -1,0 +1,182 @@
+{
+  "date": "20251119",
+  "theme": "Alexandre Desplat",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29194",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29194",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251119星夜狂想曲-「Alexandre Desplat」",
+    "program_line": "李欣芸 - 20251119星夜狂想曲-「Alexandre Desplat」 11/19 星夜狂想曲「Alexandre Desplat」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251119-Alexandre Desplat"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，下個月我們即將要迎來我心目當中的偶像，好，這個電影配樂大師 Alexandre Desplat 要來到臺灣舉辦音樂會，呃，臺灣這種影像的電影音樂會其實比較少，不過這幾年開始流行了。我知道 La La Land 就來過臺灣大概兩三次吧，哦，每次都呃玩手哦，所以可見得大家對於這種影像的音樂會開始有產生興趣了。那這次 Alexandre Desplat 要來到臺灣，帶來他自己的作品，而且大師要親自來。嗯，過去有很多電影音樂會，其實我覺得那個形式啦，我自己覺得不是那麼的過癮哈。其實他就是把電影放一次，然後現場呢這個 orchestra 演奏當中的音樂。好，當然啦，喜歡這個電影音樂的朋友這樣子。用這種形式來欣賞音樂，其實已經蠻過癮的。不過呢，這一次大師要親自來到臺灣，希望是他指揮哈。呃，我覺得很想要一睹這個大師的風采。所以今天我們先來聽聽他的精彩的配樂。如果你也買了他這個音樂會的票，哇，那今天…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Julia’s Theme",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "美味關係電影原聲帶",
+      "album_en": "Julie & Julia OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Mr. Moustafa",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "布達佩斯大飯店電影原聲帶",
+      "album_en": "The Grand Budapest Hotel OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "The Imitation Game",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "模仿遊戲電影原聲帶",
+      "album_en": "The Imitation Game OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "The King's Speech",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "王者之聲：宣戰時刻電影原聲帶",
+      "album_en": "The King's Speech OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "New Moon (The Meadow)",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "暮光之城：新月電影原聲帶",
+      "album_en": "The Twilight Saga: New MoonOST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "The Shape of Water",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "水底情深電影原聲帶",
+      "album_en": "The Shape Of Water OST",
+      "lyric_time": "22:02",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 7,
+      "title": "Elisa's Theme",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Obituary",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "法蘭西特派週報 電影原聲帶",
+      "album_en": "The French Dispatch OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "L'abandon",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "時尚女王香奈兒電影原聲帶",
+      "album_en": "Coco Before Chanel OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Chez Chanel",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Wong Chia Chi's Theme",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "色，戒電影原聲帶",
+      "album_en": "Lust, Caution OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Dinner Waltz",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Palazzo Korda",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "腓尼基計劃電影原聲帶",
+      "album_en": "The Phoenician Scheme OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 14,
+      "title": "Lee",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "她眼中的世界 電影原聲帶",
+      "album_en": "Lee OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 1322.968,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2297.656,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2680.504,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

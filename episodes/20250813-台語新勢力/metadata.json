@@ -1,0 +1,197 @@
+{
+  "date": "20250813",
+  "theme": "台語新勢力",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28802",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28802",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250813星夜狂想曲-「台語新勢力」",
+    "program_line": "李欣芸 - 20250813星夜狂想曲-「台語新勢力」 08/13 星夜狂想曲「台語新勢力」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250813-台語新勢力"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哎，最近我開始聽一些臺語的新創作，好就會發現說，哎，其實最近的臺語歌真的還蠻多元的，而且年輕世代也開始講臺語，然後用臺語來創作，我覺得這是一個非常可喜的現象，因為現在開始大家會覺得，嗯，用自己的母語來寫東西，來抒發自己的想法，很酷哦。現在的臺語創作越來越年輕，再也不是像我們傳統的覺得啊，臺語歌好像就一定要唱一些很悲情的，我們上一代的那些題材好像都比較侷限哦。那最近聽的臺語歌，今天要來跟大家分享。我們首先聽到的是曹雅文，嗯，有很多人說他的歌聲好迷人，好溫柔啊，呃，而且呢，聽他唱臺語歌會覺得就是很倒地的感。覺哦，不是用中文哈，用華語，然後再把它翻譯過去。呃，有時候就會產生一些導音吶，哈，導音就是昏倒的導，讓人家暈倒的導。呃，就是錯誤的臺語發音。可是呢，為了這個呃好聽的旋律，有時候就中文思考，那其實寫出來的臺語歌就會覺得不到底。那但是聽曹雅文的創作，會覺得嗯，她真的就是一個會講臺語的女生，會用…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "十三號水門",
+      "artist_zh": "曹雅雯",
+      "artist_en": "",
+      "album_zh": "禁",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "酒命怪貓(feat.草屯囝仔)",
+      "artist_zh": "曹雅雯",
+      "artist_en": "",
+      "album_zh": "自本",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "若是明仔載(feat. ?te 壞特)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "風聲人影",
+      "artist_zh": "曹雅雯",
+      "artist_en": "",
+      "album_zh": "劇集零日攻擊主題曲",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "癮頭",
+      "artist_zh": "曹雅雯",
+      "artist_en": "",
+      "album_zh": "自本",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "借問一下",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "高麗菜粥(feat.洪佩瑜)",
+      "artist_zh": "王彙筑",
+      "artist_en": "",
+      "album_zh": "滴滴答答",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "為了不讓媽媽傷心",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Mom’s Tattoo",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "37:19",
+      "lyrics_excerpt": "Oh"
+    },
+    {
+      "n": 10,
+      "title": "OH I THOUGHT THAT WE CARED",
+      "artist_zh": "陳以恆",
+      "artist_en": "",
+      "album_zh": "罐頭塔",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "引水人",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "阿美蝶",
+      "artist_zh": "李竺芯",
+      "artist_en": "",
+      "album_zh": "Sui 水",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 427.512,
+      "track": null,
+      "text": "Like.Night day."
+    },
+    {
+      "start": 716.28,
+      "track": null,
+      "text": "Jalopita.I'm going."
+    },
+    {
+      "start": 738.328,
+      "track": null,
+      "text": "Cause you're my sunshine."
+    },
+    {
+      "start": 1194.296,
+      "track": null,
+      "text": "Key."
+    },
+    {
+      "start": 1225.176,
+      "track": null,
+      "text": "Oui, oui."
+    },
+    {
+      "start": 1860.44,
+      "track": null,
+      "text": "Japan."
+    },
+    {
+      "start": 2075.704,
+      "track": null,
+      "text": "In the back of my.Can you hear the night?"
+    },
+    {
+      "start": 2239.32,
+      "track": 8,
+      "text": "Oh."
+    },
+    {
+      "start": 2313.848,
+      "track": null,
+      "text": "From the heart."
+    },
+    {
+      "start": 2967.672,
+      "track": null,
+      "text": "See.Hear Music."
+    }
+  ]
+}

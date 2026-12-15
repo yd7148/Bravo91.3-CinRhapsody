@@ -1,0 +1,47 @@
+{
+  "file": "20251217星夜狂想曲-「Keith’s night」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3361.1,
+  "elapsed_sec": 69.21,
+  "rtf": 0.0206,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7951.0,
+      "delta_mb": 7826.0
+    }
+  },
+  "segments": 187,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 88,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 146,
+    "min_dur": 0.43,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      2936.8
+    ]
+  },
+  "full_stats": {
+    "cues": 183,
+    "min_dur": 0.24,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      2936.8
+    ]
+  },
+  "wall_sec": 82.6,
+  "generated_at": "2026-12-11 10:55:58"
+}

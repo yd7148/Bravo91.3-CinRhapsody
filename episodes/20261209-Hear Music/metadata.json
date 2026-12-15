@@ -1,0 +1,252 @@
+{
+  "date": "20261209",
+  "theme": "Hear Music",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30621",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30621",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261209星夜狂想曲-「Hear Music」",
+    "program_line": "李欣芸 - 20261209星夜狂想曲-「Hear Music」 12/09 星夜狂想曲「Hear Music」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261209-Hear Music"
+  },
+  "summary": "歡迎收聽今晚的《星夜狂想曲》，我是李欣芸。最開心禮拜三、禮拜天可以跟著你們一起聽音樂。每次在做這個專題的時候，我就在想，嗯，這個季節，呃，這個快要歲末的時候，大家要聽什麼樣的音樂呢？好，今天來選一張專輯哦，呃，我自己覺得很適合長途旅行，哈，或是呢這個公路公路旅行的時候，很適合夜深人靜，好，一個人開車或是在房間裡面，嗯，因為這些歌曲呢，說起來它是一個算是合輯的概念，好，其實過去我自己不太喜歡買合輯，好，我這是我自己的偏好了，我都是喜歡去搜集這個歌手他自己的專輯，那比較可以聽得出來這個藝人這個歌手他的性格啊，他想要表現的呃這個 philosophy 啊，他的哲學他的想法，那但是呢偶爾。有時候我買到一張呃自己覺得很棒的合輯的時候，我還是會非常的興奮。那今天想要跟大家來介紹這個 label 呢，雖然有一點可惜，它後來就是呃唱片公司收掉了哈，但是呢，曾經有過的那幾年可是非常的輝煌呢。好，那今天要介紹的這個音樂品牌叫做 Hear Music…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Babylon",
+      "artist_zh": "大衛．格雷",
+      "artist_en": "David Gray",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "03:16",
+      "lyrics_excerpt": "Where all the lights are changing, green to red.Turning over TV stations, situations running through my head.Looking bac…"
+    },
+    {
+      "n": 2,
+      "title": "I'm Just A Lucky So And So",
+      "artist_zh": "路易斯．阿姆斯壯、艾靈頓公爵",
+      "artist_en": "Louis Armstrong & Duke Ellington",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "08:13",
+      "lyrics_excerpt": "As I walk down the street.Seems everyone I meet.Give me a friendly hello.I guess I'm.Yes.A lucky so and so.In every tree…"
+    },
+    {
+      "n": 3,
+      "title": "World Looking In",
+      "artist_zh": "Morcheeba",
+      "artist_en": "",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "",
+      "lyric_time": "11:57",
+      "lyrics_excerpt": "J"
+    },
+    {
+      "n": 4,
+      "title": "California Stars",
+      "artist_zh": "比利．布拉格、威爾科",
+      "artist_en": "Billy Bragg And Wilco",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "16:14",
+      "lyrics_excerpt": "A lot to rest.A heavy head"
+    },
+    {
+      "n": 5,
+      "title": "Goodnight Moon",
+      "artist_zh": "Shivaree",
+      "artist_en": "Shivaree",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "21:30",
+      "lyrics_excerpt": "In the door.Glass on the lawn.Tucks on the floor.TV is on.There's a.By the.Earn some cash on the"
+    },
+    {
+      "n": 6,
+      "title": "She's Already Made Up Her Mind",
+      "artist_zh": "萊爾．拉維特",
+      "artist_en": "Lyle Lovett",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "26:11",
+      "lyrics_excerpt": "Said.Something about needing to.Wandered out, love.It.Was to.Do that myself, and I try to.As I ran"
+    },
+    {
+      "n": 7,
+      "title": "Boy From Tupelo",
+      "artist_zh": "愛美蘿．哈里斯",
+      "artist_en": "Emmylou Harris",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Aqui No Sera",
+      "artist_zh": "Ozomatli",
+      "artist_en": "",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Terra Seca",
+      "artist_zh": "維吉尼亞．羅德里格斯",
+      "artist_en": "Virginia Rodrigues",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Guided By Wire",
+      "artist_zh": "妮科・凱斯",
+      "artist_en": "Neko Case",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Last Night Of The World",
+      "artist_zh": "布魯斯．科克本",
+      "artist_en": "Bruce Cockburn",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "lyric_time": "48:08",
+      "lyrics_excerpt": "I'm sipping Florida Canyon lime juice. It's 3 a.m.Blow a fruit fly.Off the rim of my glass.The radio's playing super chu…"
+    },
+    {
+      "n": 12,
+      "title": "All I Need Is Everything",
+      "artist_zh": "Over The Rhine",
+      "artist_en": "",
+      "album_zh": "Hear Music Volume 2: Songs For Long Narrow Stretches",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 196.024,
+      "track": 0,
+      "text": "Where all the lights are changing, green to red.Turning over TV stations, situations running through my head.Looking bac…"
+    },
+    {
+      "start": 346.36,
+      "track": null,
+      "text": "Babylon.Around."
+    },
+    {
+      "start": 493.88,
+      "track": 1,
+      "text": "As I walk down the street.Seems everyone I meet.Give me a friendly hello.I guess I'm.Yes.A lucky so and so.In every tree…"
+    },
+    {
+      "start": 646.232,
+      "track": null,
+      "text": "It's a long.Yes, I.Again."
+    },
+    {
+      "start": 717.08,
+      "track": 2,
+      "text": "J."
+    },
+    {
+      "start": 974.584,
+      "track": 3,
+      "text": "A lot to rest.A heavy head."
+    },
+    {
+      "start": 1003.896,
+      "track": 3,
+      "text": "Babylon。"
+    },
+    {
+      "start": 1290.84,
+      "track": 4,
+      "text": "In the door.Glass on the lawn.Tucks on the floor.TV is on.There's a.By the.Earn some cash on the."
+    },
+    {
+      "start": 1571.16,
+      "track": 5,
+      "text": "Said.Something about needing to.Wandered out, love.It.Was to.Do that myself, and I try to.As I ran."
+    },
+    {
+      "start": 1644.632,
+      "track": null,
+      "text": "Nothing so deep as the.Nothing so hard.Nothing unwritten."
+    },
+    {
+      "start": 1680.76,
+      "track": null,
+      "text": "Staring without.To me.Without."
+    },
+    {
+      "start": 1726.392,
+      "track": null,
+      "text": "I'm just a lucky so and so."
+    },
+    {
+      "start": 1768.472,
+      "track": null,
+      "text": "Let me go.Is it?"
+    },
+    {
+      "start": 2322.776,
+      "track": 10,
+      "text": "我們來欣賞Virginia Rodriguez，好。"
+    },
+    {
+      "start": 2442.232,
+      "track": null,
+      "text": "Toss these scampi, send.Ne gueramos ya vivir.This is a land of dreams."
+    },
+    {
+      "start": 2482.936,
+      "track": null,
+      "text": "Babylon."
+    },
+    {
+      "start": 2529.208,
+      "track": null,
+      "text": "This is.I'm just a lucky so and so."
+    },
+    {
+      "start": 2603.992,
+      "track": null,
+      "text": "Come from places I had never."
+    },
+    {
+      "start": 2888.912,
+      "track": 10,
+      "text": "I'm sipping Florida Canyon lime juice. It's 3 a.m.Blow a fruit fly.Off the rim of my glass.The radio's playing super chu…"
+    },
+    {
+      "start": 2994.968,
+      "track": null,
+      "text": "I'm just a lucky so and so.In my bed.Carry that burden.But there's a day.When we all have to be proud, loose."
+    },
+    {
+      "start": 3076.472,
+      "track": null,
+      "text": "Babylon."
+    }
+  ]
+}

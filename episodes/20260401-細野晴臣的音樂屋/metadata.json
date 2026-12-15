@@ -1,0 +1,222 @@
+{
+  "date": "20260401",
+  "theme": "細野晴臣的音樂屋",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29702",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29702",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260401星夜狂想曲-「細野晴臣的音樂屋」",
+    "program_line": "李欣芸 - 20260401星夜狂想曲-「細野晴臣的音樂屋」 04/01 星夜狂想曲「細野晴臣的音樂屋」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260401-細野晴臣的音樂屋"
+  },
+  "summary": "聽眾朋友，晚安！我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。嗯，每次在準備節目要播什麼歌給你們聽呢？最近在聽一個，我一直以來都覺得他是我的英雄，是我的偶像。呃，最近又把他的老唱片拿出來聆聽一遍，哇，越聽越喜歡。這個大概是一九七幾年的作品，但是呢，現在聽起來完全不會覺得呃沒有創意，或者說老舊的感覺，反而還是非常的 refreshing。嗯，我覺得心目中的大師應該就是有這種能耐哈。雖然說一九七三年的時候，這個錄音也許還沒有那麼精緻，那還沒有 digital 哈，或是說這個唱歌還不能夠 auto tune，不可以調音哈，你唱。不準就是不準，就是要再來一次。呃，那個年代，但是呢，呃，有時候回頭去聽這些大師早期的作品，會覺得哇，他們真的很有才華，而且呢，在當年就已經有這麼實驗、這麼前衛的想法。這也是我偶爾哈都會想要再去追溯一下以前的老錄音，然後來呃向這些大師致敬。好，講那麼多，我今天要播誰的作品呢？呃，他的名字叫做細野晴臣，他是一位日本的製…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Rock-A-Bye My Baby (Rock My Baby)",
+      "artist_zh": "細野晴臣",
+      "artist_en": "Hosono Haruomi",
+      "album_zh": "Hosono House",
+      "album_en": "Hosono House",
+      "lyric_time": "08:24",
+      "lyrics_excerpt": "I don't want to hear you say it again.もちろん外はどしゃぶり。The sky is falling.Oscar, darling, don't you care?Choose.Sober.I remem…"
+    },
+    {
+      "n": 2,
+      "title": "Choo Choo Gatagoto (CHOO CHOO轟隆隆)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Owari No Kisetsu (結束的季節)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Fuyu Goe (度過冬季)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Fuku wa Uchi Oni wa Soto (福氣臨門 鬼怪退散)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Jusho Futei Mushoku Tei Shunyu (居無定所失業低收入)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Koi wa Momoiro(桃色戀愛)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Rose and Beast (薔薇與野獸)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Picnic",
+      "artist_zh": "細野晴臣",
+      "artist_en": "Hosono Haruomi",
+      "album_zh": "Philharmony",
+      "album_en": "Philharmony",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Funiculi Funicura",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Luminescent / Hotaru",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "In Limbo",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Sports Men",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 209.048,
+      "track": 0,
+      "text": "To some locked away, baby.Don't let.I'll take you to the stars."
+    },
+    {
+      "start": 343.896,
+      "track": null,
+      "text": "Don't."
+    },
+    {
+      "start": 504.984,
+      "track": 0,
+      "text": "I don't want to hear you say it again.もちろん外はどしゃぶり。The sky is falling.Oscar, darling, don't you care?Choose.Sober.I remem…"
+    },
+    {
+      "start": 1015.48,
+      "track": 0,
+      "text": "Cap."
+    },
+    {
+      "start": 1414.296,
+      "track": 0,
+      "text": "Tavakou.I'll never forget.You'll never know.Iro no.Skate.No, noI hear you're coming.Hear Music.Okay."
+    },
+    {
+      "start": 1456.664,
+      "track": 0,
+      "text": "This.Hear Music.Hear Music."
+    },
+    {
+      "start": 1484.568,
+      "track": 0,
+      "text": "That I.In."
+    },
+    {
+      "start": 1504.568,
+      "track": 0,
+      "text": "La la la.Hear Music."
+    },
+    {
+      "start": 1531.608,
+      "track": 0,
+      "text": "Show."
+    },
+    {
+      "start": 1591.448,
+      "track": 0,
+      "text": "Star.What's the name?Can."
+    },
+    {
+      "start": 2971.384,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2988.984,
+      "track": 0,
+      "text": "Must remember."
+    },
+    {
+      "start": 3012.728,
+      "track": 0,
+      "text": "Side.I.Let's go."
+    }
+  ]
+}

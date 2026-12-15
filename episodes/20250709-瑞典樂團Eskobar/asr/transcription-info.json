@@ -1,0 +1,47 @@
+{
+  "file": "20250709星夜狂想曲-「瑞典樂團Eskobar」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2985.94,
+  "elapsed_sec": 75.71,
+  "rtf": 0.0254,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7975.0,
+      "delta_mb": 7850.0
+    }
+  },
+  "segments": 205,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 86,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 96,
+    "min_dur": 0.76,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2777.3
+    ]
+  },
+  "full_stats": {
+    "cues": 199,
+    "min_dur": 0.04,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2852.4
+    ]
+  },
+  "wall_sec": 89.2,
+  "generated_at": "2026-12-11 11:31:54"
+}

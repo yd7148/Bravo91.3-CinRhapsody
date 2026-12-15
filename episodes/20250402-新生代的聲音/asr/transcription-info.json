@@ -1,0 +1,47 @@
+{
+  "file": "20250402星夜狂想曲-「新生代的聲音」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2768.9,
+  "elapsed_sec": 84.77,
+  "rtf": 0.0306,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7687.0,
+      "delta_mb": 7562.0
+    }
+  },
+  "segments": 233,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 81,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 113,
+    "min_dur": 0.91,
+    "max_dur": 7.64,
+    "span": [
+      21.3,
+      2549.1
+    ]
+  },
+  "full_stats": {
+    "cues": 227,
+    "min_dur": 0.07,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2590.4
+    ]
+  },
+  "wall_sec": 98.0,
+  "generated_at": "2026-12-11 11:52:45"
+}

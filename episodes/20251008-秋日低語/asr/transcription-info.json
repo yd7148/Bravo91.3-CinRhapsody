@@ -1,0 +1,47 @@
+{
+  "file": "20251008星夜狂想曲-「秋日低語」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2890.1,
+  "elapsed_sec": 49.99,
+  "rtf": 0.0173,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 122.0,
+      "peak_mb": 7505.0,
+      "delta_mb": 7383.0
+    }
+  },
+  "segments": 109,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 72,
+    "min_dur": 0.36,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2641.1
+    ]
+  },
+  "full_stats": {
+    "cues": 102,
+    "min_dur": 0.05,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2642.5
+    ]
+  },
+  "wall_sec": 63.6,
+  "generated_at": "2026-12-11 11:11:17"
+}

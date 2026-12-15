@@ -1,0 +1,47 @@
+{
+  "file": "20260603星夜狂想曲-「Good Songwriting」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3316.49,
+  "elapsed_sec": 131.46,
+  "rtf": 0.0396,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7627.0,
+      "delta_mb": 7513.0
+    }
+  },
+  "segments": 421,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 91,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 131,
+    "min_dur": 0.12,
+    "max_dur": 7.76,
+    "span": [
+      21.3,
+      3218.4
+    ]
+  },
+  "full_stats": {
+    "cues": 405,
+    "min_dur": 0.08,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      3297.7
+    ]
+  },
+  "wall_sec": 145.3,
+  "generated_at": "2026-12-11 10:14:59"
+}

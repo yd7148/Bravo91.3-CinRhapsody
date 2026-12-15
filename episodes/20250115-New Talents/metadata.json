@@ -1,0 +1,247 @@
+{
+  "date": "20250115",
+  "theme": "New Talents",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28026",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28026",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250115星夜狂想曲-「New Talents」",
+    "program_line": "李欣芸 - 20250115星夜狂想曲-「New Talents」 01/15 星夜狂想曲「New Talents」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250115-New Talents"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，這個二零二五的一月，嗯，我們今天來聽什麼呢？我想了半天，決定要來聽一些新歌。對，當然二零二五的一開始，我們來關注一下，好，最新發行的或是有一些新人，哎，其實蠻值得期待的哦。呃，我自己很喜歡研究新人，哈，或是聽一些新歌，總會也希望接近年輕人，希望聽到有一些新的 talents。好，我們首先來聽的，啊，我播送的是 Sarah Sarah Case 的 Bench Sitter。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Bench Sitter",
+      "artist_zh": "莎拉·凱斯",
+      "artist_en": "Sara Kays",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "01:28",
+      "lyrics_excerpt": "They said that we're too good for you.And she doesn't know the half of what you put me through.I'm doing all the shit I …"
+    },
+    {
+      "n": 2,
+      "title": "Bored",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Show Me Off",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "08:00",
+      "lyrics_excerpt": "Likes kissing me in his car when it's late and it's dark.He likes holding me in his bed. Shut the door. Turn the lock.He…"
+    },
+    {
+      "n": 4,
+      "title": "I'm Not Gonna Cry",
+      "artist_zh": "傑西婭",
+      "artist_en": "Jessia",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "11:23",
+      "lyrics_excerpt": "Don't ask me how I'm doing.When I got your baggage under my eyes.You wanna know who I've been screwing?Babe, I'm just tr…"
+    },
+    {
+      "n": 5,
+      "title": "Different People",
+      "artist_zh": "傑西婭",
+      "artist_en": "Jessia",
+      "album_zh": "Okay With Every Part",
+      "album_en": "Okay With Every Part",
+      "lyric_time": "14:16",
+      "lyrics_excerpt": "Some days.I never knew a heart could.This time, really feels like it's the end.Control over.Kissing.Try"
+    },
+    {
+      "n": 6,
+      "title": "IT girl",
+      "artist_zh": "",
+      "artist_en": "JADE",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "18:52",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 7,
+      "title": "No More Hiding",
+      "artist_zh": "SZA",
+      "artist_en": "",
+      "album_zh": "SOS Deluxe: LANA",
+      "album_en": "",
+      "lyric_time": "27:58",
+      "lyrics_excerpt": "Last night you called on accident.Falling on the other end.Never.New Talents.The fool can you know it?That we're doing s…"
+    },
+    {
+      "n": 8,
+      "title": "What Do I Do",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Kill Bill",
+      "artist_zh": "SZA",
+      "artist_en": "",
+      "album_zh": "SOS",
+      "album_en": "",
+      "lyric_time": "31:58",
+      "lyrics_excerpt": "Are the.Who's at the farmer's market with your perfect peach? Now I'm in the middle of the night.And are you like?Now, g…"
+    },
+    {
+      "n": 10,
+      "title": "Palco(ft. Joao Gomes)",
+      "artist_zh": "吉貝托·吉爾",
+      "artist_en": "Gilberto Gil",
+      "album_zh": "PALCO",
+      "album_en": "PALCO",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Farolito (Ft. Gilberto Gil)",
+      "artist_zh": "娜塔麗婭·拉佛卡德",
+      "artist_en": "Natalia Lafourcade",
+      "album_zh": "Mujer divina, homenaje a Agustin Lara",
+      "album_en": "Mujer divina, homenaje a Agustin Lara",
+      "lyric_time": "34:50",
+      "lyrics_excerpt": "Tudo nesse palco, minha alma cheira tango.New talents.New Talents.Clara, só quem é Clara e vi.Pode ver.Jaguo a minha ban…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 88.824,
+      "track": 0,
+      "text": "They said that we're too good for you.And she doesn't know the half of what you put me through.I'm doing all the shit I …"
+    },
+    {
+      "start": 288.888,
+      "track": null,
+      "text": "Tell me more about where you grew up. Do you think your folks are still in love? What's the furthest distance you could …"
+    },
+    {
+      "start": 360.408,
+      "track": null,
+      "text": "I don't even know.Would say.So.Things you could bring.Would you bring a book?"
+    },
+    {
+      "start": 480.344,
+      "track": 2,
+      "text": "Likes kissing me in his car when it's late and it's dark.He likes holding me in his bed. Shut the door. Turn the lock.He…"
+    },
+    {
+      "start": 641.56,
+      "track": null,
+      "text": "It's all."
+    },
+    {
+      "start": 683.512,
+      "track": 3,
+      "text": "Don't ask me how I'm doing.When I got your baggage under my eyes.You wanna know who I've been screwing?Babe, I'm just tr…"
+    },
+    {
+      "start": 768.376,
+      "track": null,
+      "text": "Wake up, gluing all the.I'm not."
+    },
+    {
+      "start": 856.344,
+      "track": 4,
+      "text": "Some days.I never knew a heart could.This time, really feels like it's the end.Control over.Kissing.Try."
+    },
+    {
+      "start": 910.36,
+      "track": null,
+      "text": "Didn't think I'd see it.Kissing."
+    },
+    {
+      "start": 951.032,
+      "track": null,
+      "text": "Like you never broke my heart.Reasons keep.Pretend like we could never fall apart, but are you kissing different?Try.Eve…"
+    },
+    {
+      "start": 1132.248,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1235.256,
+      "track": null,
+      "text": "Such a thing."
+    },
+    {
+      "start": 1678.52,
+      "track": 6,
+      "text": "Last night you called on accident.Falling on the other end.Never.New Talents.The fool can you know it?That we're doing s…"
+    },
+    {
+      "start": 1764.44,
+      "track": null,
+      "text": "Let the music.Fling the wind too far.Hear Music.So.With the rhythm.Hear Music.Let it show.With you right now.Right now.W…"
+    },
+    {
+      "start": 1875.224,
+      "track": 8,
+      "text": "New Talents.So much."
+    },
+    {
+      "start": 1918.328,
+      "track": 8,
+      "text": "Are the.Who's at the farmer's market with your perfect peach? Now I'm in the middle of the night.And are you like?Now, g…"
+    },
+    {
+      "start": 2045.656,
+      "track": 10,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2090.424,
+      "track": 10,
+      "text": "Tudo nesse palco, minha alma cheira tango.New talents.New Talents.Clara, só quem é Clara e vi.Pode ver.Jaguo a minha ban…"
+    },
+    {
+      "start": 2160.728,
+      "track": null,
+      "text": "Se que muitos têm na testa o Deus só comum.New Talents.Trago um cesto de alegrias e."
+    },
+    {
+      "start": 2668.248,
+      "track": 10,
+      "text": "Apenas mis calles de si.The.Cuántas noches me has visto llorando, llamando a su puerta.New Talents.Dreams of love.Es que…"
+    },
+    {
+      "start": 2795.96,
+      "track": null,
+      "text": "New Talents.Violento.New Talents."
+    },
+    {
+      "start": 2852.76,
+      "track": null,
+      "text": "See."
+    }
+  ]
+}

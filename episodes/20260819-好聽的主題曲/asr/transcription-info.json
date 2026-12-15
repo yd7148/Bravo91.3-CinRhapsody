@@ -1,0 +1,47 @@
+{
+  "file": "20260819星夜狂想曲-「好聽的主題曲」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3259.49,
+  "elapsed_sec": 75.4,
+  "rtf": 0.0231,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7713.0,
+      "delta_mb": 7599.0
+    }
+  },
+  "segments": 185,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 81,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 119,
+    "min_dur": 0.13,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2946.1
+    ]
+  },
+  "full_stats": {
+    "cues": 179,
+    "min_dur": 0.11,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3148.7
+    ]
+  },
+  "wall_sec": 89.2,
+  "generated_at": "2026-12-11 09:56:53"
+}

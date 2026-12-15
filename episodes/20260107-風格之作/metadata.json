@@ -1,0 +1,207 @@
+{
+  "date": "20260107",
+  "theme": "風格之作",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29379",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29379",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260107星夜狂想曲-「風格之作」",
+    "program_line": "李欣芸 - 20260107星夜狂想曲-「風格之作」 01/07 星夜狂想曲「風格之作」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260107-風格之作"
+  },
+  "summary": "歡迎收聽今晚的《星夜狂想曲》。最近我在找一些我之前看過的電影，哈，可能是因為我在大學教書吧，哈，有時候常常會跟同學分享一下這個電影音樂。那有同學，哎，我這個碩班的學生真的還蠻認真的，他們會說，哎，老師你開一點這個影片的片單啊，或是這個歌單，我們想要看看，呃，你平常喜歡的作品是什麼，或者說有什麼好推薦的。那今天我就做了一集這個風格之作的配樂。嗯，其實我們聽電影音樂，有時候會覺得哦，大概都是這種管絃樂吧，一定要很澎湃、很呃有豪華氣勢的啊，才能夠駕馭的些史詩的電影啊、科幻的啊、奇幻的系列。但是呢，其實近來哈，這最近幾年蠻流行，就是由搖滾樂團哦，或是這種流行音樂的這種概念，其實也可以完成整張這個電影配樂耶。嗯，我們首先來聽的這個是呃，我為大家所挑選出來我自己的愛作哈。我真的看了這部電影的時候，哇，對於這個配樂之大膽之實驗，而且好扣緊這個劇情哦，我非常喜歡一個呃由 Grizzly Bear 這個後搖團所做的 Blue Valentine…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "In Ear Park",
+      "artist_zh": "Department Of Eagles",
+      "artist_en": "Department Of Eagles",
+      "album_zh": "藍色情人節電影原聲帶",
+      "album_en": "Blue Valentine (Original Motion Picture Soundtrack)",
+      "lyric_time": "07:21",
+      "lyrics_excerpt": "Easier"
+    },
+    {
+      "n": 2,
+      "title": "Easier",
+      "artist_zh": "灰熊樂團",
+      "artist_en": "Grizzly Bear",
+      "album_zh": "藍色情人節電影原聲帶",
+      "album_en": "Blue Valentine (Original Motion Picture Soundtrack)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Lullabye (Instrumental)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "I Live With You",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "You Always Hurt The Ones You Love",
+      "artist_zh": "雷恩·葛斯林",
+      "artist_en": "Ryan Gosling",
+      "album_zh": "藍色情人節電影原聲帶",
+      "album_en": "Blue Valentine (Original Motion Picture Soundtrack)",
+      "lyric_time": "21:24",
+      "lyrics_excerpt": "Stay.Is a.Crush it.Until the petals fall.You're actually good.Slow dance to this part.And if I were old.Your heart last …"
+    },
+    {
+      "n": 6,
+      "title": "You and Me",
+      "artist_zh": "Penny & The Quarters",
+      "artist_en": "Penny & The Quarters",
+      "album_zh": "藍色情人節電影原聲帶",
+      "album_en": "Blue Valentine (Original Motion Picture Soundtrack)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Shift",
+      "artist_zh": "灰熊樂團",
+      "artist_en": "Grizzly Bear",
+      "album_zh": "藍色情人節電影原聲帶",
+      "album_en": "Blue Valentine (Original Motion Picture Soundtrack)",
+      "lyric_time": "29:49",
+      "lyrics_excerpt": "Try and fight.Starry Night.Give me.This is like"
+    },
+    {
+      "n": 8,
+      "title": "Alligator",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Lullabye",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "I’ll Follow Tomorrow",
+      "artist_zh": "強尼·格林伍德",
+      "artist_en": "Jonny Greenwood",
+      "album_zh": "霓裳魅影",
+      "album_en": "Phantom Thread (Soundtrack)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "House of Woodcock",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "If You Rescue Me",
+      "artist_zh": "吉恩-米歇爾·貝爾納",
+      "artist_en": "Jean-Michel Bernard",
+      "album_zh": "戀愛夢遊中電影原聲帶",
+      "album_en": "The Science of Sleep (Soundtrack)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Thème Générique Fin \"Golden The Pony Boy\"",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 441.816,
+      "track": 0,
+      "text": "Easier."
+    },
+    {
+      "start": 1284.44,
+      "track": 4,
+      "text": "Stay.Is a.Crush it.Until the petals fall.You're actually good.Slow dance to this part.And if I were old.Your heart last …"
+    },
+    {
+      "start": 1389.144,
+      "track": 4,
+      "text": "Nobody.But you are."
+    },
+    {
+      "start": 1454.232,
+      "track": null,
+      "text": "Say it."
+    },
+    {
+      "start": 1773.336,
+      "track": 6,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1789.688,
+      "track": 6,
+      "text": "Try and fight.Starry Night.Give me.This is like."
+    },
+    {
+      "start": 2076.664,
+      "track": null,
+      "text": "Style之作。"
+    },
+    {
+      "start": 2423.192,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2863.064,
+      "track": null,
+      "text": "Kids are playing.Such fun.I wish it could happen to me.Have to be.The cars drive so fast, and the people are mean.And so…"
+    },
+    {
+      "start": 2958.648,
+      "track": null,
+      "text": "Someday I know.A very special gift.So if you're asking."
+    }
+  ]
+}

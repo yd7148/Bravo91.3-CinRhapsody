@@ -1,0 +1,47 @@
+{
+  "file": "20250319星夜狂想曲-「獨立女聲」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2794.32,
+  "elapsed_sec": 42.3,
+  "rtf": 0.0151,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 2979.0,
+      "peak_mb": 7493.0,
+      "delta_mb": 4514.0
+    }
+  },
+  "segments": 90,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 83,
+    "min_dur": 1.03,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2590.3
+    ]
+  },
+  "full_stats": {
+    "cues": 88,
+    "min_dur": 0.04,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2590.3
+    ]
+  },
+  "wall_sec": 55.2,
+  "generated_at": "2026-12-11 11:55:39"
+}

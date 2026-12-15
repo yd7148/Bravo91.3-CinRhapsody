@@ -1,0 +1,132 @@
+{
+  "date": "20260805",
+  "theme": "Peter Erskine",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30170",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30170",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260805星夜狂想曲-「Peter Erskine」",
+    "program_line": "李欣芸 - 20260805星夜狂想曲-「Peter Erskine」 08/05 星夜狂想曲「Peter Erskine」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260805-Peter Erskine"
+  },
+  "summary": "聽眾朋友，晚安！我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。最近暑假大家做什麼活動呢？哎，我們這個兩廳院好像每年都有辦這個啊夏日的爵士音樂節哦。我在節目當中介紹這些有趣的活動，其實我不是兩廳院的人啊，我也沒有要幫他們宣傳什麼。但是呢，我每次看到這個節目單的時候，我就會覺得，嗯，這個我想聽，那個我想聽。好，那今年呢，有一場我覺得也蠻值得推薦給大家，也就是這個 Peter Erskine 哈，這個鼓手要來到臺灣呢。呃，他曾經是 Weather Report 這個樂團的鼓手哦。好，那其實每年我相信他們在選這些卡司的時候，一定都煞費苦心哈。嗯，我們先來聽一段這個 Peter Erskine 的作品，這是二零二六年的 Peregrine。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Gumbo Time",
+      "artist_zh": "彼得・厄斯金",
+      "artist_en": "Peter Erskine",
+      "album_zh": "遊隼",
+      "album_en": "Peregrine",
+      "lyric_time": "09:06",
+      "lyrics_excerpt": "Puppy"
+    },
+    {
+      "n": 2,
+      "title": "Bop Be",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "On The Lake",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Each Breath",
+      "artist_zh": "伊羅・蘭塔拉、拉爾斯・丹尼爾森、彼得・厄斯金",
+      "artist_en": "Iiro Rantala with Lars Danielsson & Peter Erskine",
+      "album_zh": "How Long Is Now?",
+      "album_en": "How Long Is Now?",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Terraces",
+      "artist_zh": "彼得・厄斯金、帕勒・丹尼爾森、約翰・泰勒",
+      "artist_en": "Peter Erskine、Palle Danielsson、John Taylor",
+      "album_zh": "一如往昔",
+      "album_en": "As It Was",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Lost Page",
+      "artist_zh": "彼得・厄斯金",
+      "artist_en": "Peter Erskine",
+      "album_zh": "Dr. Um",
+      "album_en": "Dr. Um",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "For The Time Being",
+      "artist_zh": "彼得・厄斯金",
+      "artist_en": "Peter Erskine",
+      "album_zh": "此時此刻",
+      "album_en": "Time Being",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "David's Blues",
+      "artist_zh": "彼得・厄斯金",
+      "artist_en": "Peter Erskine",
+      "album_zh": "維洛那四紳士",
+      "album_en": "Four Gentlemen of Verona",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "When I Fall in Love",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "The Honeymoon",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 546.424,
+      "track": 0,
+      "text": "Puppy."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "file": "20260422星夜狂想曲-「A Night Out With You」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3346.08,
+  "elapsed_sec": 62.43,
+  "rtf": 0.0187,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 8165.0,
+      "delta_mb": 8051.0
+    }
+  },
+  "segments": 146,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 95,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 105,
+    "min_dur": 0.43,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2592.9
+    ]
+  },
+  "full_stats": {
+    "cues": 141,
+    "min_dur": 0.09,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2592.9
+    ]
+  },
+  "wall_sec": 76.2,
+  "generated_at": "2026-12-11 10:23:27"
+}

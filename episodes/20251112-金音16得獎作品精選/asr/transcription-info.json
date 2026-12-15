@@ -1,0 +1,47 @@
+{
+  "file": "20251112星夜狂想曲-「金音16得獎作品精選」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3132.0,
+  "elapsed_sec": 94.07,
+  "rtf": 0.03,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7901.0,
+      "delta_mb": 7776.0
+    }
+  },
+  "segments": 225,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 85,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 188,
+    "min_dur": 0.44,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2894.3
+    ]
+  },
+  "full_stats": {
+    "cues": 220,
+    "min_dur": 0.04,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3036.5
+    ]
+  },
+  "wall_sec": 107.4,
+  "generated_at": "2026-12-11 11:03:17"
+}

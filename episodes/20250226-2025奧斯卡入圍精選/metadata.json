@@ -1,0 +1,237 @@
+{
+  "date": "20250226",
+  "theme": "2025奧斯卡入圍精選",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28191",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28191",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250226星夜狂想曲-「2025奧斯卡入圍精選」",
+    "program_line": "李欣芸 - 20250226星夜狂想曲-「2025奧斯卡入圍精選」 02/26 星夜狂想曲「2025奧斯卡入圍精選」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250226-2025奧斯卡入圍精選"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，今天要跟大家聽什麼呢？我好興奮哦，準備這一集。嗯，我自己覺得非常精彩。為什麼？至少啊，我今天準備的這些歌曲，可是去年的所有的電影的原創音樂、原創歌曲的精華版哦。那可見是多少作曲家挑出來的入圍名單？沒錯，今天就是要跟大家來欣賞一下奧斯卡金像獎今年入圍的作品。那每年其實到二三月，我都會非常關注這個入圍的名單啊，因為呢，哎，總會在這裡面的作曲家跟作品當中會發現一些新星，呃，會發現一些哎從來沒有看過的作曲家的名字。哎，怎麼入圍了？他們是誰啊？他們呃為什麼會寫出這麼美妙的音樂，這麼精彩的電影歌曲？好，今天我把原創歌曲跟音樂做成一集，所以是精華中的精華，大家一定要陪我一起來聆聽。呃，這一小時的音樂，首先我們要來講的是，哇，今年這一部片子也是受到大家的矚目，而且呢，主唱他的呃原創歌曲，這一位是我們非常非常熟悉的呃老將哈，也是我自己覺得在寫歌的路上一個模範一個前輩，他是誰？Elton John，一起來聆聽…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Never Too Late",
+      "artist_zh": "艾爾頓·強",
+      "artist_en": "Elton John",
+      "album_zh": "艾爾頓強：永不太遲主題曲",
+      "album_en": "Elton John: Never Too Late",
+      "lyric_time": "02:32",
+      "lyrics_excerpt": "It's never too late.Why.Open sleigh.A kiss from a stranger.A thousand first days.You're a lion, baby. To hell with heave…"
+    },
+    {
+      "n": 2,
+      "title": "It Ain’t Me, Babe",
+      "artist_zh": "提摩西·夏勒梅、莫妮卡·巴巴羅",
+      "artist_en": "Timothee Chalamet、Monica Barbaro",
+      "album_zh": "巴布狄倫：搖滾詩人 原聲帶",
+      "album_en": "A Complete Unknown OST",
+      "lyric_time": "07:14",
+      "lyrics_excerpt": "Go.From.At your own chosen.Speed.I'm not the one.Babe.I am not.You.You say you're.Never weak.But I know.Strong.To protec…"
+    },
+    {
+      "n": 3,
+      "title": "El Mal",
+      "artist_zh": "柔伊·莎達娜、卡拉·索菲亞·賈斯康、卡米爾",
+      "artist_en": "Zoe Saldana、Karla Sofia Gason、Camille",
+      "album_zh": "璀璨女人夢原聲帶",
+      "album_en": "Emilia Pérez OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Mi Camino",
+      "artist_zh": "席琳娜·戈梅茲",
+      "artist_en": "Selena Gomez",
+      "album_zh": "璀璨女人夢原聲帶",
+      "album_en": "Emilia Pérez OST",
+      "lyric_time": "15:36",
+      "lyrics_excerpt": "See me.You're my paradise.Es mi dolor sin demandosetimo cielo. Es mi cielo si me equivoco de camino igual.When the.I.Muc…"
+    },
+    {
+      "n": 5,
+      "title": "La Vaginoplastia",
+      "artist_zh": "柔伊·莎達娜",
+      "artist_en": "Zoe Saldana",
+      "album_zh": "璀璨女人夢原聲帶",
+      "album_en": "Emilia Pérez OST",
+      "lyric_time": "20:06",
+      "lyrics_excerpt": "Nice to meet you. I'd like to know about exchange operations. I see. I see.Man to woman, or woman to man. Man to woman, …"
+    },
+    {
+      "n": 6,
+      "title": "Like a Bird",
+      "artist_zh": "阿德里安·克薩達、亞伯拉罕·亞歷山大",
+      "artist_en": "Adrian Quesada、Abraham Alexander",
+      "album_zh": "辛辛監獄劇團 主題曲",
+      "album_en": "Sing, Sing Theme Song",
+      "lyric_time": "23:44",
+      "lyrics_excerpt": "Try, try, try.Fly like.Fly, fly, fly.I'll give you my word.I try, try, try.Fly like a bird.Fly, fly, fly, fly.I'll give …"
+    },
+    {
+      "n": 7,
+      "title": "The Journey",
+      "artist_zh": "H.E.R.",
+      "artist_en": "",
+      "album_zh": "The Six Triple Eight Theme Song",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Arrival at Shiz University＋Train to Emerald City",
+      "artist_zh": "約翰·包威爾、史蒂芬·許瓦茲",
+      "artist_en": "John Powell、Stephen Schwartz",
+      "album_zh": "魔法壞女巫原聲帶",
+      "album_en": "Wicked",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Walk Through Rain+ Innocent",
+      "artist_zh": "沃爾克貝特曼",
+      "artist_en": "Volker Bertelmann",
+      "album_zh": "秘密會議原聲帶",
+      "album_en": "Conclave OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Library",
+      "artist_zh": "丹尼爾·布隆伯格",
+      "artist_en": "Daniel Blumberg",
+      "album_zh": "粗獷派建築師原聲帶",
+      "album_en": "The Brutalist OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "The Island+ Brightbill+You’re His Mother Now",
+      "artist_zh": "克里斯·鮑爾斯",
+      "artist_en": "Kris Bowers",
+      "album_zh": "荒野機器人原聲帶",
+      "album_en": "The Wild Robot OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Kiss the Sky",
+      "artist_zh": "瑪倫·莫里斯",
+      "artist_en": "Maren Morris",
+      "album_zh": "荒野機器人主題曲",
+      "album_en": "The Wild Robot Theme Song",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 152.56799999999998,
+      "track": 0,
+      "text": "It's never too late.Why.Open sleigh.A kiss from a stranger.A thousand first days.You're a lion, baby. To hell with heave…"
+    },
+    {
+      "start": 304.28,
+      "track": null,
+      "text": "Here to slide.From a stranger.A thousand thirsty."
+    },
+    {
+      "start": 434.936,
+      "track": 1,
+      "text": "Go.From.At your own chosen.Speed.I'm not the one.Babe.I am not.You.You say you're.Never weak.But I know.Strong.To protec…"
+    },
+    {
+      "start": 554.008,
+      "track": null,
+      "text": "We are looking for."
+    },
+    {
+      "start": 573.4,
+      "track": null,
+      "text": "Everything inside.In here, moving.Say.He'll pick you up.If I.And you come.If we're not in love."
+    },
+    {
+      "start": 692.6,
+      "track": null,
+      "text": "So sin familia, achingar, y qué hicieron con esos cadáveres?Miren al juez Santos, miren lo no importa nada. Solo los niñ…"
+    },
+    {
+      "start": 741.56,
+      "track": null,
+      "text": "Mario de Educa.Hisque pública es bestial.Las empresas fantasmas hoy sus contratos sí sí son reales, pero las isquedescue…"
+    },
+    {
+      "start": 805.336,
+      "track": null,
+      "text": "Todo retraso de pago acabará sentado en la silla de ruedas. Lo sabe bien el que perdió su mano. Se muy puntual si eres c…"
+    },
+    {
+      "start": 936.888,
+      "track": 3,
+      "text": "See me.You're my paradise.Es mi dolor sin demandosetimo cielo. Es mi cielo si me equivoco de camino igual.When the.I.Muc…"
+    },
+    {
+      "start": 1013.976,
+      "track": null,
+      "text": "Get it real soon.So."
+    },
+    {
+      "start": 1206.136,
+      "track": 4,
+      "text": "Nice to meet you. I'd like to know about exchange operations. I see. I see.Man to woman, or woman to man. Man to woman, …"
+    },
+    {
+      "start": 1424.76,
+      "track": 5,
+      "text": "Try, try, try.Fly like.Fly, fly, fly.I'll give you my word.I try, try, try.Fly like a bird.Fly, fly, fly, fly.I'll give …"
+    },
+    {
+      "start": 1630.84,
+      "track": null,
+      "text": "You'll never make it through.Felt just like the world just turned its back on you.Didn't.Stop you! All the times you cou…"
+    },
+    {
+      "start": 1691.064,
+      "track": null,
+      "text": "If I.Times they thought that they could hold you back.But you've always known there was no chance of that. You made.Too …"
+    },
+    {
+      "start": 3111.672,
+      "track": null,
+      "text": "The unfamiliar road.Be the same place you get lost and find yourself.There might be bombs. There might be bruises, but a…"
+    },
+    {
+      "start": 3180.152,
+      "track": null,
+      "text": "My darling.Try.Kiss the sky.Coming to you like a spark that starts a fire, and you.But ideas can only.If you always keep…"
+    },
+    {
+      "start": 3228.76,
+      "track": null,
+      "text": "Guess you're so far.If you look, you'll feel.You can.She."
+    },
+    {
+      "start": 3267.416,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "date": "20250806",
+  "theme": "Ivy",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28800",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28800",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250806星夜狂想曲-「Ivy」",
+    "program_line": "李欣芸 - 20250806星夜狂想曲-「Ivy」 08/06 星夜狂想曲「Ivy」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250806-Ivy"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇！最近我發現我的一個愛團哈，一個來自紐約的三人組，他們在二零二五又有新專輯要發行了，這個讓我非常的興奮。因為你知道，有時候這個呃兩千年左右喜歡的樂團，以為他們已經呃這個退隱啦，或是不見啦，呃沉寂已久哦，原來他們還正在。做音樂呢，好還繼續的有新作，這讓我非常的興奮。這個就是常春藤樂團，不曉得聽眾朋友有沒有聽過我播這個 Ivy 呢？嗯，其實有好一陣子沒有聽他們的音樂了。不過呢，呃，在我手上的這張，因為上個禮拜有做了一些歌曲是有翻唱的。那這個常春藤樂團他們又有自己的創作，但是呢，當他們來翻唱別人的歌曲的時候，哇，別有一番風味。今天我們先來聽聽這個 Guest Room 這張專輯。好，這張專輯很特別，它的這個唱片封面是有點像一個鑰匙的圖案。好，那為什麼要用一個鑰匙呢？其實它就是好像客房，也就是呢，哎，來坐哈，有空來坐哈，午音來在來聽聽他們呃演唱別人的歌曲。好，所以我們首先呢，我先來播一個The…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Let’s Go to Bed",
+      "artist_zh": "The Cure",
+      "artist_en": "",
+      "album_zh": "Japanese Whispers",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Let’s Go to Bed",
+      "artist_zh": "常春藤樂團",
+      "artist_en": "Ivy",
+      "album_zh": "客房",
+      "album_en": "Guestroom",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Kite",
+      "artist_zh": "尼克·海沃德",
+      "artist_en": "Nick Heyward",
+      "album_zh": "從週一到週日",
+      "album_en": "From Monday to Sunday",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Kite",
+      "artist_zh": "常春藤樂團",
+      "artist_en": "Ivy",
+      "album_zh": "客房",
+      "album_en": "Guestroom",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "I Don't Know Why I Love You",
+      "artist_zh": "The House of Love",
+      "artist_en": "",
+      "album_zh": "The House of Love",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "I Don't Know Why I Love You",
+      "artist_zh": "常春藤樂團",
+      "artist_en": "Ivy",
+      "album_zh": "客房",
+      "album_en": "Guestroom",
+      "lyric_time": "23:06",
+      "lyrics_excerpt": "I don't know why.Ivy.Every.Ivy"
+    },
+    {
+      "n": 7,
+      "title": "Digging Your Scene",
+      "artist_zh": "The Blow Monkeys",
+      "artist_en": "",
+      "album_zh": "Animal Magic",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Digging Your Scene",
+      "artist_zh": "常春藤樂團",
+      "artist_en": "Ivy",
+      "album_zh": "客房",
+      "album_en": "Guestroom",
+      "lyric_time": "34:49",
+      "lyrics_excerpt": "Quand Boeing sur mon train.Ivy.一首《Ivy》。Je chante pour les transistors.Se recite l'étrange histoire.Ivy.Ivy.Tu sais ces p…"
+    },
+    {
+      "n": 9,
+      "title": "L'Anamour",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "The Best Thing",
+      "artist_zh": "常春藤樂團",
+      "artist_en": "Ivy",
+      "album_zh": "Apartment Life",
+      "album_en": "Apartment Life",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "I’ve Got a Feeling",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "This Is the Day",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 1386.36,
+      "track": 5,
+      "text": "I don't know why.Ivy.Every.Ivy."
+    },
+    {
+      "start": 1423.0,
+      "track": 5,
+      "text": "When you got."
+    },
+    {
+      "start": 2089.624,
+      "track": 7,
+      "text": "Quand Boeing sur mon train.Ivy.一首《Ivy》。Je chante pour les transistors.Se recite l'étrange histoire.Ivy.Ivy.Tu sais ces p…"
+    },
+    {
+      "start": 2186.68,
+      "track": null,
+      "text": "Ivy.Ivy."
+    },
+    {
+      "start": 2732.248,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2781.816,
+      "track": null,
+      "text": "She's never coming back."
+    }
+  ]
+}

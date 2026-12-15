@@ -1,0 +1,47 @@
+{
+  "file": "20260121星夜狂想曲-「春城小唱」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3090.89,
+  "elapsed_sec": 94.72,
+  "rtf": 0.0306,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7223.0,
+      "delta_mb": 7098.0
+    }
+  },
+  "segments": 226,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 206,
+    "min_dur": 0.16,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2893.6
+    ]
+  },
+  "full_stats": {
+    "cues": 214,
+    "min_dur": 0.16,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2893.6
+    ]
+  },
+  "wall_sec": 108.1,
+  "generated_at": "2026-12-11 10:48:02"
+}

@@ -1,0 +1,197 @@
+{
+  "date": "20250716",
+  "theme": "夏日節奏",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28720",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28720",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250716星夜狂想曲-「夏日節奏」",
+    "program_line": "李欣芸 - 20250716星夜狂想曲-「夏日節奏」 07/16 星夜狂想曲「夏日節奏」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250716-夏日節奏"
+  },
+  "summary": "有朋友。好，歡迎收聽《星夜狂想曲》，我是李欣芸。最近炎炎夏日，大家愛聽什麼呢？呃，今天我選播了一些比較愉悅哈，然後比較輕鬆節奏的，因為夏天嘛，總會覺得哇好悶熱，到底要聽什麼音樂好呢？大家暑假開始了哈，呃，有什麼計劃嗎？嗯，我覺得夏天待在室內的時候，就一定得要吹冷氣哈，要不然會覺得火氣很大，啊，好悶熱。或是如果聽眾朋友有機會可以外出走走，哈，會覺得哇，夏天去看夕陽是最爽快的事情啊，會覺得黃昏的時候吧，大概四點半以後五點，哈，最近的這個日落都比較晚一點，那可以去海邊走走啊。其實臺北是我覺得呃蠻得天獨厚的，就是跟世界其他的國際都市比的話，我們好像蠻快就可以到這個戶外去。呃，開個半個小時，說不定就可以上陽明山啊。開個四十分鐘，說不定就可以到這個九份吶，到那個北海岸啊，呃，石門吶，金山去走一走。好，今天呢，我要準備的一些音樂，我覺得很適合大家，呃，夏天的時候外出的時候在車上播放的音樂。這種節奏呢，聽起來呢比較慵懶，呃，比較 chill 一…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Get Up, Stand Up",
+      "artist_zh": "巴布·馬利與痛哭者",
+      "artist_en": "Bob Marley & The Wailers",
+      "album_zh": "雷鬼之父：音樂無國界",
+      "album_en": "One Love Soundtrack",
+      "lyric_time": "03:04",
+      "lyrics_excerpt": "Stand up for your right.Get up, stand up.Get up, stand up.Keep on the fight.It's a call.Stand up for your right.Get up"
+    },
+    {
+      "n": 2,
+      "title": "Jamming",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Sweat (A La La La La Long)",
+      "artist_zh": "",
+      "artist_en": "Inner Circle",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Summer Jammin’",
+      "artist_zh": "Inner Circle",
+      "artist_en": "",
+      "album_zh": "Reggae Dancer",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Walking On the Moon",
+      "artist_zh": "警察合唱團",
+      "artist_en": "The Police",
+      "album_zh": "白人雷鬼",
+      "album_en": "Reggarra De Blanc",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Kingston Town",
+      "artist_zh": "UB40",
+      "artist_en": "",
+      "album_zh": "Labour of Love II",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Brighter Days",
+      "artist_zh": "Collie Buddz",
+      "artist_en": "",
+      "album_zh": "Take It Easy",
+      "album_en": "",
+      "lyric_time": "32:58",
+      "lyrics_excerpt": "No people up the wall try push me button. Get me off and stay focused. Be with the progress. Listen on the time we go as…"
+    },
+    {
+      "n": 8,
+      "title": "Made For Your Love＋Inna Mood",
+      "artist_zh": "朱利安·馬利、安泰俄斯",
+      "artist_en": "Julian Marley、Antaeus",
+      "album_zh": "Colors of Royal",
+      "album_en": "Colors of Royal",
+      "lyric_time": "36:42",
+      "lyrics_excerpt": "Oh, girl.Yeah"
+    },
+    {
+      "n": 9,
+      "title": "5 days of TEQUILA",
+      "artist_zh": "東京斯卡樂園",
+      "artist_en": "Tokyo Ska Paradise Orchestra",
+      "album_zh": "Full-Tension Beaters",
+      "album_en": "Full-Tension Beaters",
+      "lyric_time": "48:37",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 10,
+      "title": "翻過來的橘子",
+      "artist_zh": "東京斯卡樂園",
+      "artist_en": "Tokyo Ska Paradise Orchestra",
+      "album_zh": "Stompin’ On DOWN BEAT ALLEY",
+      "album_en": "Stompin’ On DOWN BEAT ALLEY",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 184.312,
+      "track": 0,
+      "text": "Stand up for your right.Get up, stand up.Get up, stand up.Keep on the fight.It's a call.Stand up for your right.Get up."
+    },
+    {
+      "start": 267.608,
+      "track": null,
+      "text": "And make everybody feel high.You stand up.Stand up for your right.Of the night.Stand up for your right, Lord.We're sick …"
+    },
+    {
+      "start": 481.816,
+      "track": 0,
+      "text": "We jump.Cause every."
+    },
+    {
+      "start": 560.856,
+      "track": null,
+      "text": "Getting Mount Zion.Rules all creation everywhere."
+    },
+    {
+      "start": 597.144,
+      "track": null,
+      "text": "So."
+    },
+    {
+      "start": 758.136,
+      "track": null,
+      "text": "I've been watching you, a la la la la long, a la la la la long, longly long long long. Come on.La la la la la."
+    },
+    {
+      "start": 1955.256,
+      "track": 6,
+      "text": "Try my best to stay.And all."
+    },
+    {
+      "start": 1978.968,
+      "track": 6,
+      "text": "No people up the wall try push me button. Get me off and stay focused. Be with the progress. Listen on the time we go as…"
+    },
+    {
+      "start": 2029.528,
+      "track": null,
+      "text": "Step, lock it, sing me up.If I listen to none of them, anything like.Brings home me ever ready.Feel good vibes around me…"
+    },
+    {
+      "start": 2202.968,
+      "track": 7,
+      "text": "Oh, girl.Yeah."
+    },
+    {
+      "start": 2260.28,
+      "track": null,
+      "text": "Ordains."
+    },
+    {
+      "start": 2388.856,
+      "track": null,
+      "text": "Another day.Present yourself in a public.I wanna say the closer you come to me, the more I need your remedy.This love's …"
+    },
+    {
+      "start": 2432.504,
+      "track": null,
+      "text": "To be.Right till I'm on.Sheamus.I'm in herbs. I'm in vital juice. Yeah, I'm on.I'm in the mood.With me dancing shoes.Mak…"
+    },
+    {
+      "start": 2917.72,
+      "track": 8,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

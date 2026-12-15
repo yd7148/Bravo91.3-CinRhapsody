@@ -1,0 +1,217 @@
+{
+  "date": "20250312",
+  "theme": "春暖花開",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28246",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28246",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250312星夜狂想曲-「春暖花開」",
+    "program_line": "李欣芸 - 20250312星夜狂想曲-「春暖花開」 03/12 星夜狂想曲「春暖花開」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250312-春暖花開"
+  },
+  "summary": "我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。哇，這個天氣最近有沒有覺得常常好像冷颼颼的，好像冬天的腳步還不趕快走啊？現在其實已經算是春天了哈，呃，但是這個人家說春天的氣候好像後母。後母的心情跟後母的臉色，就是有時候暖，然後有時候又冷颼颼的。好，如果你是上班族的話，要提醒大家出門上班的時候要多帶一件外套哈，說不定下班的時候就會需要了。那今天我來播一些歌曲，我自己覺得春天的腳步慢慢的接近，而且呢，春天有很多的歌曲都是用暖乎乎的天氣或是這種陽光慢慢的把冬天驅走。呃，而且是很多花開的季節。好，所以今天呢準備的這些歌曲，哇，第一首就是紅髮愛德。我一聽到這個呃前奏，聽到這個用木吉他伴奏的歌曲，我就好喜歡哦，就決定今天第一首歌我們就來聽紅髮愛德的 Spring 春天。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Spring",
+      "artist_zh": "紅髮艾德",
+      "artist_en": "Ed Sheeran",
+      "album_zh": "深秋變奏曲",
+      "album_en": "Autumn Variations",
+      "lyric_time": "02:00",
+      "lyrics_excerpt": "Where is my mind? I've lost the nerve. This year flew by without a word. I had a plan to cross the world, but haven't le…"
+    },
+    {
+      "n": 2,
+      "title": "Curtains",
+      "artist_zh": "紅髮艾德",
+      "artist_en": "Ed Sheeran",
+      "album_zh": "-",
+      "album_en": "-",
+      "lyric_time": "05:43",
+      "lyrics_excerpt": "Can you pull the curtains? Let me see the sunshine.I think I'm done with my hiding place, and you found me anyway.It's b…"
+    },
+    {
+      "n": 3,
+      "title": "Iris",
+      "artist_zh": "Ruelle",
+      "artist_en": "",
+      "album_zh": "Covers, Vol. 2",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "E l'alba verra",
+      "artist_zh": "安娜·塞西莉亞",
+      "artist_en": "Ania Cecilia",
+      "album_zh": "Nuda",
+      "album_en": "Nuda",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "山茶花",
+      "artist_zh": "世界末日",
+      "artist_en": "SEKAI NO OWARI",
+      "album_zh": "Lip",
+      "album_en": "Lip",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "鬚根",
+      "artist_zh": "",
+      "artist_en": "King Gnu",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "曾經我也想過一了百了",
+      "artist_zh": "中島美嘉",
+      "artist_en": "Nakashima Mika",
+      "album_zh": "Tough",
+      "album_en": "Tough",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Flowers",
+      "artist_zh": "薩曼莎·埃伯特",
+      "artist_en": "Samantha Ebert",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "39:21",
+      "lyrics_excerpt": "Fleet.I can't bear the.Hey.The.Don't stop pouring out.I win no pain. Now I haven't left my bedroom in seventy-six days. …"
+    },
+    {
+      "n": 9,
+      "title": "櫻",
+      "artist_zh": "可苦可樂",
+      "artist_en": "Kobukuro",
+      "album_zh": "NAMELESS WORLD",
+      "album_en": "NAMELESS WORLD",
+      "lyric_time": "44:19",
+      "lyrics_excerpt": "Let's make it.No one.Winter's coldness, I won't be torn apart.誰かの聲で、また起き上がれるように。In the night, sleeping, a lump of life.S…"
+    },
+    {
+      "n": 9,
+      "title": "蘋果花",
+      "artist_zh": "可苦可樂",
+      "artist_en": "Kobukuro",
+      "album_zh": "One Song From Two Hearts",
+      "album_en": "One Song From Two Hearts",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 120.92,
+      "track": 0,
+      "text": "Where is my mind? I've lost the nerve. This year flew by without a word. I had a plan to cross the world, but haven't le…"
+    },
+    {
+      "start": 343.864,
+      "track": 1,
+      "text": "Can you pull the curtains? Let me see the sunshine.I think I'm done with my hiding place, and you found me anyway.It's b…"
+    },
+    {
+      "start": 465.272,
+      "track": null,
+      "text": "Hear Music.Try to.Message and don't reply.Times do.Beautiful.But on some days I feel like I'm trapped in a hole. But I k…"
+    },
+    {
+      "start": 760.632,
+      "track": null,
+      "text": "Touch you.Cause I know that you feel me somehow.You're the closest to heaven.That I'll ever be, and I don't wanna go hom…"
+    },
+    {
+      "start": 871.416,
+      "track": null,
+      "text": "Of truth in you.Everything feels like the moon.Movie.Yeah, you please just to know.And that.Cause I do.I just want you t…"
+    },
+    {
+      "start": 1039.416,
+      "track": null,
+      "text": "Underneath the moonlight.Hear Music.So.Notte.Sogni infranti."
+    },
+    {
+      "start": 1281.208,
+      "track": null,
+      "text": "Calendarの印。Hear Music.Kimi no.Hiko e.Run away.I thought you were.夢を追い続けてきた。Desire that never ends.I'm.Mezurashiku, boku.…"
+    },
+    {
+      "start": 1342.936,
+      "track": null,
+      "text": "But.A."
+    },
+    {
+      "start": 1639.448,
+      "track": null,
+      "text": "Sasayaka no han.Spring is coming.The town.If you have value.Dare mo kizutsuki.また頑ななれたその先に根を張る。そんな花っていい。"
+    },
+    {
+      "start": 1793.4,
+      "track": null,
+      "text": "I said it's not good enough.I'm not sure.Hear Music."
+    },
+    {
+      "start": 1871.992,
+      "track": null,
+      "text": "Let's."
+    },
+    {
+      "start": 2361.016,
+      "track": 7,
+      "text": "Fleet.I can't bear the.Hey.The.Don't stop pouring out.I win no pain. Now I haven't left my bedroom in seventy-six days. …"
+    },
+    {
+      "start": 2659.864,
+      "track": 8,
+      "text": "Let's make it.No one.Winter's coldness, I won't be torn apart.誰かの聲で、また起き上がれるように。In the night, sleeping, a lump of life.S…"
+    },
+    {
+      "start": 2812.6,
+      "track": null,
+      "text": "Heard Music.I was a mischievous.Let it be.No color.A single eye.That guy.Asa ni yogosarete shimawanu you.I'm gonna make …"
+    },
+    {
+      "start": 2873.976,
+      "track": null,
+      "text": "Hear Music."
+    },
+    {
+      "start": 2991.032,
+      "track": null,
+      "text": "また起き上がれ。"
+    },
+    {
+      "start": 3092.664,
+      "track": null,
+      "text": "Hear Music.Hana.Oh no, so cold.Hear Music.She's.Yeah.Tsumareteeru.Kimi ga mata waretta hini.この指で押しだした。まぶしそうな頬へ見に。Hear Mu…"
+    },
+    {
+      "start": 3201.816,
+      "track": null,
+      "text": "I make a promise.Seasons have slipped away.A moment of no.She.No.You gave it up.You."
+    }
+  ]
+}

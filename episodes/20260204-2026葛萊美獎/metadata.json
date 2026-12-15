@@ -1,0 +1,212 @@
+{
+  "date": "20260204",
+  "theme": "2026葛萊美獎",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29488",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29488",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260204星夜狂想曲-「2026葛萊美獎」",
+    "program_line": "李欣芸 - 20260204星夜狂想曲-「2026葛萊美獎」 02/04 星夜狂想曲「2026葛萊美獎」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260204-2026葛萊美獎"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是星雲。哇，這個禮拜葛萊美獎公佈了，大家有禮拜一早上爬起床來看嗎？呃，我自己是沒有那麼勤勞了，到中午的時候看了一下這個名單，覺得嗯，這個禮拜我們就來聽這些歌曲好了。因為呢，後來晚上我把整個經過典禮的一些頒獎典禮的過程啊，還有上面表演的這些團體歌手看完了以後，真的會覺得哇，我們就這個禮拜就趕快來呃溫習一下吧哈。也恭喜這些得獎者，而且呢，有一些專輯我上次做了一個預測的名單哈，然後哎，我發現還蠻準的哦。大家可以回頭去看《星夜狂想曲》幾周前我們有呃曾經做過一集這個入圍的名單，不過呢，我們今天的歌單是完全不一樣。呃，即使有一些歌手的專輯也真的就得獎了哦啊，我覺得今年這個老實說，這個格萊美的頒獎典禮不知道是怎麼搞的，這好像沒有我們金曲獎這麼的製作緊湊哎。哦，今年好像剛開始頒獎的時候，有好幾個歌手根本就沒到場，或者說他們坐在很後面。然後呢，這個公佈了他的名字以後，等半天，於是呢，這個電視轉播哈，這個呃攝影機都要…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "WILDFLOWER",
+      "artist_zh": "怪奇比莉",
+      "artist_en": "Billie Eilish",
+      "album_zh": "Hit Me Hard and Soft",
+      "album_en": "Hit Me Hard and Soft",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "The Art of Loving (Intro)",
+      "artist_zh": "奧莉維亞·迪恩",
+      "artist_en": "Olivia Dean",
+      "album_zh": "愛的藝術",
+      "album_en": "The Art Of Loving",
+      "lyric_time": "03:30",
+      "lyrics_excerpt": "And time breaks your heart.I was.There.Ah.Girl.Your shoulder.Fell.Both let go.Crying on my shoulder.All I could do was h…"
+    },
+    {
+      "n": 3,
+      "title": "DtMF",
+      "artist_zh": "Bad Bunny",
+      "artist_en": "",
+      "album_zh": "Debí tirar más fotos",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Luther (feat. SZA)",
+      "artist_zh": "肯卓克·拉瑪",
+      "artist_en": "Kendrick Lamar",
+      "album_zh": "GNX",
+      "album_en": "GNX",
+      "lyric_time": "12:27",
+      "lyrics_excerpt": "得到了，我們來聽 Luther。Hey, Roman numeral seven, babe, drop it like it's hot. If this world was mine, I'd take your dreams and …"
+    },
+    {
+      "n": 5,
+      "title": "Messy",
+      "artist_zh": "蘿菈・楊",
+      "artist_en": "Lola Young",
+      "album_zh": "This Wasn't Meant for You Anyway",
+      "album_en": "This Wasn't Meant for You Anyway",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Cancionera",
+      "artist_zh": "娜塔莉亞·拉福卡德",
+      "artist_en": "Natalia Lafourcade",
+      "album_zh": "Cancionera",
+      "album_en": "Cancionera",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Disease",
+      "artist_zh": "女神卡卡",
+      "artist_en": "Lady GaGa",
+      "album_zh": "狂亂",
+      "album_en": "MAYHEM",
+      "lyric_time": "30:31",
+      "lyrics_excerpt": "For.Won't sleep for. I'll be around town just a little bit.Oh, we back for more. Oh, what you preaching for? I guess aro…"
+    },
+    {
+      "n": 8,
+      "title": "Flames of Fortune",
+      "artist_zh": "唐·托利弗、魯德溫·葛瑞森",
+      "artist_en": "Don Toliver & Ludwig Göransson",
+      "album_zh": "罪人電影原聲帶",
+      "album_en": "Sinners (Original Motion Picture Soundtrack)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Boys Don't Cry",
+      "artist_zh": "The Cure",
+      "artist_en": "The Cure",
+      "album_zh": "三個虛構的男孩",
+      "album_en": "Three Imaginary Boys",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Hedwig's Theme",
+      "artist_zh": "約翰・威廉斯",
+      "artist_en": "John Williams",
+      "album_zh": "哈利波特：神秘的魔法石原聲帶",
+      "album_en": "Harry Potter and the Sorcerer's Stone (Original Motion Picture Soundtrack)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Lush Life",
+      "artist_zh": "莎拉·萊森",
+      "artist_en": "Zara Larsson",
+      "album_zh": "So Good",
+      "album_en": "So Good",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Windows",
+      "artist_zh": "奇克·柯瑞亞",
+      "artist_en": "Chick Corea",
+      "album_zh": "奇克·柯瑞亞完全精選",
+      "album_en": "The Best Of Chick Corea",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 210.808,
+      "track": 1,
+      "text": "And time breaks your heart.I was.There.Ah.Girl.Your shoulder.Fell.Both let go.Crying on my shoulder.All I could do was h…"
+    },
+    {
+      "start": 305.112,
+      "track": null,
+      "text": "Life moves so fast.Cause.Different.Free."
+    },
+    {
+      "start": 451.352,
+      "track": 1,
+      "text": "Is the art.Of love.Stay.Love it.It wasn't all.For nothing.Yeah, you talk.Me something.Gotta throw some pain.That's what …"
+    },
+    {
+      "start": 608.536,
+      "track": null,
+      "text": "Tal con abuelo todo el día.Me pregunto si aún pienso en ti.I tell you that I'm not.Está día se ha quitado de ti, ya se t…"
+    },
+    {
+      "start": 747.256,
+      "track": 3,
+      "text": "得到了，我們來聽 Luther。Hey, Roman numeral seven, babe, drop it like it's hot. If this world was mine, I'd take your dreams and …"
+    },
+    {
+      "start": 877.08,
+      "track": null,
+      "text": "My turn is up.So I can tell you how I'm making.I'm not even tripping.Wow.I might even settle down.My time.Days coming fo…"
+    },
+    {
+      "start": 932.376,
+      "track": null,
+      "text": "Impatient.It's four degrees, and I.Once in.If I turn thirty.So yeah, I smoke like."
+    },
+    {
+      "start": 1208.344,
+      "track": null,
+      "text": "來聽聽 Natalie Lafrake 的歌聲。Cancionera.No dejes.De sorprenderme.Tú que el tiempo.Versos puede susurrar.Canzone.Devuelve mi a…"
+    },
+    {
+      "start": 1468.856,
+      "track": null,
+      "text": "Asos."
+    },
+    {
+      "start": 1489.08,
+      "track": null,
+      "text": "In a vi。Tus pasos.Pasionera.The."
+    },
+    {
+      "start": 1831.672,
+      "track": 6,
+      "text": "For.Won't sleep for. I'll be around town just a little bit.Oh, we back for more. Oh, what you preaching for? I guess aro…"
+    },
+    {
+      "start": 1948.056,
+      "track": null,
+      "text": "I try.Can I try?Don't sing no more.What am I?"
+    },
+    {
+      "start": 2584.216,
+      "track": null,
+      "text": "Yes.Was the last in my day, as if there was no past. Doing it all night, all summer. Doing it.Gonna spend it like no.Cou…"
+    }
+  ]
+}

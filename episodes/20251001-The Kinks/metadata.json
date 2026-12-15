@@ -1,0 +1,202 @@
+{
+  "date": "20251001",
+  "theme": "The Kinks",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29011",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29011",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251001星夜狂想曲-「The Kinks」",
+    "program_line": "李欣芸 - 20251001星夜狂想曲-「The Kinks」 10/01 星夜狂想曲「The Kinks」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251001-The Kinks"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。最近我把以前的一些搖滾樂拿出來整理哦。然後就會發現說，哇，其實有一張唱片我好久沒聽了，但是呢，又重新放上唱盤以後，就覺得哇，這也太神奇了！這麼早以前哈，幾乎是跟 Beatles 他們同年代六零七零年代的一個英國這個奇想樂團 The Kinks，哎，發現他們真的是才華洋溢。呃，今天在節目當中，我就想來播給大家聽。那個年代還沒有用上這個 MIDI 啊，或是電子合成器，還沒有這個用電腦來剪接音樂，所以呢，其實每一個樂手其實都是真實的樂手。然後在樂團裡面呢，呃，雖然只有四個人，可是呢，他們的聲響就是每個人都是真實的樂器的聲音。好，這種 live 的感覺啊，呃，其實我很喜歡聽 live，呃，現場的演奏哈，就算說有一點點錯音啊，或者音有點不準，但是你會覺得非常的。真實，而不是經過剪貼，然後呃很精緻的這種聲響。好，呃，聊到這個奇想樂團哈，奇怪的奇，想象的想。好，大家把這個The Kinks翻譯成奇想樂…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Aggravation",
+      "artist_zh": "奇想樂團",
+      "artist_en": "The Kinks",
+      "album_zh": "UK Jive",
+      "album_en": "UK Jive",
+      "lyric_time": "02:44",
+      "lyrics_excerpt": "Life grinds on day after day in the city streets and motorways.The tension spreads just like a plague, killing reason on…"
+    },
+    {
+      "n": 2,
+      "title": "How Do I Get Close",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "09:55",
+      "lyrics_excerpt": "Body touches.I can hold you.On a planet.The Kinks.With the makeup on your face.This can't disguise.Design the future.Thi…"
+    },
+    {
+      "n": 3,
+      "title": "UK Jive",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Entertainment",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "War Is Over",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "25:13",
+      "lyrics_excerpt": "Old soldiers talk about the battle.I'm true.Fighting ended many years ago.Others have to show.The Kinks"
+    },
+    {
+      "n": 6,
+      "title": "David Watts",
+      "artist_zh": "奇想樂團",
+      "artist_en": "The Kinks",
+      "album_zh": "Something Else",
+      "album_en": "Something Else",
+      "lyric_time": "32:44",
+      "lyrics_excerpt": "It's a night.Jump.That's a house.Curses and.The Kinks.The strength.This is a.Tells herself.It's a sunset"
+    },
+    {
+      "n": 7,
+      "title": "Harry Rag",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Tin Soldier Man",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "37:12",
+      "lyrics_excerpt": "Just to put a little shine on his shoes.Keep his uniform tie.Ba ba ba"
+    },
+    {
+      "n": 9,
+      "title": "Situation Vacan",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Love Me Till the Sun Shines",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Waterloo Sunset",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "47:10",
+      "lyrics_excerpt": "Must you keep?So.The Kinks。"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 164.952,
+      "track": 0,
+      "text": "Life grinds on day after day in the city streets and motorways.The tension spreads just like a plague, killing reason on…"
+    },
+    {
+      "start": 215.54399999999998,
+      "track": null,
+      "text": "The Kinks.It's best to the nation."
+    },
+    {
+      "start": 595.224,
+      "track": 1,
+      "text": "Body touches.I can hold you.On a planet.The Kinks.With the makeup on your face.This can't disguise.Design the future.Thi…"
+    },
+    {
+      "start": 939.064,
+      "track": null,
+      "text": "Doo doo doo doo doo doo doo doo doo doo doo."
+    },
+    {
+      "start": 970.36,
+      "track": null,
+      "text": "And everybody gets together. The pubs are turning out and all the streets are alive. But the people wanna party, so they…"
+    },
+    {
+      "start": 1042.424,
+      "track": null,
+      "text": "When you're driving in the UK.The Kinks.The never never, and the telly man's got to have his money on time.Driving home.…"
+    },
+    {
+      "start": 1513.368,
+      "track": 4,
+      "text": "Old soldiers talk about the battle.I'm true.Fighting ended many years ago.Others have to show.The Kinks."
+    },
+    {
+      "start": 1695.8,
+      "track": null,
+      "text": "It can't be said."
+    },
+    {
+      "start": 1964.888,
+      "track": 5,
+      "text": "It's a night.Jump.That's a house.Curses and.The Kinks.The strength.This is a.Tells herself.It's a sunset."
+    },
+    {
+      "start": 2093.176,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2232.856,
+      "track": 7,
+      "text": "Just to put a little shine on his shoes.Keep his uniform tie.Ba ba ba."
+    },
+    {
+      "start": 2810.968,
+      "track": 10,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2830.232,
+      "track": 10,
+      "text": "Must you keep?So.The Kinks。"
+    }
+  ]
+}

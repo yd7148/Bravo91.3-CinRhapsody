@@ -1,0 +1,167 @@
+{
+  "date": "20250122",
+  "theme": "大衛林區的電影音樂",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28027",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28027",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250122星夜狂想曲-「大衛林區的電影音樂」",
+    "program_line": "李欣芸 - 20250122星夜狂想曲-「大衛林區的電影音樂」 01/22 星夜狂想曲「大衛林區的電影音樂」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250122-大衛林區的電影音樂"
+  },
+  "summary": "聽眾朋友晚安，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。哇，前幾天吧，嗯，突然獲知這個大導演 David Lynch 離世的訊息，我相信有很多他的影迷哈樂迷知道這個訊息，就會覺得哇，這個藝術家離開了，好可惜哦。因為呢，呃，我們幾乎都是看著他的電影度過青春歲月的，我自己啦，嗯，或許有一些年輕世代的不太知道 David Lynch 是誰。不過呢，今天我想要來呃，在節目當中，我們來回味一下他曾經執導的一些電影當中的音樂。那 David Lynch 時常跟這個 Angelo Badalamenti 這位配樂家一起合作，而且呢， David Lynch 的電影好有一種奇幻，有一種令人不安，好或是想要去探索的那種神秘感。呃，David Lynch的確在我的心目當中不僅僅是一個導演，也是一個演員，一個音樂家，也是一個非常了不起的視覺藝術家。好，一直到現在呢，還是有很多別的領域的，不管是音樂人、電影人，或是甚至呃這個時尚的一些呃設計師，哈，也都…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Laurens, Iowa",
+      "artist_zh": "安吉羅·貝德拉曼提",
+      "artist_en": "Angelo Badalamenti",
+      "album_zh": "史崔特的故事電影原聲帶",
+      "album_en": "The Straight Story OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Rose’s Theme",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Laurens Walking",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Sprinkler",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Alvin’s Theme",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Country Waltz",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Twin Peaks",
+      "artist_zh": "安吉羅·貝德拉曼提",
+      "artist_en": "Angelo Badalamenti",
+      "album_zh": "雙峰電影原聲帶",
+      "album_en": "Twin Peaks OST",
+      "lyric_time": "26:24",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 8,
+      "title": "Audrey’s Dance",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "The Nightingale",
+      "artist_zh": "朱莉·克魯斯",
+      "artist_en": "Julee Cruise",
+      "album_zh": "雙峰電影原聲帶",
+      "album_en": "Twin Peaks OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Jitterbug",
+      "artist_zh": "安吉羅·貝德拉曼提",
+      "artist_en": "Angelo Badalamenti",
+      "album_zh": "穆荷蘭大道電影原聲帶",
+      "album_en": "Mulholland Drive OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Mulholland Drive",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "The beast",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Falling",
+      "artist_zh": "朱莉·克魯斯",
+      "artist_en": "Julee Cruise",
+      "album_zh": "雙峰電影原聲帶",
+      "album_en": "Twin Peaks OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 915.32,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1584.824,
+      "track": 6,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

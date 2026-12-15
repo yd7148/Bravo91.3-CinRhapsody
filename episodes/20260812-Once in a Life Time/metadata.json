@@ -1,0 +1,217 @@
+{
+  "date": "20260812",
+  "theme": "Once in a Life Time",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30200",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30200",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260812星夜狂想曲-「Once」in a Life Time",
+    "program_line": "李欣芸 - 20260812星夜狂想曲-「Once」in a Life Time  08/12 星夜狂想曲  「Once」in a Life Time"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260812-Once in a Life Time"
+  },
+  "summary": "聽眾朋友，晚安！我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。嗯，前一陣子吧，嗯，聽到一個訊息哦，我好喜歡的一部電影哦，叫做《曾經愛是唯一》，它的英文的片名叫做 Once。那不曉得聽眾朋友們看過呢？二零零八年的片子了哈。嗯，哇，一轉眼已經過了二十年嗎？哈，這部片子曾經呃屢掠過很多觀眾的心，因為裡面呢有很好聽的電影歌曲。好，我們都知道這個配樂當然是居功厥偉哈，一定要有一些配樂去推動劇情。但是呢，主題歌曲或是放在這個電影當中的歌曲，其實就是一個催化劑。有時候我覺得更勝於這個對白吧。嗯，放上一首好聽的歌曲，你就會覺得哇，沉浸在呃這個戲劇的這個情境當中。好，Once曾經愛是唯一。好，前一陣子這個呃飾演當中的男主角，嗯，因為車禍過世，我相信有很多樂迷都會非常的心碎，因為呢，這部電影真的在當年還得到奧斯卡金像獎。哎，嗯，所以我們今天來回味一下好了，Glen的歌聲。好，好在曾經愛是唯一這部電影當中，大家會覺得它是一個劇情片，但是呢，它因為演的太真…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Falling Slowly",
+      "artist_zh": "格倫·漢塞德、瑪琪塔·伊葛洛瓦",
+      "artist_en": "Glen Hansard, Marketa Irglova",
+      "album_zh": "曾經。愛是唯一原聲帶",
+      "album_en": "Once OST",
+      "lyric_time": "02:35",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 2,
+      "title": "If You Want Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "07:48",
+      "lyrics_excerpt": "Are you really here?My.Once.I can't tell dreams won't come true.So long.I have seen.I can hardly remember.Anymore.A litt…"
+    },
+    {
+      "n": 3,
+      "title": "Gold",
+      "artist_zh": "Interference",
+      "artist_en": "Interference",
+      "album_zh": "曾經。愛是唯一原聲帶",
+      "album_en": "Once OST",
+      "lyric_time": "13:34",
+      "lyrics_excerpt": "Staring out.The door be closed.Start"
+    },
+    {
+      "n": 4,
+      "title": "Fallen from the Sky",
+      "artist_zh": "格倫·漢塞德",
+      "artist_en": "Glen Hansard",
+      "album_zh": "曾經。愛是唯一原聲帶",
+      "album_en": "Once OST",
+      "lyric_time": "16:24",
+      "lyrics_excerpt": "You must have fallen from the sky.Once"
+    },
+    {
+      "n": 5,
+      "title": "Hill",
+      "artist_zh": "瑪琪塔·伊葛洛瓦",
+      "artist_en": "Marketa Irglova",
+      "album_zh": "曾經。愛是唯一原聲帶",
+      "album_en": "Once OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Rise",
+      "artist_zh": "艾迪·維達",
+      "artist_en": "Eddie Vedder",
+      "album_zh": "阿拉斯加之死原聲帶",
+      "album_en": "Into The Wild OST",
+      "lyric_time": "29:27",
+      "lyrics_excerpt": "Without"
+    },
+    {
+      "n": 7,
+      "title": "Society",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "You've Got to Hide Your Love Away",
+      "artist_zh": "披頭四",
+      "artist_en": "The Beatles",
+      "album_zh": "他不笨，他是我爸爸原聲帶",
+      "album_en": "I Am Sam OST",
+      "lyric_time": "33:49",
+      "lyrics_excerpt": "Once"
+    },
+    {
+      "n": 9,
+      "title": "Black",
+      "artist_zh": "珍珠果醬樂團",
+      "artist_en": "Pearl Jam",
+      "album_zh": "十全十美",
+      "album_en": "Ten",
+      "lyric_time": "35:49",
+      "lyrics_excerpt": "Once in a lifetime"
+    },
+    {
+      "n": 10,
+      "title": "Long Way",
+      "artist_zh": "艾迪·維達",
+      "artist_en": "Eddie Vedder",
+      "album_zh": "Earthling Expansion: The Calm Cuts",
+      "album_en": "Earthling Expansion: The Calm Cuts",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Longing To Belong",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "46:19",
+      "lyrics_excerpt": "Falling.Harder than I've.Ever.Before.I'm falling fast while hoping I'll land in your.Once in a lifetime.Cause all my tim…"
+    },
+    {
+      "n": 12,
+      "title": "My Father's Daughter",
+      "artist_zh": "奧莉薇・維達、艾迪·維達、格倫·漢塞德",
+      "artist_en": "Olivia Vedder、Eddie Vedder、Glen Hansard",
+      "album_zh": "國旗日原聲帶",
+      "album_en": "Flag Day OST",
+      "lyric_time": "50:20",
+      "lyrics_excerpt": "On the riches.Is a blood moon? You show then cover up the track.And through the thinning branches.Washed your taillights…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 155.416,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 468.856,
+      "track": 1,
+      "text": "Are you really here?My.Once.I can't tell dreams won't come true.So long.I have seen.I can hardly remember.Anymore.A litt…"
+    },
+    {
+      "start": 775.672,
+      "track": 2,
+      "text": "So.Walking on."
+    },
+    {
+      "start": 814.424,
+      "track": 2,
+      "text": "Staring out.The door be closed.Start."
+    },
+    {
+      "start": 869.816,
+      "track": null,
+      "text": "Skin was sore."
+    },
+    {
+      "start": 984.792,
+      "track": 3,
+      "text": "You must have fallen from the sky.Once."
+    },
+    {
+      "start": 1767.608,
+      "track": 5,
+      "text": "Without."
+    },
+    {
+      "start": 1818.712,
+      "track": null,
+      "text": "Blesses more.How you?"
+    },
+    {
+      "start": 2029.24,
+      "track": 7,
+      "text": "Once."
+    },
+    {
+      "start": 2149.176,
+      "track": 8,
+      "text": "Once in a lifetime."
+    },
+    {
+      "start": 2779.64,
+      "track": 10,
+      "text": "Falling.Harder than I've.Ever.Before.I'm falling fast while hoping I'll land in your.Once in a lifetime.Cause all my tim…"
+    },
+    {
+      "start": 2839.576,
+      "track": null,
+      "text": "A dream of circles, perfect eyes within your face.My heart's hand open.Once in a lifetime.Your picture."
+    },
+    {
+      "start": 3020.44,
+      "track": 11,
+      "text": "On the riches.Is a blood moon? You show then cover up the track.And through the thinning branches.Washed your taillights…"
+    },
+    {
+      "start": 3141.656,
+      "track": null,
+      "text": "Give him.It's all.Got you in.That you know."
+    }
+  ]
+}

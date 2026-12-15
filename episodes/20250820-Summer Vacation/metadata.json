@@ -1,0 +1,227 @@
+{
+  "date": "20250820",
+  "theme": "Summer Vacation",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28827",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28827",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250820星夜狂想曲-「Summer Vacation」",
+    "program_line": "李欣芸 - 20250820星夜狂想曲-「Summer Vacation」 08/20 星夜狂想曲「Summer Vacation」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250820-Summer Vacation"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，整個暑假大家過得開心嗎？好像開始倒數了，我再告訴自己吧。啊，九月一號開學，今年怎麼這麼早？呃，這個我在大學上課嘛，所以呢，哎，每一年其實那個行事曆發下來的時候，我也會看看。哇，今年是幾月開學啊？沒想到今年這麼早，九月一號，所以我們八月要開始倒數了吧？好，這個暑假快樂的時光容易過。我們今天來聽聽一些歌曲，還蠻這個活潑啊，有這個夏日風情、夏日的節奏，好好的把握啊，最後幾天的暑假，還有想要旅行的嗎？還有想要跟朋友這個夜遊啊，喝一杯啊，好好的把握最後的假期吧。好，我們來聽聽這個Hozier所帶來的《Too Sweet》。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Too Sweet",
+      "artist_zh": "赫齊爾",
+      "artist_en": "Hozier",
+      "album_zh": "Unheard",
+      "album_en": "Unheard",
+      "lyric_time": "01:45",
+      "lyrics_excerpt": "Can't be sad. I'm unworthy.It's ten o'clock.You see"
+    },
+    {
+      "n": 2,
+      "title": "Manchild",
+      "artist_zh": "莎賓娜・卡本特",
+      "artist_en": "Sabrina Carpenter",
+      "album_zh": "Man's Best Friend",
+      "album_en": "Man's Best Friend",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Pink Pony Club",
+      "artist_zh": "查普爾·羅恩",
+      "artist_en": "Chappell Roan",
+      "album_zh": "The Rise and Fall of a Midwest Princess",
+      "album_en": "The Rise and Fall of a Midwest Princess",
+      "lyric_time": "09:30",
+      "lyrics_excerpt": "I know.You wanted me to stay, but I can't ignore the crazy visions of me in LA.I.That there's a special place where boys…"
+    },
+    {
+      "n": 4,
+      "title": "party 4 u",
+      "artist_zh": "酷娃恰莉",
+      "artist_en": "Charli XCX",
+      "album_zh": "How I'm Feeling Now",
+      "album_en": "How I'm Feeling Now",
+      "lyric_time": "14:00",
+      "lyrics_excerpt": "Only to this party for.This party for.For you.Was hoping you would come through. It's true. It's true. Only do this part…"
+    },
+    {
+      "n": 5,
+      "title": "Purple Naked Ladies",
+      "artist_zh": "The Internet",
+      "artist_en": "",
+      "album_zh": "Fastlane",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Roll (Burbank Funk)",
+      "artist_zh": "The Internet",
+      "artist_en": "",
+      "album_zh": "Hive Mind",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "What'll I Do",
+      "artist_zh": "珍娜·傑克森",
+      "artist_en": "Janet Jackson",
+      "album_zh": "Janet",
+      "album_en": "Janet",
+      "lyric_time": "30:07",
+      "lyrics_excerpt": "I heard from a friend today, and she said you were in town.Suddenly.My.How canStrong.Summer Vacation.And I'll never fall…"
+    },
+    {
+      "n": 8,
+      "title": "Again",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "No Ordinary Love",
+      "artist_zh": "莎黛",
+      "artist_en": "Sade",
+      "album_zh": "Love Deluxe",
+      "album_en": "Love Deluxe",
+      "lyric_time": "37:28",
+      "lyrics_excerpt": "州合唱團 OASIS，呃，最近把這個《牡丹》又重新處理過哦，我覺得這首歌才太好聽了，《Champagne Supernova》。Slowly walking down the hall.Faster than a cannonball. W…"
+    },
+    {
+      "n": 10,
+      "title": "Champagne Supernova",
+      "artist_zh": "綠洲合唱團",
+      "artist_en": "Oasis",
+      "album_zh": "(What's the Story) Morning Glory?",
+      "album_en": "(What's the Story) Morning Glory?",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Love Someone",
+      "artist_zh": "傑森·瑪耶茲",
+      "artist_en": "Jason Mraz",
+      "album_zh": "Yes!",
+      "album_en": "Yes!",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Pancakes & Butter",
+      "artist_zh": "傑森·瑪耶茲",
+      "artist_en": "Jason Mraz",
+      "album_zh": "Mystical Magical Rhythmical Radical Ride",
+      "album_en": "Mystical Magical Rhythmical Radical Ride",
+      "lyric_time": "50:17",
+      "lyrics_excerpt": "Don't just stand by.Don't you stay.I want you to lie beside.Your.You need fire. I am your match.You got an itch. I'll be…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 105.312,
+      "track": 0,
+      "text": "Can't be sad. I'm unworthy.It's ten o'clock.You see."
+    },
+    {
+      "start": 334.584,
+      "track": null,
+      "text": "很紅的這個 Sabrina Carpenter 啊，哇，這個又唱又跳的，不過他們真的很會寫歌，我們來聽聽 Manchild。Broken, just forgot.Charge it.That you're wearing.But I ho…"
+    },
+    {
+      "start": 471.224,
+      "track": null,
+      "text": "Not choosing."
+    },
+    {
+      "start": 570.36,
+      "track": 2,
+      "text": "I know.You wanted me to stay, but I can't ignore the crazy visions of me in LA.I.That there's a special place where boys…"
+    },
+    {
+      "start": 664.28,
+      "track": null,
+      "text": "You're from Tennessee, or Santa Monica.Cause I've seen, she sees her baby."
+    },
+    {
+      "start": 729.72,
+      "track": null,
+      "text": "You and Tennessee are always on my mind.Summer Vacation。Saturday.I can hear your southern draw a thousand miles away, sa…"
+    },
+    {
+      "start": 840.152,
+      "track": 3,
+      "text": "Only to this party for.This party for.For you.Was hoping you would come through. It's true. It's true. Only do this part…"
+    },
+    {
+      "start": 982.104,
+      "track": null,
+      "text": "I'm partying on you, yeah.Summer Vacation."
+    },
+    {
+      "start": 1807.032,
+      "track": 6,
+      "text": "I heard from a friend today, and she said you were in town.Suddenly.My.How canStrong.Summer Vacation.And I'll never fall…"
+    },
+    {
+      "start": 2248.632,
+      "track": 8,
+      "text": "州合唱團 OASIS，呃，最近把這個《牡丹》又重新處理過哦，我覺得這首歌才太好聽了，《Champagne Supernova》。Slowly walking down the hall.Faster than a cannonball. W…"
+    },
+    {
+      "start": 2674.424,
+      "track": null,
+      "text": "有沒有趁著這個熱浪的時候來談談戀愛呢？我們來聽聽 Jason Maras 所帶來的 Love Someone。He's a fun.Temperaggi.It's my whole.Heals my heart to see.Tonight…"
+    },
+    {
+      "start": 2781.624,
+      "track": null,
+      "text": "I've been wishing for.Is happening.Each other.Just a part.Over love."
+    },
+    {
+      "start": 2846.936,
+      "track": null,
+      "text": "Of ourselves.We will.Every second we suspend together."
+    },
+    {
+      "start": 2990.296,
+      "track": 11,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 3017.176,
+      "track": 11,
+      "text": "Don't just stand by.Don't you stay.I want you to lie beside.Your.You need fire. I am your match.You got an itch. I'll be…"
+    },
+    {
+      "start": 3132.12,
+      "track": null,
+      "text": "I got your back.Summer Vacation.I got your name."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "date": "20261007",
+  "theme": "My Ship駛向何方",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30450",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30450",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261007星夜狂想曲-「My Ship駛向何方」",
+    "program_line": "李欣芸 - 20261007星夜狂想曲-「My Ship駛向何方」 10/07 星夜狂想曲「My Ship駛向何方」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261007-My Ship駛向何方"
+  },
+  "summary": "歡迎收聽九一點三《星夜狂想曲》，我是李欣芸。最近聽到一首曲子，哇！我覺得我瘋狂的蒐集它各個版本，然後我就想說，嗯，其實 why not？我可以帶來跟星夜的聽眾一起分享啊，因為呢，呃，在美國的爵士樂當中，有時候你聽到一個旋律很熟悉，但是呢，不同的演奏家或者不同的版本，其實有時候會給你完全不一樣的感受啊。好，那今天呢，我就想來挑戰一下我們星夜聽眾的耳朵。好，我們要來介紹的這首名曲叫做 My Ship。好，呃，我的船，我的船即將要駛向何方呢？我們今天來欣賞各個不一樣的歌手來詮釋這首歌哦。嗯，看你會不會覺得是不一樣的歌曲？好，有時候我會這樣子。好，我們首先來聽的是 Ella Fitzgerald 跟 Joe Pass 的版本，收錄在 Easy Living。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "My Ship",
+      "artist_zh": "艾拉・費茲潔拉 & 祖・帕斯",
+      "artist_en": "Ella Fitzgerald & Joe Pass",
+      "album_zh": "Easy Living",
+      "album_en": "Easy Living",
+      "lyric_time": "01:50",
+      "lyrics_excerpt": "當中的My Ship。My ship has sailed.That are made of silk.The decks are trimmed with gold.Of jam and spice, there's a paradise…"
+    },
+    {
+      "n": 2,
+      "title": "My Ship",
+      "artist_zh": "約翰尼・哈特曼",
+      "artist_en": "Johnny Hartman",
+      "album_zh": "The Voice That Is!",
+      "album_en": "The Voice That Is!",
+      "lyric_time": "06:32",
+      "lyrics_excerpt": "My ship.The decks.Our ship.And of jam.And spice.There's a paradise.In the hope.My ship.A glow.With a million per.Has bee…"
+    },
+    {
+      "n": 3,
+      "title": "My Ship",
+      "artist_zh": "蘿絲瑪麗・克隆尼",
+      "artist_en": "Rosemary Clooney",
+      "album_zh": "Show Tunes",
+      "album_en": "Show Tunes",
+      "lyric_time": "10:38",
+      "lyrics_excerpt": "As.Decks are trimmed.And of jam and spice, there's a paradise.In the hold.My ship's aglow.My ship, myAnd Ruby's.Been.The…"
+    },
+    {
+      "n": 4,
+      "title": "My Ship",
+      "artist_zh": "邁爾士・戴維斯",
+      "artist_en": "Miles Davis",
+      "album_zh": "瘋狂邁爾士",
+      "album_en": "Miles Ahead",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "My Ship",
+      "artist_zh": "朗・卡特",
+      "artist_en": "Ron Carter",
+      "album_zh": "Peg Leg",
+      "album_en": "Peg Leg",
+      "lyric_time": "25:29",
+      "lyrics_excerpt": "The decks are trimmed with gold.And of jam and spice, there's a paradise.In the hope.My ship's aglow with a million.And …"
+    },
+    {
+      "n": 6,
+      "title": "My Ship",
+      "artist_zh": "卡桑德拉・威尔逊 & 賈姬・泰拉森",
+      "artist_en": "Cassandra Wilson & Jacky Terrasson",
+      "album_zh": "Rendezvous",
+      "album_en": "Rendezvous",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "My Ship",
+      "artist_zh": "凱斯・傑瑞 & 查理・海登",
+      "artist_en": "Keith Jarrett & Charlie Haden",
+      "album_zh": "最後一支舞",
+      "album_en": "Last Dance",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "My Ship",
+      "artist_zh": "瓊・克里斯蒂",
+      "artist_en": "June Christy",
+      "album_zh": "Ballads For Night People",
+      "album_en": "Ballads For Night People",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "My Ship",
+      "artist_zh": "妮娜・西蒙",
+      "artist_en": "Nina Simone",
+      "album_zh": "Forbidden Fruit",
+      "album_en": "Forbidden Fruit",
+      "lyric_time": "45:02",
+      "lyrics_excerpt": "My ship.I can wait"
+    },
+    {
+      "n": 10,
+      "title": "My Ship",
+      "artist_zh": "史黛西・肯特 & 阿特・希拉哈拉",
+      "artist_en": "Stacey Kent & Art Hirahara",
+      "album_zh": "Songs from Other Places",
+      "album_en": "Songs from Other Places",
+      "lyric_time": "47:40",
+      "lyrics_excerpt": "Has.Of silk.And decks are trimmed with.Of jam and spice.There's a paradise.My ship.With a million.It's high.In a sapphir…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 110.768,
+      "track": 0,
+      "text": "當中的My Ship。My ship has sailed.That are made of silk.The decks are trimmed with gold.Of jam and spice, there's a paradise…"
+    },
+    {
+      "start": 285.912,
+      "track": null,
+      "text": "Wait for you.Till it appears.Fun.Once.But the pearl and such.They.It won't mean much.If there's missing, just.One.Do not…"
+    },
+    {
+      "start": 392.952,
+      "track": 1,
+      "text": "My ship.The decks.Our ship.And of jam.And spice.There's a paradise.In the hope.My ship.A glow.With a million per.Has bee…"
+    },
+    {
+      "start": 638.68,
+      "track": 2,
+      "text": "As.Decks are trimmed.And of jam and spice, there's a paradise.In the hold.My ship's aglow.My ship, myAnd Ruby's.Been.The…"
+    },
+    {
+      "start": 835.16,
+      "track": null,
+      "text": "The ship I sing.Doesn't all so.My own.Love.To me.If the ship.I sing.Doesn't all so.My ship."
+    },
+    {
+      "start": 1529.976,
+      "track": 4,
+      "text": "The decks are trimmed with gold.And of jam and spice, there's a paradise.In the hope.My ship's aglow with a million.And …"
+    },
+    {
+      "start": 1657.048,
+      "track": null,
+      "text": "But the pearls and sun.If the ship I sing doesn't also.If the ship I see."
+    },
+    {
+      "start": 2358.52,
+      "track": null,
+      "text": "My ship has sailed.Are made of silk.Decks.Ah.My ship.Go.And of jam and."
+    },
+    {
+      "start": 2398.936,
+      "track": null,
+      "text": "Ships aglow.My ship.Sun.Since it's."
+    },
+    {
+      "start": 2479.544,
+      "track": null,
+      "text": "If the ship I sailSo."
+    },
+    {
+      "start": 2535.832,
+      "track": null,
+      "text": "My ship, I see."
+    },
+    {
+      "start": 2702.84,
+      "track": 8,
+      "text": "My ship.I can wait."
+    },
+    {
+      "start": 2860.408,
+      "track": 9,
+      "text": "Has.Of silk.And decks are trimmed with.Of jam and spice.There's a paradise.My ship.With a million.It's high.In a sapphir…"
+    },
+    {
+      "start": 3020.28,
+      "track": null,
+      "text": "My ship.If that day arrives.Never be.If the ship.I sing.Does it all so?To.If the ship.I see."
+    }
+  ]
+}

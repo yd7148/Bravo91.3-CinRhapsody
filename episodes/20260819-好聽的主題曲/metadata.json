@@ -1,0 +1,177 @@
+{
+  "date": "20260819",
+  "theme": "好聽的主題曲",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30201",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30201",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260819星夜狂想曲-「好聽的主題曲」",
+    "program_line": "李欣芸 - 20260819星夜狂想曲-「好聽的主題曲」 08/19 星夜狂想曲「好聽的主題曲」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260819-好聽的主題曲"
+  },
+  "summary": "收聽今晚的星夜狂想曲，我是李欣芸。暑假到了，大家有旅行的計劃嗎？呃，我自己最近常在看一些資料，覺得好想去東岸哦。不知道聽眾朋友有沒有到過臺東跟花蓮旅行呢？我覺得夏天如果可以看到一片這個藍色的海，蔚藍的海，一定會覺得非常的舒暢。我最近正在計劃當中，因為呢放暑假嘛，嗯，那放暑假還有一個活動哈，就是我自己非常喜歡看劇哈。大家有在追劇嗎？最近哦看到一部劇，哎，發現它的這個主題曲其實以前曾經紅過，但是呢現在被這個日劇來作為整個主題曲，哎就會覺得好特別哦。怎麼會這個老歌放在一個新的劇日劇當中呢？大家知道我在說哪一部嗎？氣體人，大家有看嗎？哦，這部片子最近好紅哦。呃，當然裡面有我很喜歡的男女主角哦，都是演技派的，然後也是帥哥跟美女蒼井優嘛，對，跟這個小栗旬。好，呃，他們當中用了一首主題曲，呃，是桑田佳佑以前曾經演唱過，也曾經紅過的歌。但是呢，被《氣體人》這部日劇拿來呢，作為一個非常重要的情節上面，呃，每當這個實現任務之前，哈，這個唱盤就要播放…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Ellie My Love",
+      "artist_zh": "南方之星",
+      "artist_en": "Southern All Stars",
+      "album_zh": "10ナンバーズ・からっと",
+      "album_en": "10 Numbers Carat",
+      "lyric_time": "08:08",
+      "lyrics_excerpt": "My one and my.I'll keep you safe.Soaked in the rain.She's the melody.La la la la"
+    },
+    {
+      "n": 2,
+      "title": "La La La Love Song",
+      "artist_zh": "久保田利伸",
+      "artist_en": "Kubota Toshinobu",
+      "album_zh": "La La La Love Thang",
+      "album_en": "La La La Love Thang",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "First Love",
+      "artist_zh": "宇多田光",
+      "artist_en": "Utada Hikaru",
+      "album_zh": "First Love",
+      "album_en": "First Love",
+      "lyric_time": "13:44",
+      "lyrics_excerpt": "You"
+    },
+    {
+      "n": 4,
+      "title": "ラブ・ストーリーは突然に",
+      "artist_zh": "小田和正",
+      "artist_en": "Oda Kazumasa",
+      "album_zh": "Oh! Yeah!",
+      "album_en": "Oh! Yeah!",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "幸せな結末",
+      "artist_zh": "大瀧詠一",
+      "artist_en": "Eiichi Ohtaki",
+      "album_zh": "Happy Ending",
+      "album_en": "Happy Ending",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Everything",
+      "artist_zh": "米希亞",
+      "artist_en": "MISIA",
+      "album_zh": "Marvelous",
+      "album_en": "Marvelous",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Love Love Love",
+      "artist_zh": "DREAMS COME TRUE",
+      "artist_en": "DREAMS COME TRUE",
+      "album_zh": "愛していると言ってくれ オリジナル・サウンドトラック",
+      "album_en": "Aishiteiru to Ittekure Original Soundtrack",
+      "lyric_time": "35:45",
+      "lyrics_excerpt": "I'm so lucky.But the.ただ伝えたいだけな。I can't.The"
+    },
+    {
+      "n": 8,
+      "title": "今夜月の見える丘に",
+      "artist_zh": "B'z",
+      "artist_en": "",
+      "album_zh": "ELEVEN",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Can You Keep a Secret",
+      "artist_zh": "宇多田光",
+      "artist_en": "Utada Hikaru",
+      "album_zh": "Distance",
+      "album_en": "Distance",
+      "lyric_time": "43:39",
+      "lyrics_excerpt": "I wish you could.See"
+    },
+    {
+      "n": 10,
+      "title": "明日晴れるかな",
+      "artist_zh": "桑田佳祐",
+      "artist_en": "Kuwata Keisuke",
+      "album_zh": "明日晴れるかな - Single",
+      "album_en": "明日晴れるかな - Single",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 162.45600000000002,
+      "track": null,
+      "text": "So much.Even if I hide it, I still can't forget.If only I could.Goodbye.All.Idea.Of the sun."
+    },
+    {
+      "start": 488.28,
+      "track": 0,
+      "text": "My one and my.I'll keep you safe.Soaked in the rain.She's the melody.La la la la."
+    },
+    {
+      "start": 824.952,
+      "track": 2,
+      "text": "You."
+    },
+    {
+      "start": 1416.76,
+      "track": null,
+      "text": "No single song."
+    },
+    {
+      "start": 1492.216,
+      "track": null,
+      "text": "That's my."
+    },
+    {
+      "start": 2145.752,
+      "track": 6,
+      "text": "I'm so lucky.But the.ただ伝えたいだけな。I can't.The."
+    },
+    {
+      "start": 2346.808,
+      "track": null,
+      "text": "I guess it's the.I got.Day.So the mekara."
+    },
+    {
+      "start": 2619.864,
+      "track": 8,
+      "text": "I wish you could.See."
+    },
+    {
+      "start": 2973.464,
+      "track": null,
+      "text": "Atsuinamida yokoinosake bemu.輝きる日はどこへ消えたの？Asu mo atena kimi o s mayou nara.Callin.以上，元には戻れない。O sun, se balikolokolok.So …"
+    },
+    {
+      "start": 3135.832,
+      "track": null,
+      "text": "And keep.It's all."
+    }
+  ]
+}

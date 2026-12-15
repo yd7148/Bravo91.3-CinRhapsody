@@ -1,0 +1,227 @@
+{
+  "date": "20250101",
+  "theme": "第67屆葛萊美入圍精選",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "27945",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=27945",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250101星夜狂想曲-「第67屆葛萊美入圍精選」",
+    "program_line": "李欣芸 - 20250101星夜狂想曲-「第67屆葛萊美入圍精選」 01/01 星夜狂想曲「第67屆葛萊美入圍精選」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250101-第67屆葛萊美入圍精選"
+  },
+  "summary": "各位朋友，晚安！我是李欣芸，今天是二零二。五的第一天呢，大家新年快樂啊！一月一號，今天的節目非常的精彩哦。我自己覺得這個歌單每一首都是精挑細選出來的。好，那並不是我一個人精挑細選，而是呢，今天要做的主題是呃，二零二五的 Grammy 葛萊美獎的這些入圍作品。哇，那這個當然是去年所有的精彩的作品的精華版哈。那會有很多的評審挑出來的，這每一首歌當然都是精品哈。嗯，首先我們來聽的這一首歌曲叫做 Beautiful Things，很活潑的曲子，而且呢，呃，在整首曲子裡頭，我覺得最特別的就是。他的主歌跟副歌，有時候你覺得他可能副歌要做的很澎湃，哎，可是他就呃反其道而行哈，這個是入圍今年的最佳新人獎，我們來聽聽 Benson Boone 的歌曲。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Beautiful Things",
+      "artist_zh": "班森·布恩",
+      "artist_en": "Benson Boone",
+      "album_zh": "Fireworks & Rollerblades",
+      "album_en": "Fireworks & Rollerblades",
+      "lyric_time": "01:56",
+      "lyrics_excerpt": "And doing better.Than the last four cold Decembers, I recall.And I see my family every month.I found a girl. My parents …"
+    },
+    {
+      "n": 2,
+      "title": "Birds of a Feather",
+      "artist_zh": "怪奇比莉",
+      "artist_en": "Billie Eilish",
+      "album_zh": "溫柔重擊",
+      "album_en": "Hit Me Hard and Soft",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Hot to Go!",
+      "artist_zh": "查普爾・羅恩",
+      "artist_en": "Chappell Roan",
+      "album_zh": "中西部公主的興衰",
+      "album_en": "The Rise and Fall of a Midwest Princess",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "I Had Some Help",
+      "artist_zh": "波茲 ·馬龍、摩根·沃倫",
+      "artist_en": "Post Malone、Morgan Wallen",
+      "album_zh": "F-1 Trillion",
+      "album_en": "F-1 Trillion",
+      "lyric_time": "14:44",
+      "lyrics_excerpt": "I have some help. We're going to enjoy a different rhythm of country music.You got.Love"
+    },
+    {
+      "n": 5,
+      "title": "Automatic Yes",
+      "artist_zh": "捷德、約翰·梅爾",
+      "artist_en": "Zedd、John Mayer",
+      "album_zh": "Telos",
+      "album_en": "Telos",
+      "lyric_time": "18:28",
+      "lyrics_excerpt": "I know.We already tried to love.Then we say goodbye because.You couldn't trust yourself.So far.Hurt you? Found another m…"
+    },
+    {
+      "n": 6,
+      "title": "Apple",
+      "artist_zh": "酷娃恰莉",
+      "artist_en": "Charli xcx",
+      "album_zh": "BRAT",
+      "album_en": "BRAT",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Jolene",
+      "artist_zh": "碧昂絲",
+      "artist_en": "Beyoncé",
+      "album_zh": "牛仔卡特",
+      "album_en": "Cowboy Carter",
+      "lyric_time": "26:24",
+      "lyrics_excerpt": "Jolene, Jolene, Jolene.For my man.The chance because you think you can.Uncompared takes more than beauty and seductive s…"
+    },
+    {
+      "n": 8,
+      "title": "Little Fears",
+      "artist_zh": "丹普家克爵士大樂團",
+      "artist_en": "Dan Pugach Big Band",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Worth It",
+      "artist_zh": "蕾伊",
+      "artist_en": "Raye",
+      "album_zh": "My 21st Century Blues",
+      "album_en": "My 21st Century Blues",
+      "lyric_time": "37:38",
+      "lyrics_excerpt": "Trying to tell you how I feel.If my body was a boat, could you steer that sailor?Make it feel like it's a 1960s Hollywoo…"
+    },
+    {
+      "n": 10,
+      "title": "Die With a Smile",
+      "artist_zh": "女神卡卡、火星人布魯諾",
+      "artist_en": "Lady Gaga、Bruno Mars",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "43:14",
+      "lyrics_excerpt": "I just woke up from.Dream.Well, you and I had to say goodbye.And I don't know.But since I survived, I realized.Wherever …"
+    },
+    {
+      "n": 11,
+      "title": "Flea",
+      "artist_zh": "聖玟森",
+      "artist_en": "St. Vincent",
+      "album_zh": "All Born Screaming",
+      "album_en": "All Born Screaming",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Garcia",
+      "artist_zh": "卡妮·賈西亞",
+      "artist_en": "Kany García",
+      "album_zh": "GARCIA",
+      "album_en": "GARCIA",
+      "lyric_time": "52:10",
+      "lyrics_excerpt": "Garcia, abre los ojos y disfruta del paisaje. Andas pensando en lo que viene y se te olvida dónde has llegado y lo cabró…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 116.28,
+      "track": 0,
+      "text": "And doing better.Than the last four cold Decembers, I recall.And I see my family every month.I found a girl. My parents …"
+    },
+    {
+      "start": 218.10399999999998,
+      "track": null,
+      "text": "On my mind, I'm feeling sane. It's been a while.If everything is good.It's great.I sit and wait till it's gone.Got enoug…"
+    },
+    {
+      "start": 271.736,
+      "track": null,
+      "text": "I want you. I need you. Oh God, I.These beautiful things that I've got."
+    },
+    {
+      "start": 884.28,
+      "track": 3,
+      "text": "I have some help. We're going to enjoy a different rhythm of country music.You got.Love."
+    },
+    {
+      "start": 1108.736,
+      "track": 4,
+      "text": "I know.We already tried to love.Then we say goodbye because.You couldn't trust yourself.So far.Hurt you? Found another m…"
+    },
+    {
+      "start": 1148.696,
+      "track": 4,
+      "text": "I want."
+    },
+    {
+      "start": 1183.448,
+      "track": 4,
+      "text": "Gotta take a chance to know.For silence."
+    },
+    {
+      "start": 1584.696,
+      "track": 6,
+      "text": "Jolene, Jolene, Jolene.For my man.The chance because you think you can.Uncompared takes more than beauty and seductive s…"
+    },
+    {
+      "start": 1714.008,
+      "track": null,
+      "text": "Cause she came to dig up our planted seeds.I'm gonna stay.Into."
+    },
+    {
+      "start": 1741.08,
+      "track": null,
+      "text": "Hear Music."
+    },
+    {
+      "start": 2258.392,
+      "track": 8,
+      "text": "Trying to tell you how I feel.If my body was a boat, could you steer that sailor?Make it feel like it's a 1960s Hollywoo…"
+    },
+    {
+      "start": 2594.84,
+      "track": 9,
+      "text": "I just woke up from.Dream.Well, you and I had to say goodbye.And I don't know.But since I survived, I realized.Wherever …"
+    },
+    {
+      "start": 2855.832,
+      "track": null,
+      "text": "I'm just like a hungry little.Jumping on somebody's warm body.Scratching.Once a minute.Once I'm in, you can't get rid of…"
+    },
+    {
+      "start": 3130.264,
+      "track": 11,
+      "text": "Garcia, abre los ojos y disfruta del paisaje. Andas pensando en lo que viene y se te olvida dónde has llegado y lo cabró…"
+    },
+    {
+      "start": 3217.08,
+      "track": null,
+      "text": "De cartón a beberme todo el ron y acabo en redes haciendo un buen.Está de viaje. Tengo miedo de perderla ella.Se lleve a…"
+    },
+    {
+      "start": 3278.648,
+      "track": null,
+      "text": "Garcia.Cierra los ojos y agradece porque sabes de dónde vienes, pero a veces se te olvida.Donde ha llegado el loca brón …"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "file": "20261007星夜狂想曲-「My Ship駛向何方」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3094.03,
+  "elapsed_sec": 109.11,
+  "rtf": 0.0353,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7227.0,
+      "delta_mb": 7113.0
+    }
+  },
+  "segments": 252,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 86,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 235: overlap"
+  ],
+  "host_stats": {
+    "cues": 68,
+    "min_dur": 0.76,
+    "max_dur": 7.04,
+    "span": [
+      21.3,
+      2859.2
+    ]
+  },
+  "full_stats": {
+    "cues": 247,
+    "min_dur": 0.04,
+    "max_dur": 7.36,
+    "span": [
+      21.3,
+      3055.2
+    ]
+  },
+  "wall_sec": 122.4,
+  "generated_at": "2026-12-11 09:46:57"
+}

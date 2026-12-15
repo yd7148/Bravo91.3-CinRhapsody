@@ -1,0 +1,49 @@
+{
+  "file": "20251224星夜狂想曲-「Chill Christmas」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3180.12,
+  "elapsed_sec": 111.73,
+  "rtf": 0.0351,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7235.0,
+      "delta_mb": 7121.0
+    }
+  },
+  "segments": 344,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 90,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 326: overlap"
+  ],
+  "host_stats": {
+    "cues": 129,
+    "min_dur": 0.64,
+    "max_dur": 7.68,
+    "span": [
+      21.3,
+      2961.2
+    ]
+  },
+  "full_stats": {
+    "cues": 335,
+    "min_dur": 0.05,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      3055.6
+    ]
+  },
+  "wall_sec": 125.7,
+  "generated_at": "2026-12-11 10:54:36"
+}

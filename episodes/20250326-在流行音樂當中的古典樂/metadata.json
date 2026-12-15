@@ -1,0 +1,217 @@
+{
+  "date": "20250326",
+  "theme": "在流行音樂當中的古典樂",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28275",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28275",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250326星夜狂想曲-「在流行音樂當中的古典樂」",
+    "program_line": "李欣芸 - 20250326星夜狂想曲-「在流行音樂當中的古典樂」 03/26 星夜狂想曲「在流行音樂當中的古典樂」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250326-在流行音樂當中的古典樂"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。最近在做一些 research，嗯，因為我自己是學古典音樂哈，就是在國中高中的時候啊，反正就是這種音樂班的小孩哈。那在學校的時候，其實臺灣的音樂教育比較嗯要訓練這些演奏家哈，但是我自己也常常會問自己，很疑惑，哎，到底這個音樂這條路走的是正確的嗎？我有沒有辦法養活自己？最近在研究呢一些呃這個創作上面，發現哦哎有很多的樂團都有用上這個古典樂器哎好，所以其實我們在學校學這些古典樂器，長大了說不定哦到了這個流行音樂圈吶，或是跨界的呃這個領域裡面，說不定以前學的這些古典音樂也可以派上用場。好，其實我自己在編曲的時候，呃也常常很喜歡用一些絃樂啊或是木管樂器，因為在以前在學校就是學這些哈，然後就會覺得哎寫這些好像蠻得心應手的，不會覺得很陌生。那後來也發現，其實古典樂器啊。呃，在流行音樂裡面，大家也很喜歡呃融入啊這種音色，其實也可以寫出很pop或是很流行味，但是又呃很清新的曲風哦。嗯，今天來聽聽一些搖滾樂、p…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "I Fought In A War",
+      "artist_zh": "貝兒與賽巴斯汀樂團",
+      "artist_en": "Belle & Sebastian",
+      "album_zh": "Fold Your Hands Child, You Walk Like a Peasant",
+      "album_en": "Fold Your Hands Child, You Walk Like a Peasant",
+      "lyric_time": "07:39",
+      "lyrics_excerpt": "You turn the picture onto me, and I'll turn over. The picture was a masterpiece of comic timing.Wouldn't laugh at.And I …"
+    },
+    {
+      "n": 2,
+      "title": "The Model",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Waiting For The Moon To Rise",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "She's Leaving Home",
+      "artist_zh": "披頭日",
+      "artist_en": "The Beatles",
+      "album_zh": "比伯軍曹寂寞芳心俱樂部",
+      "album_en": "Sgt. Pepper's Lonely Hearts Club Band",
+      "lyric_time": "15:49",
+      "lyrics_excerpt": "Wednesday morning at five o'clock, as the day begins.Silently closing her bedroom door.Leaving the note that she hoped w…"
+    },
+    {
+      "n": 5,
+      "title": "When I'm Sixty-Four",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Strawberry Fields Forever",
+      "artist_zh": "披頭日",
+      "artist_en": "The Beatles",
+      "album_zh": "奇幻之旅",
+      "album_en": "Magical Mystery Tour",
+      "lyric_time": "23:36",
+      "lyrics_excerpt": "Take.Every feel.Understand"
+    },
+    {
+      "n": 7,
+      "title": "Wouldn’t It Be Nice",
+      "artist_zh": "海灘男孩",
+      "artist_en": "The Beach Boys",
+      "album_zh": "Pet Sounds",
+      "album_en": "Pet Sounds",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "God Only Knows",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "30:25",
+      "lyrics_excerpt": "Always love you.But long as there are stars above you.You never need to doubt it.I'll make you so sure about it.God only…"
+    },
+    {
+      "n": 9,
+      "title": "You Still Believe In Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "33:41",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 10,
+      "title": "Wouldn’t It Be Nice",
+      "artist_zh": "海灘男孩、皇家愛樂樂團",
+      "artist_en": "The Beach Boys、Royal Philharmonic Orchestra",
+      "album_zh": "海灘男孩與皇家愛樂樂團",
+      "album_en": "The Beach Boys with The Royal Philharmonic Orchestra",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "' Cello Song",
+      "artist_zh": "尼克・德雷克",
+      "artist_en": "Nick Drake",
+      "album_zh": "Five Leaves Left",
+      "album_en": "Five Leaves Left",
+      "lyric_time": "45:36",
+      "lyrics_excerpt": "Betty came by on her way.Said she had a word to say.About things today.Said she hadn't heard the news.Hadn't had the tim…"
+    },
+    {
+      "n": 12,
+      "title": "River Man",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 148.024,
+      "track": null,
+      "text": "Fought in a war.Left my friends behind me.To go looking for the enemy.And it wasn't very long.Before I would stand.With …"
+    },
+    {
+      "start": 322.776,
+      "track": null,
+      "text": "It's our this day.See hope.Can't see light.Reminding myself of.Okay.We were getting.That you're making shells like gold.…"
+    },
+    {
+      "start": 459.448,
+      "track": 0,
+      "text": "You turn the picture onto me, and I'll turn over. The picture was a masterpiece of comic timing.Wouldn't laugh at.And I …"
+    },
+    {
+      "start": 949.816,
+      "track": 3,
+      "text": "Wednesday morning at five o'clock, as the day begins.Silently closing her bedroom door.Leaving the note that she hoped w…"
+    },
+    {
+      "start": 1226.872,
+      "track": 3,
+      "text": "I get old.My hair.He'd still be sending.Birthday greetings, bottle of wine. If I'd been out till quarter to three.Would …"
+    },
+    {
+      "start": 1308.184,
+      "track": null,
+      "text": "God.Digging the weeds.You could.For more.You still need me.They still feed me."
+    },
+    {
+      "start": 1416.664,
+      "track": 5,
+      "text": "Take.Every feel.Understand."
+    },
+    {
+      "start": 1508.952,
+      "track": null,
+      "text": "Down.I'm going.So."
+    },
+    {
+      "start": 1548.024,
+      "track": null,
+      "text": "As I think, I disagree.Going.Very.Forever.Strawberry.Forever.Strawberry fields.Forever."
+    },
+    {
+      "start": 1825.912,
+      "track": 7,
+      "text": "Always love you.But long as there are stars above you.You never need to doubt it.I'll make you so sure about it.God only…"
+    },
+    {
+      "start": 2021.464,
+      "track": 8,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2395.928,
+      "track": 10,
+      "text": "Cello song."
+    },
+    {
+      "start": 2736.664,
+      "track": 10,
+      "text": "Betty came by on her way.Said she had a word to say.About things today.Said she hadn't heard the news.Hadn't had the tim…"
+    },
+    {
+      "start": 2857.816,
+      "track": null,
+      "text": "Said she prayed today.For the sky to blow.Baby, stay.When she thought of summer.Lost the.Gonna see the river, man.Gonna …"
+    }
+  ]
+}

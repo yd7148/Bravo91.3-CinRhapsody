@@ -1,0 +1,222 @@
+{
+  "date": "20250709",
+  "theme": "瑞典樂團Eskobar",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28694",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28694",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250709星夜狂想曲-「瑞典樂團Eskobar」",
+    "program_line": "李欣芸 - 20250709星夜狂想曲-「瑞典樂團Eskobar」 07/09 星夜狂想曲「瑞典樂團Eskobar」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250709-瑞典樂團Eskobar"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。呃，今天想要來聽聽我很喜歡的一個瑞典的樂團，他們來自於斯德哥爾摩附近的一個小鎮。好，呃，怎麼會發現到這個瑞典的樂團？其實我印象有點模糊了。應該是呃，這個兩千年左右，我也很喜歡去北歐旅行，然後發現了這個樂團以後，哇，就深深的愛上。哎，結果去年二零二四，他們又有新歌了。我們先來聽聽他們的新歌。呃，She's Coming Home。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "She's Coming Home",
+      "artist_zh": "埃斯寇巴樂團",
+      "artist_en": "Eskobar",
+      "album_zh": "She's Coming Home",
+      "album_en": "She's Coming Home",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Roller Coaster",
+      "artist_zh": "埃斯寇巴樂團",
+      "artist_en": "Eskobar",
+      "album_zh": "第二章",
+      "album_en": "Chapter 2",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "The Art Of Letting Go",
+      "artist_zh": "埃斯寇巴樂團",
+      "artist_en": "Eskobar",
+      "album_zh": "Eskobar",
+      "album_en": "Eskobar",
+      "lyric_time": "09:35",
+      "lyrics_excerpt": "I don't really think I know.But I have to find a place to rest.Right now.It's tearing me.Far.It's a no-good mode for my …"
+    },
+    {
+      "n": 4,
+      "title": "Whatever This Town",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "13:43",
+      "lyrics_excerpt": "Prepare.Wish I lived like the human I am.Expect a night on a hill.Rescue.Is in you.On my mind.Myself first.So should you…"
+    },
+    {
+      "n": 5,
+      "title": "Move On",
+      "artist_zh": "埃斯寇巴樂團",
+      "artist_en": "Eskobar",
+      "album_zh": "There's Only Now",
+      "album_en": "There's Only Now",
+      "lyric_time": "17:41",
+      "lyrics_excerpt": "Sitting by the roadside.Thought you.Little town.Seems you plan to leave, and left you won't be right.Winds are strong.Yo…"
+    },
+    {
+      "n": 6,
+      "title": "Why London?",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "22:09",
+      "lyrics_excerpt": "Going.Looking for.I'll stay at your door.In your hands"
+    },
+    {
+      "n": 7,
+      "title": "On The Ground",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Into Space",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "30:14",
+      "lyrics_excerpt": "Gotta take it slow"
+    },
+    {
+      "n": 9,
+      "title": "Tell Me I'm Wrong",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Worship You",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "38:29",
+      "lyrics_excerpt": "So the"
+    },
+    {
+      "n": 11,
+      "title": "Save The Day",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Someone New feat. Heather Nova",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "46:25",
+      "lyrics_excerpt": "So is it goodbye?Time to set you free.The time to let it fly.The times to let it bleed.hesitated.The pain.So it burns"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 575.32,
+      "track": 2,
+      "text": "I don't really think I know.But I have to find a place to rest.Right now.It's tearing me.Far.It's a no-good mode for my …"
+    },
+    {
+      "start": 745.336,
+      "track": null,
+      "text": "I.Oh yes, I had to.What you?So.Was confused.And all that time.I felt my hope had been abused.'Cause now you're back, I s…"
+    },
+    {
+      "start": 823.832,
+      "track": 3,
+      "text": "Prepare.Wish I lived like the human I am.Expect a night on a hill.Rescue.Is in you.On my mind.Myself first.So should you…"
+    },
+    {
+      "start": 903.384,
+      "track": null,
+      "text": "Inside."
+    },
+    {
+      "start": 1061.656,
+      "track": 4,
+      "text": "Sitting by the roadside.Thought you.Little town.Seems you plan to leave, and left you won't be right.Winds are strong.Yo…"
+    },
+    {
+      "start": 1329.048,
+      "track": 5,
+      "text": "Going.Looking for.I'll stay at your door.In your hands."
+    },
+    {
+      "start": 1382.616,
+      "track": null,
+      "text": "Inside."
+    },
+    {
+      "start": 1608.152,
+      "track": null,
+      "text": "You got."
+    },
+    {
+      "start": 1785.4,
+      "track": 7,
+      "text": "If I.Some."
+    },
+    {
+      "start": 1814.104,
+      "track": 7,
+      "text": "Gotta take it slow."
+    },
+    {
+      "start": 2059.992,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2309.784,
+      "track": 9,
+      "text": "So the."
+    },
+    {
+      "start": 2529.72,
+      "track": null,
+      "text": "We never.Do I? And so I won't.Today.Okay."
+    },
+    {
+      "start": 2785.976,
+      "track": 11,
+      "text": "So is it goodbye?Time to set you free.The time to let it fly.The times to let it bleed.hesitated.The pain.So it burns."
+    },
+    {
+      "start": 2842.776,
+      "track": null,
+      "text": "Before too long.Of every sorrow.The day will dawn."
+    }
+  ]
+}

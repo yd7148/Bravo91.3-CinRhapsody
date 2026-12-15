@@ -1,0 +1,182 @@
+{
+  "date": "20260311",
+  "theme": "第98屆奧斯卡入圍精選",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29598",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29598",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260311星夜狂想曲-「第98屆奧斯卡入圍精選」",
+    "program_line": "李欣芸 - 20260311星夜狂想曲-「第98屆奧斯卡入圍精選」 03/11 星夜狂想曲「第98屆奧斯卡入圍精選」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260311-第98屆奧斯卡入圍精選"
+  },
+  "summary": "聽眾朋友好，歡迎收聽今晚的《星夜狂想曲》，我是李欣芸。哇，下個禮拜即將就是這個奧斯卡金像獎的頒獎典禮。嗯，呃，不知道聽眾朋友有沒有注意到，我們每年哈，我其實都會關注，而且呢，我都會做一集哈。不管是這個格萊美還是奧斯卡，總會覺得在我們音樂圈當中這兩個獎項哈，因為帶動了全球的不管是影像或是音樂的潮流。那我覺得身為音樂人，我也應該要關注哦。呃，今年到底有哪些作品有入圍，或是呢哪一些新人或者新導演的片子、新配樂是我從來沒聽過的作曲家？那我也會很希望在《星夜狂想曲》呃當中跟聽眾朋友一起來分享。好，那今天這一集呢，我就做了一集這個奧斯卡哈第九十八屆耶，哇，已經快要破百了哈。這個入圍的作品，好，今年很特別，入圍最佳影片的居然有十部片，哇！我想這個評審團大概會覺得很傷腦筋哈，就是會覺得哇，怎麼大家都很強，每一部片子都很好。那當然，從這些最佳影片當中，或是最佳原創音樂的這個入圍作品哈，當然有很多是重複的，因為我們做配樂的人非常的清楚哈。如果今天做…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Golden",
+      "artist_zh": "EJAE、Audrey Nuna、Rei Ami《Kpop 獵魔女團》主題曲",
+      "artist_en": "EJAE、Audrey Nuna、Rei Ami《KPop Demon Hunters》Theme Song",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "03:48",
+      "lyrics_excerpt": "I was a ghost. I was alone.Oh.In the dark.In the throne, I didn't know"
+    },
+    {
+      "n": 2,
+      "title": "Dear Me",
+      "artist_zh": "",
+      "artist_en": "Kesha《Diane Warren: Relentless》Theme Song",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "08:08",
+      "lyrics_excerpt": "If I could write a.To my younger self, here's what I'd say.Everything you're feeling now won't always keep you down. The…"
+    },
+    {
+      "n": 3,
+      "title": "Train Dreams",
+      "artist_zh": "尼克・凱夫《火車大夢》主題曲",
+      "artist_en": "Nick Cave《Train Dreams》Theme Song",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "12:29",
+      "lyrics_excerpt": "I've seen a grizzly big as a house.Walk across an open plain.Heard of a boy called Elvis something.His voice could drive…"
+    },
+    {
+      "n": 4,
+      "title": "Sweet Dreams of Joy",
+      "artist_zh": "尼古拉斯·佩克《Viva Verdi!》主題曲",
+      "artist_en": "Nicholas Pike《Viva Verdi!》Theme Song",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "I Lied to You",
+      "artist_zh": "邁爾斯·卡頓《罪人》主題曲",
+      "artist_en": "Miles Caton《Sinners》Theme Song",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Smokestack Twins",
+      "artist_zh": "魯德溫・葛瑞森《罪人》電影原聲帶",
+      "artist_en": "Ludwig Goransson《Sinners》 OST.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Bees、Grand Cycle",
+      "artist_zh": "傑斯金·芬德里克斯《暴蜂尼亞》電影原聲帶",
+      "artist_en": "Jerskin Fendrix《Bugonia》OST.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Frankenstein、Victor’s Tale、Victor & Elizabeth",
+      "artist_zh": "亞歷山大・戴斯培《科學怪人》電影原聲帶",
+      "artist_en": "Alexandre Desplat《Frankenstein》OST.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "One Battle After Another",
+      "artist_zh": "強尼·格林伍德《一戰再戰》電影原聲帶",
+      "artist_en": "Jonny Greenwood《One Battle After Another》OST.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "F1",
+      "artist_zh": "漢斯・季默《F1》電影原聲帶",
+      "artist_en": "Hans Zimmer《F1》OST.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "45:23",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 11,
+      "title": "Of Agnes、See Things That Other’s Don’t",
+      "artist_zh": "麥克斯·理奇《哈姆奈特》電影原聲帶",
+      "artist_en": "Max Richter《Hamnet》OST.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 228.40800000000002,
+      "track": 0,
+      "text": "I was a ghost. I was alone.Oh.In the dark.In the throne, I didn't know."
+    },
+    {
+      "start": 319.576,
+      "track": null,
+      "text": "Finally, live.Girl, they all see.He shine.Like a."
+    },
+    {
+      "start": 488.824,
+      "track": 1,
+      "text": "If I could write a.To my younger self, here's what I'd say.Everything you're feeling now won't always keep you down. The…"
+    },
+    {
+      "start": 608.952,
+      "track": null,
+      "text": "To you."
+    },
+    {
+      "start": 749.24,
+      "track": 2,
+      "text": "I've seen a grizzly big as a house.Walk across an open plain.Heard of a boy called Elvis something.His voice could drive…"
+    },
+    {
+      "start": 873.336,
+      "track": null,
+      "text": "The voice that connects me where I.To the place where I'll one day be.Measured in the words that we speak.The strange an…"
+    },
+    {
+      "start": 1221.24,
+      "track": null,
+      "text": "Something I've been wanting to tell you.For a long time.It might hurt you.I'll be on the moon.Well, I was just a boy.Abo…"
+    },
+    {
+      "start": 1274.2,
+      "track": null,
+      "text": "Take me.Take me."
+    },
+    {
+      "start": 2723.16,
+      "track": 9,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

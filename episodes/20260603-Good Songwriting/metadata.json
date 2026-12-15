@@ -1,0 +1,242 @@
+{
+  "date": "20260603",
+  "theme": "Good Songwriting",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29934",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29934",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260603星夜狂想曲-「Good Songwriting」",
+    "program_line": "李欣芸 - 20260603星夜狂想曲-「Good Songwriting」 06/03 星夜狂想曲「Good Songwriting」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260603-Good Songwriting"
+  },
+  "summary": "聽眾朋友好，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。曾經我到處的蒐集好歌，尤其是 songwriting 這件事情，就是詞曲創作。也許以前我們會覺得，嗯，像 Beatles 的 Yesterday 這樣的歌曲，詞也好，曲也好，啊，這樣才能夠呃符合我們認為是詞曲好的創作。那最近呢，我又收集了一些歌曲，哎，我發現近幾年的好歌有一點點不太一樣哦。有時候他們寫作的方式，呃，不再是像以前覺得好像要很精煉吶，嗯，現在開始有一些比較文學性的這個超現實的寫法，哎，結果把它當做歌詞來譜曲也很特別。好，我們今天就要介紹幾首我自己覺得很棒的 songwriting。首先我們來聽的是 Joplin 哈，大家都知道他是 Bassanova 之父。好，它有一首歌曲叫做 Photograph，就是這個照片哈，攝影的照片。歌詞裡面呢，其實還蠻直白的，就是在描繪哈兩個人在一起的景緻，呃，就像一張美麗的照片。它是 You and I 哈，我們在這個海邊的陽臺上…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Photograph",
+      "artist_zh": "Antônio Carlos Jobim",
+      "artist_en": "",
+      "album_zh": "Composer",
+      "album_en": "",
+      "lyric_time": "02:33",
+      "lyrics_excerpt": "We two alone here in this terrace by the sea.The sun is going down, and in your eyes I see the changing colors of the se…"
+    },
+    {
+      "n": 2,
+      "title": "Photograph",
+      "artist_zh": "Joe Henderson",
+      "artist_en": "",
+      "album_zh": "Double Rainbow: The Music of Antonio Carlos Jobim",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Photograph",
+      "artist_zh": "Stacey Kent",
+      "artist_en": "",
+      "album_zh": "I Know I Dream : The Orchestral Sessions",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Double Rainbow",
+      "artist_zh": "Antônio Carlos Jobim",
+      "artist_en": "",
+      "album_zh": "Terra Brasilis",
+      "album_en": "",
+      "lyric_time": "22:45",
+      "lyrics_excerpt": "Good songwriting.Fragrance drifts across the garden.Like the scent of some forgotten melody.This melody belongs to you. …"
+    },
+    {
+      "n": 5,
+      "title": "Double Rainbow",
+      "artist_zh": "Stacey Kent",
+      "artist_en": "",
+      "album_zh": "I Know I Dream : The Orchestral Sessions",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Les amours perdues",
+      "artist_zh": "Serge Gainsbourg",
+      "artist_en": "",
+      "album_zh": "World Class Classics: Serge Gainsbourg",
+      "album_en": "",
+      "lyric_time": "30:38",
+      "lyrics_excerpt": "Perdu.Ne se retrouve.Et les amants délaissés.Peru, Peru.Les amours.Perdu.Ne sont pas loin.Pourtant.Car les amants délais…"
+    },
+    {
+      "n": 7,
+      "title": "Les amours perdues",
+      "artist_zh": "Stacey Kent",
+      "artist_en": "",
+      "album_zh": "I Know I Dream : The Orchestral Sessions",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Bullet Train",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "36:40",
+      "lyrics_excerpt": "Beside me.Dream.Good songwriting.Good songwriting.From Nagoya to Berlin.Sometimes I feel I lose track.Of just which hemi…"
+    },
+    {
+      "n": 9,
+      "title": "Avec le temps",
+      "artist_zh": "Léo Ferré",
+      "artist_en": "",
+      "album_zh": "Trois poetes",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Avec le temps",
+      "artist_zh": "Stacey Kent",
+      "artist_en": "",
+      "album_zh": "I Know I Dream : The Orchestral Sessions",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 137.016,
+      "track": 0,
+      "text": "Photograph."
+    },
+    {
+      "start": 153.784,
+      "track": 0,
+      "text": "We two alone here in this terrace by the sea.The sun is going down, and in your eyes I see the changing colors of the se…"
+    },
+    {
+      "start": 238.328,
+      "track": null,
+      "text": "But there will always be a song.Good songwriting.I cannot dismiss.The same old simple story of desire, and suddenly that…"
+    },
+    {
+      "start": 315.576,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 376.056,
+      "track": null,
+      "text": "Terrace by the sea.It's going down.I see the changing colors of the sea.Star.For you to go.Day is done.Share.Touch their…"
+    },
+    {
+      "start": 444.12,
+      "track": null,
+      "text": "The bar will close.Good songwriting."
+    },
+    {
+      "start": 463.608,
+      "track": null,
+      "text": "Desire.Sudden."
+    },
+    {
+      "start": 1365.752,
+      "track": 3,
+      "text": "Good songwriting.Fragrance drifts across the garden.Like the scent of some forgotten melody.This melody belongs to you. …"
+    },
+    {
+      "start": 1482.392,
+      "track": null,
+      "text": "Good songwriting.Book of clever.Flows into a vast."
+    },
+    {
+      "start": 1607.48,
+      "track": null,
+      "text": "Good songwriting.Of the two.Tous les serments de cœur.But the fervent of love.Sers moi, sers moi dans tes bras.Ons aimer…"
+    },
+    {
+      "start": 1838.136,
+      "track": 5,
+      "text": "Perdu.Ne se retrouve.Et les amants délaissés.Peru, Peru.Les amours.Perdu.Ne sont pas loin.Pourtant.Car les amants délais…"
+    },
+    {
+      "start": 1986.808,
+      "track": null,
+      "text": "In this world.Tous les serments d'amour.My."
+    },
+    {
+      "start": 2012.536,
+      "track": null,
+      "text": "Ne se retrouve.He is a man.They say."
+    },
+    {
+      "start": 2200.984,
+      "track": 7,
+      "text": "Beside me.Dream.Good songwriting.Good songwriting.From Nagoya to Berlin.Sometimes I feel I lose track.Of just which hemi…"
+    },
+    {
+      "start": 2335.832,
+      "track": null,
+      "text": "What it feels like.Feels like.Good songwriting.All."
+    },
+    {
+      "start": 2370.776,
+      "track": null,
+      "text": "Looked exactly like a teacher."
+    },
+    {
+      "start": 2391.416,
+      "track": null,
+      "text": "See do.After all.But it feels.Still feels like we're not movin'.Yes, it feels like we're not moving. Feels like we're no…"
+    },
+    {
+      "start": 2458.936,
+      "track": null,
+      "text": "Guide me.The shink and.Of where I am."
+    },
+    {
+      "start": 2495.864,
+      "track": null,
+      "text": "What it feels like.Moving, knowing truth.Inside me.For the trade."
+    },
+    {
+      "start": 2545.336,
+      "track": null,
+      "text": "But I."
+    },
+    {
+      "start": 2705.368,
+      "track": null,
+      "text": "With the time.Avec le temps, va tout s'en va.On oublie le visage et on oublie la voix.Le cœur.Quand ça bat plus, c'est p…"
+    },
+    {
+      "start": 2875.192,
+      "track": null,
+      "text": "Tout s'en va.Good songwriting.Good songwriting.Sembles blanchi.Comme un cheval.On se sent glacé.Dans un lit.Bazaar.On se…"
+    },
+    {
+      "start": 3065.56,
+      "track": null,
+      "text": "Avec le temps.Avec le temps, va tout s'en va.On oublie le visage.Et l'on oublie la voix.Coeur, quand ça bat plus.C'est p…"
+    }
+  ]
+}

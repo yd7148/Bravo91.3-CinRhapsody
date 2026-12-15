@@ -1,0 +1,47 @@
+{
+  "file": "20260701星夜狂想曲-「摩登搖滾教父 Paul Weller」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3072.24,
+  "elapsed_sec": 63.62,
+  "rtf": 0.0207,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 8211.0,
+      "delta_mb": 4688.0
+    }
+  },
+  "segments": 164,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 93,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 104,
+    "min_dur": 0.46,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2819.3
+    ]
+  },
+  "full_stats": {
+    "cues": 157,
+    "min_dur": 0.26,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2869.7
+    ]
+  },
+  "wall_sec": 77.4,
+  "generated_at": "2026-12-11 10:05:58"
+}

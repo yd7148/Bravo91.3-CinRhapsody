@@ -1,0 +1,47 @@
+{
+  "file": "20250514星夜狂想曲-「Marianne Faithfull」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3359.52,
+  "elapsed_sec": 136.3,
+  "rtf": 0.0406,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 8755.0,
+      "delta_mb": 8630.0
+    }
+  },
+  "segments": 419,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 93,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 166,
+    "min_dur": 0.24,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      3221.9
+    ]
+  },
+  "full_stats": {
+    "cues": 413,
+    "min_dur": 0.04,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      3315.0
+    ]
+  },
+  "wall_sec": 149.9,
+  "generated_at": "2026-12-11 11:44:19"
+}

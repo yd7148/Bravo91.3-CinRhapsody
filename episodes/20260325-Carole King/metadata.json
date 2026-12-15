@@ -1,0 +1,262 @@
+{
+  "date": "20260325",
+  "theme": "Carole King",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29675",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29675",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260325星夜狂想曲-「Carole King」",
+    "program_line": "李欣芸 - 20260325星夜狂想曲-「Carole King」 03/25 星夜狂想曲「Carole King」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260325-Carole King"
+  },
+  "summary": "聽眾朋友晚安，我是李欣芸。哇，春天的腳步慢慢的接近了吧？都會覺得上個月好冷哦，好多寒流。但是呢，最近我的花臺上面哇，玫瑰花也萌芽了，然後我的孤挺花也長出葉子。我每年春天的時候都會非常的期待我的陽臺上面哈可以開花，因為冬天總是一片的孤寂哈，就是都看不到顏色。好，我們今天來聽什麼呢？我想要播一個我自己很欣賞的這個女性創作寫歌的，呃，這個詞曲作家，而且呢，他還自彈自唱，而且更特別的是，他用鋼琴來創作。好，我們很多自彈自唱，大家都會覺得嗯，吉他是一個比較方便創作的樂器哈，拎來拎去的，到哪裡都可以彈。但是呢，用鋼琴的自彈自唱。這個早期的1970年代的Carole King真的是我的女王哦，我們來聽聽Carole King的歌曲。第一首歌曲 Earth Move Under My Feet 哈哇，我感覺到天搖地動哈。呃，這個愛情的力量有這麼大嗎？我們來聽聽看Carole King這張專輯Tapes Three當中的歌曲 I Feel the…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "I Feel The Earth Move",
+      "artist_zh": "卡洛・金",
+      "artist_en": "Carole King",
+      "album_zh": "織錦畫",
+      "album_en": "Tapestry",
+      "lyric_time": "02:28",
+      "lyrics_excerpt": "I see.As the month of.Can't stand.When you"
+    },
+    {
+      "n": 2,
+      "title": "So Far Away",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "05:55",
+      "lyrics_excerpt": "So far.Doesn't anybody stay in one place?Carole King.Be so far.Is.He said.Doesn't help to know you're just time away.Ago…"
+    },
+    {
+      "n": 3,
+      "title": "It’s Too Late",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "09:42",
+      "lyrics_excerpt": "Stayed in bed.There's something wrong here. There can be no denying.Us is changing.Just.Carole King.It's too"
+    },
+    {
+      "n": 4,
+      "title": "You've Got a Friend",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "14:01",
+      "lyrics_excerpt": "Or down.In trouble.Nothing.Carole King.Your.Even your darkest night.Just call"
+    },
+    {
+      "n": 5,
+      "title": "Will You Love Me Tomorrow?",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "21:07",
+      "lyrics_excerpt": "Your.You're.So sweet.The.We'll.This.Trade.Sure.Or just"
+    },
+    {
+      "n": 6,
+      "title": "Blossom",
+      "artist_zh": "卡洛・金與詹姆士泰勒",
+      "artist_en": "Carole King and James Taylor",
+      "album_zh": "Live at the Troubadour",
+      "album_en": "Live at the Troubadour",
+      "lyric_time": "25:15",
+      "lyrics_excerpt": "The ivy lonesome blossom. It's been much too long indeed.Seems my dreams have frozen.Melt my cares away.Oh, send the sun…"
+    },
+    {
+      "n": 7,
+      "title": "Carolina in My Mind",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Love Makes the World",
+      "artist_zh": "卡洛・金",
+      "artist_en": "Carole King",
+      "album_zh": "Love Makes the World",
+      "album_en": "Love Makes the World",
+      "lyric_time": "32:18",
+      "lyrics_excerpt": "Don't need words that we used to use. It goes deeper than the words we choose. You can't lose. I wanna spread the news. …"
+    },
+    {
+      "n": 9,
+      "title": "You Can Do Anything",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "36:04",
+      "lyrics_excerpt": "The sun is shining, but not on me.Another.Only day.Sin making plans.Nothing's gonna go my way.Telling"
+    },
+    {
+      "n": 10,
+      "title": "The Reason",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "40:10",
+      "lyrics_excerpt": "I figured it out.I was high and low.I was wicked and wild, and baby, you know what I'm.Yeah.Something went wrong.I made …"
+    },
+    {
+      "n": 11,
+      "title": "I Don't Know",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "45:05",
+      "lyrics_excerpt": "I don't.Inhale.I don't know if God is watching.Shoes for a simple soul.Siena"
+    },
+    {
+      "n": 12,
+      "title": "It Could Have Been Anyone",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "48:44",
+      "lyrics_excerpt": "Elle.My secrets and lies.That you made me believe.Self.Made me believe.All the things that.Each day.Carole King.It could…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 132.696,
+      "track": 0,
+      "text": "Under my."
+    },
+    {
+      "start": 148.376,
+      "track": 0,
+      "text": "I see.As the month of.Can't stand.When you."
+    },
+    {
+      "start": 287.352,
+      "track": null,
+      "text": "A tumbling.I tumble.Tumbling."
+    },
+    {
+      "start": 355.64,
+      "track": 1,
+      "text": "So far.Doesn't anybody stay in one place?Carole King.Be so far.Is.He said.Doesn't help to know you're just time away.Ago…"
+    },
+    {
+      "start": 582.232,
+      "track": 2,
+      "text": "Stayed in bed.There's something wrong here. There can be no denying.Us is changing.Just.Carole King.It's too."
+    },
+    {
+      "start": 630.264,
+      "track": null,
+      "text": "So easy."
+    },
+    {
+      "start": 735.672,
+      "track": null,
+      "text": "Just can't stay together. Don't you feel it too? Still, I'm glad.What we had."
+    },
+    {
+      "start": 841.112,
+      "track": 3,
+      "text": "Or down.In trouble.Nothing.Carole King.Your.Even your darkest night.Just call."
+    },
+    {
+      "start": 910.232,
+      "track": null,
+      "text": "Winter.Summer.You've got a friend."
+    },
+    {
+      "start": 977.304,
+      "track": null,
+      "text": "Your.Carole King."
+    },
+    {
+      "start": 1267.032,
+      "track": 4,
+      "text": "Your.You're.So sweet.The.We'll.This.Trade.Sure.Or just."
+    },
+    {
+      "start": 1351.96,
+      "track": null,
+      "text": "We'll.Still."
+    },
+    {
+      "start": 1376.792,
+      "track": null,
+      "text": "Say."
+    },
+    {
+      "start": 1401.048,
+      "track": null,
+      "text": "Meets the moon."
+    },
+    {
+      "start": 1515.992,
+      "track": 5,
+      "text": "The ivy lonesome blossom. It's been much too long indeed.Seems my dreams have frozen.Melt my cares away.Oh, send the sun…"
+    },
+    {
+      "start": 1660.664,
+      "track": null,
+      "text": "Can't you see the sunshine?Can't you just feel the moonshine?Ain't it just like a friend of mine?From behind.Oh, I'm goi…"
+    },
+    {
+      "start": 1845.976,
+      "track": null,
+      "text": "Let's be.Carole King.Just like.Behind.Till I'm gone, Caroline again.Carole King."
+    },
+    {
+      "start": 1938.784,
+      "track": 7,
+      "text": "Don't need words that we used to use. It goes deeper than the words we choose. You can't lose. I wanna spread the news. …"
+    },
+    {
+      "start": 1985.848,
+      "track": null,
+      "text": "Last winter, when the snowfall hit cold city, it was hard to commit. You were out there looking for the perfect fit, and…"
+    },
+    {
+      "start": 2164.856,
+      "track": 8,
+      "text": "The sun is shining, but not on me.Another.Only day.Sin making plans.Nothing's gonna go my way.Telling."
+    },
+    {
+      "start": 2410.168,
+      "track": 9,
+      "text": "I figured it out.I was high and low.I was wicked and wild, and baby, you know what I'm.Yeah.Something went wrong.I made …"
+    },
+    {
+      "start": 2705.176,
+      "track": 10,
+      "text": "I don't.Inhale.I don't know if God is watching.Shoes for a simple soul.Siena."
+    },
+    {
+      "start": 2924.728,
+      "track": 11,
+      "text": "Elle.My secrets and lies.That you made me believe.Self.Made me believe.All the things that.Each day.Carole King.It could…"
+    }
+  ]
+}

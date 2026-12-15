@@ -1,0 +1,47 @@
+{
+  "file": "20251203星夜狂想曲-「John Williams」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3084.82,
+  "elapsed_sec": 51.81,
+  "rtf": 0.0168,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7337.0,
+      "delta_mb": 7212.0
+    }
+  },
+  "segments": 112,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 88,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 121,
+    "min_dur": 0.58,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2827.7
+    ]
+  },
+  "full_stats": {
+    "cues": 111,
+    "min_dur": 0.56,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2827.7
+    ]
+  },
+  "wall_sec": 65.2,
+  "generated_at": "2026-12-11 10:58:19"
+}

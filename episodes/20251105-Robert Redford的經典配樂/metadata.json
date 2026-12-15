@@ -1,0 +1,207 @@
+{
+  "date": "20251105",
+  "theme": "Robert Redford的經典配樂",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29142",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29142",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251105星夜狂想曲-「Robert Redford的經典配樂」",
+    "program_line": "李欣芸 - 20251105星夜狂想曲-「Robert Redford的經典配樂」 11/05 星夜狂想曲「Robert Redford的經典配樂」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251105-Robert Redford的經典配樂"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。呃，今天我要來介紹幾部電影的配樂。呃，不曉得你跟我一部一樣，喜歡研究一下這個電影配樂。呃，每當我看到很動人 的電影的時候，我也會分神去，這可能是職業病吧，就是一定會去看看他的作曲家是誰啊，或是片尾的歌曲是誰演唱的啊。我總是在電影配樂當中用音樂去作為一個軌跡。那因為自己也是這一行的，所以常常在這個配樂當中呢，有時候你會覺得，嗯，更貼近閱讀這個電影，會覺得其實電影音樂隱隱的在幕後，哈，也在牽動著觀眾的情緒。嗯，今天來介紹的呢是幾部電影，那是誰主演的呢？前陣子聽到勞勃·瑞福，哈，我們心目當中的男神吶，這個非常棒的演員導演。呃，勞伯瑞弗過世了。那當然，他在世的時候留下很多很多很棒的作品。而且呢，我也發現他所主演的這幾部電影呢，其實都是非常優秀的經典之作。那既然是好電影，在當中也少不了有好的配樂穿插。嗯，我們今天就以勞伯瑞弗作為一個主題，然後呢介紹幾部片子哈當中的音樂。好，首先呢最早期他知名的是這個《S…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "The Entertainer",
+      "artist_zh": "馬文·漢立許",
+      "artist_en": "Marvin Hamlisch",
+      "album_zh": "刺激原聲帶",
+      "album_en": "The Sting Soundtrack",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Solace",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "The Sundance Kid",
+      "artist_zh": "伯特·巴克瑞克",
+      "artist_en": "Burt Bacharach",
+      "album_zh": "虎豹小霸王原聲帶",
+      "album_en": "Butch Cassidy and the Sundance Kid Soundtrack",
+      "lyric_time": "11:45",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 4,
+      "title": "Raindrops Keep Falling on my Head",
+      "artist_zh": "B·J·托馬斯",
+      "artist_en": "B.J. Thomas",
+      "album_zh": "虎豹小霸王原聲帶",
+      "album_en": "Butch Cassidy and the Sundance Kid Soundtrack",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "The Way We Were",
+      "artist_zh": "芭芭拉·史翠珊",
+      "artist_en": "Barbra Streisand",
+      "album_zh": "往日情懷",
+      "album_en": "The Way We Were  Soundtrack",
+      "lyric_time": "19:11",
+      "lyrics_excerpt": "Of the.We gave to one another"
+    },
+    {
+      "n": 6,
+      "title": "Look What I've Got",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "I Had A Farm In Africa",
+      "artist_zh": "約翰·巴瑞",
+      "artist_en": "John Barry",
+      "album_zh": "遠離非洲原聲帶",
+      "album_en": "Out Of Africa Soundtrack",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "I'm Better At Hello",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Have You Got A Story For Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Theme",
+      "artist_zh": "戴夫·格魯辛",
+      "artist_en": "Dave Grusin",
+      "album_zh": "荳田戰役原聲帶",
+      "album_en": "The Milagro Beanfield War Soundtrack",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Su-Chou Prison",
+      "artist_zh": "哈利·葛瑞森-威廉斯",
+      "artist_en": "Harry Gregson-Williams",
+      "album_zh": "間諜遊戲",
+      "album_en": "Spy Game Soundtrack",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "A River Runs Through It",
+      "artist_zh": "馬克·艾沙姆",
+      "artist_en": "Mark Isham",
+      "album_zh": "大河戀原聲帶",
+      "album_en": "A River Runs Through It Soundtrack",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Casting Presbyterian Style",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 14,
+      "title": "Because You Loved Me",
+      "artist_zh": "席琳・狄翁",
+      "artist_en": "Celine Dion",
+      "album_zh": "因為你愛過我原聲帶",
+      "album_en": "Up Close and Personal Soundtrack",
+      "lyric_time": "47:30",
+      "lyrics_excerpt": "For all those times.Wrong.That you made right"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 705.72,
+      "track": 2,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 845.56,
+      "track": null,
+      "text": "Raindrops keep falling on my head.My head.Just like the guy whose feet are too.Nothing seems to fit.Those.Raindrops are …"
+    },
+    {
+      "start": 957.528,
+      "track": null,
+      "text": "Subtle.Doesn't mean my.As we'll soon be.It's not for me.Wanna stop the?Complaining.Cause I'm.Heaven's worries."
+    },
+    {
+      "start": 1124.984,
+      "track": 4,
+      "text": "Misty water.La."
+    },
+    {
+      "start": 1151.576,
+      "track": 4,
+      "text": "Of the.We gave to one another."
+    },
+    {
+      "start": 1488.536,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2850.36,
+      "track": 13,
+      "text": "For all those times.Wrong.That you made right."
+    },
+    {
+      "start": 2930.712,
+      "track": null,
+      "text": "Again.Was I?"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "file": "20260812星夜狂想曲-「Once」in a Life Time.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3177.43,
+  "elapsed_sec": 64.55,
+  "rtf": 0.0203,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 7489.0,
+      "delta_mb": 3966.0
+    }
+  },
+  "segments": 170,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 94,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 103,
+    "min_dur": 0.26,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3005.8
+    ]
+  },
+  "full_stats": {
+    "cues": 164,
+    "min_dur": 0.06,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3147.9
+    ]
+  },
+  "wall_sec": 77.8,
+  "generated_at": "2026-12-11 09:58:10"
+}

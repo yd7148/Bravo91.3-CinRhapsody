@@ -1,0 +1,122 @@
+{
+  "date": "20250416",
+  "theme": "Enrico’s piano dream",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28379",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28379",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250416星夜狂想曲-「Enrico’s piano dream」",
+    "program_line": "李欣芸 - 20250416星夜狂想曲-「Enrico’s piano dream」 04/16 星夜狂想曲「Enrico’s piano dream」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250416-Enrico’s piano dream"
+  },
+  "summary": "收聽《星夜狂想曲》，我是李欣芸啊！我在上個月看了一場好棒的鋼琴演奏會，不曉得聽眾朋友，Bravo的聽眾有沒有人跟我一樣有去看這個Enrico哈，這個Piranozi，嗯，這個義大利的鋼琴家來到臺灣演奏。好，老實說了，我如果早知道，千金難買早知道，如果我早知道他的這個音樂會有這麼這麼動聽的話，我應該會動員我說我的學生吧，呃，去享受一下哦，這個義大利鋼琴家的演奏。嗯，因為呢，他其實又會古典的，但是他也很擅長爵士的風味。那所以在他的音樂會里面，他只有帶上一個貝斯手，好，呃，也就是這個Thomas哈，這個有點也是爵士風味的，呃，這個貝斯手跟他一起搭檔。那很厲害耶，在國家音樂廳只有這兩個人啊，就撐起了整場音樂會。那你就知道說這個老先生啊，這個七十五歲的義大利鋼琴家 Enrico，他有多麼有魅力了啊，而且跟自信。他跟貝斯手兩個人呢，就操刀將整場音樂會啊，彈的真的是我在臺下如痴如醉啊，我非常的喜歡他的 playing，非常喜歡他的音樂性。好…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Hindsight",
+      "artist_zh": "皮拉努奇、豐尼斯貝克",
+      "artist_en": "Pieranunzi & Fonnesbaek Duo",
+      "album_zh": "真實的你-向比爾艾文斯致敬",
+      "album_en": "The Real You-A Bill Evans Tribute",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "The Real You",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "09:58",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 3,
+      "title": "Passing Shadows",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Il Giardino di Anne",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Only Child",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Addio Fratello Crudele",
+      "artist_zh": "皮拉努奇、馬克·約翰遜、喬伊·拜倫",
+      "artist_en": "Enrico Pieranunzi, Marc Johnson, Joey Baron",
+      "album_zh": "超感應力",
+      "album_en": "Play Morricone 1 & 2",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Mio Caro Dottor Gräsler",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Nuovo Cinema Paradiso",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 183.736,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 598.2,
+      "track": 1,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1330.776,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

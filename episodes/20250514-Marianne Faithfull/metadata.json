@@ -1,0 +1,322 @@
+{
+  "date": "20250514",
+  "theme": "Marianne Faithfull",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28471",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28471",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250514星夜狂想曲-「Marianne Faithfull」",
+    "program_line": "李欣芸 - 20250514星夜狂想曲-「Marianne Faithfull」 05/14 星夜狂想曲「Marianne Faithfull」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250514-Marianne Faithfull"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哎，最近又重新把這個 Marianne Faithful，我自己心目中的女 hero 女英雄的音樂又拿出來聽。其實聆聽搖滾樂的路程裡頭，有幾個啊，我非常欣賞的呃女藝人，呃，而且呢，他們的年紀好像都比較長一點哈。畢竟我自己也呃也是到了中年的年紀，所以呢，我小時候啊聽的這些呃女歌手，真的都是我的偶像。那第一個當然就是 Johnny Mitchell 嘛，這個在我們節目《星夜狂想曲》裡面，我常播他的歌。但是呢，我突然發現，哎，我好像還沒有介紹過 Marianne Faithfull 哎，呃，這個非常有才華的女歌手，怎麼可以沒有介紹？而且呢，今年一月哈，呃，因為年事已高了哈，這個 rocker 也是會到老年的，所以呢，在二零二五年的一月，他呃離開人世了。那我今天呢，就覺得怎麼可以在節目裡頭沒有聽過 Marianne 的歌曲呢？我們首先先來懷念一下她的歌聲，好不好？ Ballad of Soldi…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Ballad Of The Soldier's Wife",
+      "artist_zh": "瑪莉安·菲絲佛",
+      "artist_en": "Marianne Faithfull",
+      "album_zh": "A Perfect Stranger - The Island Anthology",
+      "album_en": "A Perfect Stranger - The Island Anthology",
+      "lyric_time": "02:11",
+      "lyrics_excerpt": "From the ancient city of Prague.From Prague came a band.Of high heel shows, where the kiss or two came, the high heel sh…"
+    },
+    {
+      "n": 2,
+      "title": "Trouble In Mind",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "07:31",
+      "lyrics_excerpt": "Trouble in my.But I.Blue.The sun.Marianne Faithfull.The.Someday.Trouble in mind.That's true.I have almost.Lost my mind.F…"
+    },
+    {
+      "n": 3,
+      "title": "Boulevard Of Broken Dreams",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "12:44",
+      "lyrics_excerpt": "The Boulevard of Broken Dreams.I jiggle love and jiggle love.Can take a kiss without regret, so they forget their broken…"
+    },
+    {
+      "n": 4,
+      "title": "Gloomy Sunday",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "16:10",
+      "lyrics_excerpt": "My hours are slumberless.Here as the shadow.I live.White flower.We'll never.Where the black coach of sorrow.Has taken.An…"
+    },
+    {
+      "n": 5,
+      "title": "As Tears Go By",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "20:35",
+      "lyrics_excerpt": "As tears go by.It is the evening.Of the day.I sit and watch the children play.Smiling faces.I can see.But not for me.I s…"
+    },
+    {
+      "n": 6,
+      "title": "A Perfect Stranger",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "24:26",
+      "lyrics_excerpt": "A perfect stranger to.It all.One who.Isn't like you, and to waste it all.Marianne Faithfull.To have.When the deal.Didn't…"
+    },
+    {
+      "n": 7,
+      "title": "Conversation On A Barstool",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "A Waste Of Time",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "33:44",
+      "lyrics_excerpt": "Waste of time.Wasted, but an angel.Hey.Was it fire?Far away.Taste of time"
+    },
+    {
+      "n": 9,
+      "title": "Isolation",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "When I Find My Life (Live)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "39:46",
+      "lyrics_excerpt": "好，我們來欣賞她所帶來的《When I Find My Life》，這是一個現場的演唱會版本。Oh, when I find my love.What I always knew could be.When I find my life, …"
+    },
+    {
+      "n": 11,
+      "title": "Sleep",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "She",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Bored By Dreams",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "53:05",
+      "lyrics_excerpt": "I'm never.This.The time.What is yours?Marianne Faithfull"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 131.192,
+      "track": 0,
+      "text": "From the ancient city of Prague.From Prague came a band.Of high heel shows, where the kiss or two came, the high heel sh…"
+    },
+    {
+      "start": 226.712,
+      "track": null,
+      "text": "Twas sent to the soldiers white.Brussels in Belgian land.From Brussels, he said.This is a wrap.To.Oh, those laces are re…"
+    },
+    {
+      "start": 294.424,
+      "track": null,
+      "text": "God."
+    },
+    {
+      "start": 315.64,
+      "track": null,
+      "text": "The.That."
+    },
+    {
+      "start": 451.896,
+      "track": 1,
+      "text": "Trouble in my.But I.Blue.The sun.Marianne Faithfull.The.Someday.Trouble in mind.That's true.I have almost.Lost my mind.F…"
+    },
+    {
+      "start": 525.816,
+      "track": null,
+      "text": "Some lonesome.Railroad lines.To nineteen train.Trouble.In my."
+    },
+    {
+      "start": 565.24,
+      "track": null,
+      "text": "But.Troubles on your.Are rich.I.You see.Laughing, baby."
+    },
+    {
+      "start": 596.408,
+      "track": null,
+      "text": "To the river.I'm gonna take.On.Marianne Faithfull.Those blues.Overtake me."
+    },
+    {
+      "start": 641.912,
+      "track": null,
+      "text": "My poor heart.Is beating.No trouble."
+    },
+    {
+      "start": 764.696,
+      "track": 2,
+      "text": "The Boulevard of Broken Dreams.I jiggle love and jiggle love.Can take a kiss without regret, so they forget their broken…"
+    },
+    {
+      "start": 897.656,
+      "track": null,
+      "text": "That you find here, you bar.Keep it long.But jigolo and jigollet still sing a song and dance along.The boulevard.I've br…"
+    },
+    {
+      "start": 970.456,
+      "track": 3,
+      "text": "My hours are slumberless.Here as the shadow.I live.White flower.We'll never.Where the black coach of sorrow.Has taken.An…"
+    },
+    {
+      "start": 1033.336,
+      "track": null,
+      "text": "Marianne Faithfull.As I spend it all."
+    },
+    {
+      "start": 1053.784,
+      "track": null,
+      "text": "Marianne Faithfull.That I'm.Death is no dream.For in death.I'm caressing."
+    },
+    {
+      "start": 1235.672,
+      "track": 4,
+      "text": "As tears go by.It is the evening.Of the day.I sit and watch the children play.Smiling faces.I can see.But not for me.I s…"
+    },
+    {
+      "start": 1390.648,
+      "track": null,
+      "text": "Just go."
+    },
+    {
+      "start": 1466.264,
+      "track": 5,
+      "text": "A perfect stranger to.It all.One who.Isn't like you, and to waste it all.Marianne Faithfull.To have.When the deal.Didn't…"
+    },
+    {
+      "start": 1589.976,
+      "track": null,
+      "text": "Is what he said.Stranger."
+    },
+    {
+      "start": 2024.312,
+      "track": 7,
+      "text": "Waste of time.Wasted, but an angel.Hey.Was it fire?Far away.Taste of time."
+    },
+    {
+      "start": 2075.416,
+      "track": null,
+      "text": "Marianne Faithfull."
+    },
+    {
+      "start": 2092.6,
+      "track": null,
+      "text": "What to say?Lost in.With nothing.Than I.Then I."
+    },
+    {
+      "start": 2200.792,
+      "track": null,
+      "text": "Just a boy.The little girl.Change the whole.Just a little.Put us down."
+    },
+    {
+      "start": 2386.872,
+      "track": 9,
+      "text": "好，我們來欣賞她所帶來的《When I Find My Life》，這是一個現場的演唱會版本。Oh, when I find my love.What I always knew could be.When I find my life, …"
+    },
+    {
+      "start": 2467.352,
+      "track": null,
+      "text": "To let it go."
+    },
+    {
+      "start": 2697.208,
+      "track": 9,
+      "text": "Play.No one.And to seek life under stars.In a place where the flow.It is best to find and sleep the missing pieces that …"
+    },
+    {
+      "start": 2810.136,
+      "track": null,
+      "text": "In a place.To shelter under stone.In a place, water flows.It is strange to see.In a place no one.The heart.Strange to se…"
+    },
+    {
+      "start": 2938.68,
+      "track": null,
+      "text": "Marianne Faithfull所帶來的 she.With no one.And see, she's unhappy.He knows what she lost.Still, she is waiting for more.She …"
+    },
+    {
+      "start": 3018.808,
+      "track": null,
+      "text": "What he wants.What he wants.To say."
+    },
+    {
+      "start": 3065.112,
+      "track": null,
+      "text": "Does she?Oh.Through the lies.That she told him.Stay."
+    },
+    {
+      "start": 3185.816,
+      "track": 12,
+      "text": "I'm never.This.The time.What is yours?Marianne Faithfull."
+    },
+    {
+      "start": 3211.064,
+      "track": 12,
+      "text": "And say the word.Does the penance the cry?Shall we?"
+    },
+    {
+      "start": 3257.464,
+      "track": null,
+      "text": "Marianne Faithfull.Day.On this sweet last day."
+    },
+    {
+      "start": 3308.088,
+      "track": null,
+      "text": "Every artist a certain age.In every after.Doesn't.Every artist."
+    }
+  ]
+}

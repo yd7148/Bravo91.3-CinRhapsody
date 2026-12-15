@@ -1,0 +1,47 @@
+{
+  "file": "20250917星夜狂想曲-「Amy Millan」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2648.4,
+  "elapsed_sec": 66.33,
+  "rtf": 0.025,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 7161.0,
+      "delta_mb": 3638.0
+    }
+  },
+  "segments": 189,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 85,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 87,
+    "min_dur": 0.76,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2443.3
+    ]
+  },
+  "full_stats": {
+    "cues": 186,
+    "min_dur": 0.11,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2443.3
+    ]
+  },
+  "wall_sec": 79.2,
+  "generated_at": "2026-12-11 11:15:15"
+}

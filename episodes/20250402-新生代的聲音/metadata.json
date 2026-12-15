@@ -1,0 +1,242 @@
+{
+  "date": "20250402",
+  "theme": "新生代的聲音",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28324",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28324",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250402星夜狂想曲-「新生代的聲音」",
+    "program_line": "李欣芸 - 20250402星夜狂想曲-「新生代的聲音」 04/02 星夜狂想曲「新生代的聲音」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250402-新生代的聲音"
+  },
+  "summary": "聽眾朋友，晚安，我是李欣芸。最近過得好嗎？哇，這個春假即將來臨哈。呃，不曉得聽眾朋友有沒有計劃要去哪裡旅行呢？好，每年春假，我覺得應該算是我們除了中秋還有年假以外，呃，大家會最矚目、最期待的，因為春天嘛，哈，總是會覺得說好像應該要到哪裡去踏青一下哈。好，不管呃大家會不會出門，其實今天的音樂很適合你帶在身邊旅行哦。哈，或是呢，假裝自己這個呃雖然是在家裡，可是呢放上這些音樂，說不定也可以神遊一番哈。有時候我覺得呃放假就追劇吧哈，或是呢在家裡看一些，我自己還蠻喜歡看那個BBC的呃這個頻道的，就是好像呃看著畫面，比如說他們在講這個托斯卡尼。的葡萄酒啊，或是呢哪裡的美食啊，哈，然後這個法國小鎮啊，也會覺得好像就算沒有出國，可是呢在家裡就可以享受那個氛圍哈，看著那個畫面，好配上今天的音樂，呃，今天為大家選播的一些歌曲，其實都還蠻新生代的，嗯，我會蠻喜歡隔一陣子就讓自己聽一聽，哈，新鮮的聲音，年輕的歌手。好，首先我們來聽的是哇，這個很紅啦，呃…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "intro (end of the world)",
+      "artist_zh": "亞利安娜．格蘭德",
+      "artist_en": "Ariana Grande",
+      "album_zh": "永恆陽光",
+      "album_en": "eternal sunshine deluxe: brighter days ahead",
+      "lyric_time": "02:41",
+      "lyrics_excerpt": "Can I tell if I'm in the right relationship?Aren't you really supposed to know that shit?Feel it in your bones, and all …"
+    },
+    {
+      "n": 2,
+      "title": "bye",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "twilight zone",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "09:56",
+      "lyrics_excerpt": "Our eyes are intense"
+    },
+    {
+      "n": 4,
+      "title": "Bullseye",
+      "artist_zh": "露西·達克斯、赫齊爾",
+      "artist_en": "Lucy Dacus & Hozier",
+      "album_zh": "Forever Is A Feeling",
+      "album_en": "Forever Is A Feeling",
+      "lyric_time": "12:07",
+      "lyrics_excerpt": "Heard you got a job as a mailman. I heard you're playing around in a couple bands. Wish I could come to the show, but I …"
+    },
+    {
+      "n": 5,
+      "title": "Best Guess",
+      "artist_zh": "露西·達克斯",
+      "artist_en": "Lucy Dacus",
+      "album_zh": "Forever Is A Feeling",
+      "album_en": "Forever Is A Feeling",
+      "lyric_time": "18:21",
+      "lyrics_excerpt": "Friend"
+    },
+    {
+      "n": 6,
+      "title": "Ankles",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "What Are You Waiting For",
+      "artist_zh": "d4vd",
+      "artist_en": "",
+      "album_zh": "WITHERED",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "One More Dance",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "27:40",
+      "lyrics_excerpt": "The stars.Heavier the weight.After watching you go.The smile on your face.Stars.Dance with your"
+    },
+    {
+      "n": 9,
+      "title": "Crashing",
+      "artist_zh": "d4vd、Kali Uchis",
+      "artist_en": "",
+      "album_zh": "WITHERED",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Dirt",
+      "artist_zh": "朱利安·貝克、托雷斯",
+      "artist_en": "Julien Baker、TORRES",
+      "album_zh": "Send A Prayer My Way",
+      "album_en": "Send A Prayer My Way",
+      "lyric_time": "33:56",
+      "lyrics_excerpt": "We're shouting.Through the screen door.With my back.Towards you in the driveway.Help.A scream in me for.He said, \"You ar…"
+    },
+    {
+      "n": 11,
+      "title": "Sylvia",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "39:29",
+      "lyrics_excerpt": "Sylvia, my baby, I have got to go away. In the morning when you rise, I'll be halfway down the highway. Neither of my tw…"
+    },
+    {
+      "n": 12,
+      "title": "Sugar in the Tank",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 161.272,
+      "track": 0,
+      "text": "Can I tell if I'm in the right relationship?Aren't you really supposed to know that shit?Feel it in your bones, and all …"
+    },
+    {
+      "start": 221.688,
+      "track": null,
+      "text": "If it all ended tomorrow.And you'll be the one."
+    },
+    {
+      "start": 596.248,
+      "track": 2,
+      "text": "Our eyes are intense."
+    },
+    {
+      "start": 630.328,
+      "track": 2,
+      "text": "Was I?"
+    },
+    {
+      "start": 679.48,
+      "track": null,
+      "text": "Sometimes I just can't.Hear Music."
+    },
+    {
+      "start": 727.384,
+      "track": 3,
+      "text": "Heard you got a job as a mailman. I heard you're playing around in a couple bands. Wish I could come to the show, but I …"
+    },
+    {
+      "start": 884.056,
+      "track": null,
+      "text": "An accident.Think of them as your gifts.Like victims of my sentimentality.It's hard to.While you're ahead.This sleeping.…"
+    },
+    {
+      "start": 1101.912,
+      "track": 4,
+      "text": "Friend."
+    },
+    {
+      "start": 1231.704,
+      "track": null,
+      "text": "What if we don't touch?What if we only talk?About what we want.And can I have?And I'll throw a fit.If it's all I can do.…"
+    },
+    {
+      "start": 1660.952,
+      "track": 7,
+      "text": "The stars.Heavier the weight.After watching you go.The smile on your face.Stars.Dance with your."
+    },
+    {
+      "start": 1933.528,
+      "track": null,
+      "text": "Conquer.We're lost, but yes, I."
+    },
+    {
+      "start": 2036.632,
+      "track": 9,
+      "text": "We're shouting.Through the screen door.With my back.Towards you in the driveway.Help.A scream in me for.He said, \"You ar…"
+    },
+    {
+      "start": 2118.968,
+      "track": null,
+      "text": "Makes me feel.Sometimes."
+    },
+    {
+      "start": 2210.744,
+      "track": null,
+      "text": "Out.Feels like.At the."
+    },
+    {
+      "start": 2243.8,
+      "track": null,
+      "text": "Feel."
+    },
+    {
+      "start": 2369.112,
+      "track": 10,
+      "text": "Sylvia, my baby, I have got to go away. In the morning when you rise, I'll be halfway down the highway. Neither of my tw…"
+    },
+    {
+      "start": 2423.8,
+      "track": null,
+      "text": "Good night.Every time.Un."
+    },
+    {
+      "start": 2549.912,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2567.768,
+      "track": null,
+      "text": "To hell and back.Love you, tied up on the train tracks.Of you, clear.Of you sleeping on my dead left arm."
+    }
+  ]
+}

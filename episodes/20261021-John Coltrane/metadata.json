@@ -1,0 +1,142 @@
+{
+  "date": "20261021",
+  "theme": "John Coltrane",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30502",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30502",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261021星夜狂想曲-「John Coltrane」",
+    "program_line": "李欣芸 - 20261021星夜狂想曲-「John Coltrane」 10/21 星夜狂想曲「John Coltrane」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261021-John Coltrane"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸，今天為大家來介紹哇，我好喜歡的一位爵士樂手。好，如果說要我列十位哦，就是在呃這個爵士樂界當中最喜歡的演奏家的話，John Coltrane一定會是在前十名，有可能是也是前三名哈。好，常常你在 bar 裡面聽到爵士演奏，或是咖啡店放的這個黑膠唱片，其實呢大家都非常喜愛播 John Coltrane 的音樂。好，呃，上個月吧，是這個 John Coltrane 的。百年的這個名旦，好，所以呢，在一百年前誕生的這個 John Coltrane，為什麼他的音樂一直到現在，呃，還是有非常多人把他奉為歸念，哈，奉為聖人，哈。那所有吹 sax 風的人呢，就一定都要聽過 John Coltrane 的演奏。好，他為什麼這麼重要呢？其實今天在節目當中，我們就要來好好的聆聽一下 John Coltrane 的音樂，而且呢，來懷想一下為什麼當年會有一個這樣子的呃音樂家的誕生，而且呢，他的重要性到底是在哪裡？吹…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Blue Train",
+      "artist_zh": "約翰·柯川",
+      "artist_en": "John Coltrane",
+      "album_zh": "藍色列車",
+      "album_en": "Blue Train",
+      "lyric_time": "08:02",
+      "lyrics_excerpt": "Lazy bird"
+    },
+    {
+      "n": 2,
+      "title": "Lazy Bird",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Say It (Over And Over Again)",
+      "artist_zh": "約翰·柯川",
+      "artist_en": "John Coltrane",
+      "album_zh": "抒情名演輯",
+      "album_en": "Ballads",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "All Or Nothing At All",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Giant Steps",
+      "artist_zh": "約翰·柯川",
+      "artist_en": "John Coltrane",
+      "album_zh": "巨人的步伐",
+      "album_en": "Giant Steps",
+      "lyric_time": "31:03",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 6,
+      "title": "Naima",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "My Favorite Things",
+      "artist_zh": "約翰·柯川",
+      "artist_en": "John Coltrane",
+      "album_zh": "My Favorite Things",
+      "album_en": "My Favorite Things",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "In a Sentimental Mood",
+      "artist_zh": "艾靈頓公爵、約翰·柯川",
+      "artist_en": "Duke Ellington、John Coltrane",
+      "album_zh": "艾靈頓公爵與約翰柯川",
+      "album_en": "Duke Ellington and John Coltrane",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Bye Bye Blackbird",
+      "artist_zh": "約翰·柯川",
+      "artist_en": "John Coltrane",
+      "album_zh": "Bye Bye Blackbird",
+      "album_en": "Bye Bye Blackbird",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 161.4,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 482.872,
+      "track": 0,
+      "text": "Lazy bird."
+    },
+    {
+      "start": 606.84,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 925.4639999999999,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1863.992,
+      "track": 4,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

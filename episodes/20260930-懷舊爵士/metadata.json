@@ -1,0 +1,152 @@
+{
+  "date": "20260930",
+  "theme": "懷舊爵士",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30427",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30427",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260930星夜狂想曲-「懷舊爵士」",
+    "program_line": "李欣芸 - 20260930星夜狂想曲-「懷舊爵士」 09/30 星夜狂想曲「懷舊爵士」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260930-懷舊爵士"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，今天我收集了一些我自己非常喜愛的爵士的曲目。然後呢？最近我的公司有一個實習生，好，呃，因為有些同學會寫信給我，說，哎，他們想要來我的公司，呃，可不可以學習一些呃流行音樂圈的一些事情？所以呢，我這個暑假就收了一個實習生，好，來自於淡江的博瑤，好。然後呢，我就常常在跟這些呃年輕的世代在聊天的時候，我也很想知道他們喜歡的爵士樂是什麼。於是呢，他就呃列了一些歌單給我，我今天就要來播這個歌單。那首先呢，就是菅野洋子這個我也很欣賞的日本的配樂家作曲家，他在《星際牛仔》這個作品當中的音樂取名叫做Tank，然後這個呃樂團呢叫做Seatbelts，好，這個不是安全帶的意思嗎？對，沒錯，他們的意思就是說，哦，我們要提醒聽眾，你們要繫好你們的安全帶哦，因為。接下來的音樂能量會把你們甩出去。好，我們來聽聽 Tank。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Tank!",
+      "artist_zh": "Seatbelts",
+      "artist_en": "Seatbelts",
+      "album_zh": "星際牛仔原聲帶",
+      "album_en": "Cowboy Bebop OST",
+      "lyric_time": "02:21",
+      "lyrics_excerpt": "Okay, three, two, one. Let's jam"
+    },
+    {
+      "n": 2,
+      "title": "Linus and Lucy",
+      "artist_zh": "文斯・葛拉迪三重奏",
+      "artist_en": "Vince Guaraldi Trio",
+      "album_zh": "查理·布朗的聖誕節",
+      "album_en": "A Charlie Brown Christmas",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "St. Thomas",
+      "artist_zh": "桑尼・羅林斯",
+      "artist_en": "Sonny Rollins",
+      "album_zh": "Saxophone Colossus",
+      "album_en": "Saxophone Colossus",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "You've Got a Friend in Me",
+      "artist_zh": "蘭迪・紐曼",
+      "artist_en": "Randy Newman",
+      "album_zh": "玩具總動員電影原聲帶",
+      "album_en": "Toy Story OST",
+      "lyric_time": "19:21",
+      "lyrics_excerpt": "We"
+    },
+    {
+      "n": 5,
+      "title": "Little B's Poem",
+      "artist_zh": "鮑比・哈徹森",
+      "artist_en": "Bobby Hutcherson",
+      "album_zh": "Components",
+      "album_en": "Components",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "The Pink Panther Theme+It Had Better Be Tonight",
+      "artist_zh": "亨利・曼西尼",
+      "artist_en": "Henry Mancini",
+      "album_zh": "粉紅豹原聲帶",
+      "album_en": "The Pink Panther OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "When You Wish Upon a Star",
+      "artist_zh": "克里夫・愛德華茲",
+      "artist_en": "Cliff Edwards",
+      "album_zh": "皮諾丘",
+      "album_en": "Pinocchio",
+      "lyric_time": "31:31",
+      "lyrics_excerpt": "Make.Desires will come.Hear Music.Our dreams.Oh.As dreams"
+    },
+    {
+      "n": 8,
+      "title": "Alice in Wonderland",
+      "artist_zh": "比爾・艾文斯三重奏",
+      "artist_en": "Bill Evans Trio",
+      "album_zh": "Sunday At The  Village Vanguard",
+      "album_en": "Sunday At The Village Vanguard",
+      "lyric_time": "34:43",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 9,
+      "title": "Someday My Prince Will Come",
+      "artist_zh": "比爾・艾文斯 三重奏",
+      "artist_en": "Bill Evans Trio",
+      "album_zh": "爵士肖像",
+      "album_en": "Portrait in Jazz",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "I Remember Clifford",
+      "artist_zh": "班尼・高爾森",
+      "artist_en": "Benny Golson",
+      "album_zh": "班尼·高爾森與費城人",
+      "album_en": "Benny Golson And The Philadelphians",
+      "lyric_time": "48:26",
+      "lyrics_excerpt": "(無歌詞文字)"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 141.112,
+      "track": 0,
+      "text": "Okay, three, two, one. Let's jam."
+    },
+    {
+      "start": 1161.848,
+      "track": 3,
+      "text": "We."
+    },
+    {
+      "start": 1891.32,
+      "track": 6,
+      "text": "Make.Desires will come.Hear Music.Our dreams.Oh.As dreams."
+    },
+    {
+      "start": 2083.032,
+      "track": 7,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2906.84,
+      "track": 9,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

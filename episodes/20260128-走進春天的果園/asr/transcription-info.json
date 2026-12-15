@@ -1,0 +1,47 @@
+{
+  "file": "20260128星夜狂想曲-「走進春天的果園」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2966.47,
+  "elapsed_sec": 150.16,
+  "rtf": 0.0506,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 8221.0,
+      "delta_mb": 8107.0
+    }
+  },
+  "segments": 423,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 82,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 399,
+    "min_dur": 0.27,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2689.8
+    ]
+  },
+  "full_stats": {
+    "cues": 421,
+    "min_dur": 0.2,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2689.8
+    ]
+  },
+  "wall_sec": 163.6,
+  "generated_at": "2026-12-11 10:46:14"
+}

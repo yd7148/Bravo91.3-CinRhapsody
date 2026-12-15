@@ -1,0 +1,242 @@
+{
+  "date": "20261104",
+  "theme": "Peppermoon",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30541",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30541",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261104星夜狂想曲-「Peppermoon」",
+    "program_line": "李欣芸 - 20261104星夜狂想曲-「Peppermoon」 11/04 星夜狂想曲「Peppermoon」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261104-Peppermoon"
+  },
+  "summary": "歡迎收聽今晚的《星夜狂想曲》，我是李欣芸。哇，最近這個喜歡上呃這個法國音樂，呃，今天在節目當中我要介紹一個樂團，這個樂團也是一個女主唱她自己的，好叫做 Peppermoon，好不是紙月亮哦，這個 Pepper 是胡椒，P E P P E R，好，呃，他的這個團名叫做胡椒月亮，怎麼有這麼可愛的團名？哈，好，這個其實呃我注意他們很久了，以前他們第一張專輯，嗯，那個時候是臺灣的前衛花園所發行的，大家還記得這個 label 嗎？呃，我們今天就來聽聽，其實他們一直都有創作，哎，這十幾年二十年來，真的蠻 amazing 的。好，我們來聽聽最新的作品，二零二四的專輯。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "À nous",
+      "artist_zh": "Peppermoon",
+      "artist_en": "",
+      "album_zh": "Les chansons de la théière bleue, Vol. 2",
+      "album_en": "",
+      "lyric_time": "17:23",
+      "lyrics_excerpt": "Tire en turban.Un jongleur italien.Un vieux clown inquiétant.Pouvez magicien.Dream on.Uncheval malheureux.Un peu gros.Pr…"
+    },
+    {
+      "n": 2,
+      "title": "Les rois se meurent",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Dans l'œil du chat",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Quand le temps s'arrête",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Fellini Circus Girl",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Tous aveugles",
+      "artist_zh": "Peppermoon",
+      "artist_en": "",
+      "album_zh": "Covers Club, Vol. 2 (with Michael Wookey)",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Rose d'eau",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Le marchand de fleurs",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Larme de Lune",
+      "artist_zh": "Peppermoon",
+      "artist_en": "",
+      "album_zh": "Les Moissons D'Ambre",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Le Bonheur, Ca Fait Mal",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Barcelone",
+      "artist_zh": "Peppermoon",
+      "artist_en": "",
+      "album_zh": "Nos Ballades",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Un Coin Tranquille a Shibuya",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 118.616,
+      "track": 0,
+      "text": "Sous ciel."
+    },
+    {
+      "start": 146.136,
+      "track": 0,
+      "text": "Peppermoon."
+    },
+    {
+      "start": 398.36,
+      "track": null,
+      "text": "Peppermoon.Peppermoon.Peppermoon."
+    },
+    {
+      "start": 445.848,
+      "track": null,
+      "text": "Peppermoon."
+    },
+    {
+      "start": 465.4,
+      "track": null,
+      "text": "La rela."
+    },
+    {
+      "start": 521.56,
+      "track": null,
+      "text": "Peppermoon."
+    },
+    {
+      "start": 576.44,
+      "track": null,
+      "text": "You shine.Qu'est-ce que tu vois?C'est un test.Si je reste.Me plais.Woulda."
+    },
+    {
+      "start": 621.208,
+      "track": null,
+      "text": "This is.Peppermoon."
+    },
+    {
+      "start": 826.264,
+      "track": null,
+      "text": "L'histoire n'est."
+    },
+    {
+      "start": 1043.256,
+      "track": 0,
+      "text": "Tire en turban.Un jongleur italien.Un vieux clown inquiétant.Pouvez magicien.Dream on.Uncheval malheureux.Un peu gros.Pr…"
+    },
+    {
+      "start": 1108.248,
+      "track": null,
+      "text": "Autre sang, je savais."
+    },
+    {
+      "start": 1238.712,
+      "track": null,
+      "text": "Basile, nous le trouverons à l'hospice.C'est bien son style. Allons chercher la voiture.Une zodiac un peu grise.Et laiss…"
+    },
+    {
+      "start": 1314.136,
+      "track": null,
+      "text": "Peppermoon.Elise."
+    },
+    {
+      "start": 1634.072,
+      "track": null,
+      "text": "Flower.My.So now.Trails and meadows."
+    },
+    {
+      "start": 1732.888,
+      "track": null,
+      "text": "De ce."
+    },
+    {
+      "start": 1865.624,
+      "track": null,
+      "text": "C'est une larme de lune.Brillant dans le bleu, dont je garde le mystère. Solitaire, juste une larme de lune.Tomber sur l…"
+    },
+    {
+      "start": 1935.672,
+      "track": null,
+      "text": "I."
+    },
+    {
+      "start": 2296.216,
+      "track": 0,
+      "text": "My bell box is low.Je m'ennuyais, je me voyais, je voulais.Qu'avec mes yeux d'automne.Bizarre, je fais ce rêve bizarre.P…"
+    },
+    {
+      "start": 2345.88,
+      "track": null,
+      "text": "Des jours, des gamins."
+    }
+  ]
+}

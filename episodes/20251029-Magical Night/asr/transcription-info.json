@@ -1,0 +1,47 @@
+{
+  "file": "20251029星夜狂想曲-「Magical Night」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3055.1,
+  "elapsed_sec": 80.69,
+  "rtf": 0.0264,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 8447.0,
+      "delta_mb": 8322.0
+    }
+  },
+  "segments": 186,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 88,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 146,
+    "min_dur": 0.25,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2726.6
+    ]
+  },
+  "full_stats": {
+    "cues": 184,
+    "min_dur": 0.08,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2726.6
+    ]
+  },
+  "wall_sec": 94.1,
+  "generated_at": "2026-12-11 11:06:14"
+}

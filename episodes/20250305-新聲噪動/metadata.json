@@ -1,0 +1,212 @@
+{
+  "date": "20250305",
+  "theme": "新聲噪動",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28207",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28207",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250305星夜狂想曲-「新聲噪動」",
+    "program_line": "李欣芸 - 20250305星夜狂想曲-「新聲噪動」 03/05 星夜狂想曲「新聲噪動」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250305-新聲噪動"
+  },
+  "summary": "歡迎收聽今晚的《星夜狂想曲》，我是星雲。哦，最近有很多的新鮮的聲音，在我的節目當中，我也非常喜歡播一些新人哈，或是大家不熟悉的歌手哦。其實他們就是我們的生力軍啊。嗯，流行音樂我常常覺得要有很多的活水。好，那新人哈或是新的聲音，其實就可以帶給我們一個新的氣象。好，首先我們來播的是芒果醬這個非常有活力的樂團。哈，以前呢我在北藝大授課的時候，他們就是我的學生。哈，那個主唱George，哎，結果沒想到後來他真的成立了呃這個樂團，而且呢受到大家的歡迎。芒果醬最近好紅哦，對不對？我們來聽聽他們的迷你專輯《呵呵呵》裡面的《幹母狼愛過》。I.自由自在的遊。風吹來，我的眼。想起你，敢有聽著？曾經我期盼的一切。如今攏已經開花，才知影。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "敢有人愛我",
+      "artist_zh": "芒果醬",
+      "artist_en": "Mango Jump",
+      "album_zh": "核核核",
+      "album_en": "B-side",
+      "lyric_time": "02:04",
+      "lyrics_excerpt": "Hear Music"
+    },
+    {
+      "n": 2,
+      "title": "Daytrip",
+      "artist_zh": "王品裙",
+      "artist_en": "PP Wang",
+      "album_zh": "愛情靈果",
+      "album_en": "Avocadog",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "焦慮的心",
+      "artist_zh": "MINT",
+      "artist_en": "",
+      "album_zh": "Mintyland",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "香水",
+      "artist_zh": "溫蒂蒂",
+      "artist_en": "Wendy T.",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "好機會",
+      "artist_zh": "都市零件派對",
+      "artist_en": "Urban Components Party",
+      "album_zh": "同樂",
+      "album_en": "Celebrate",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "廢物的下午",
+      "artist_zh": "清醒夢",
+      "artist_en": "Wake Back To Bed",
+      "album_zh": "Hairstyle",
+      "album_en": "Hairstyle",
+      "lyric_time": "25:01",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 7,
+      "title": "二月",
+      "artist_zh": "張仁與",
+      "artist_en": "Jewel Chang",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "七日",
+      "artist_zh": "范宥弦",
+      "artist_en": "Fan Ocean",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "收藏家",
+      "artist_zh": "郭子恆",
+      "artist_en": "Jemmy Kuo",
+      "album_zh": "如果世界上沒有了孤獨",
+      "album_en": "Rules of Loneliness",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "變色龍",
+      "artist_zh": "XuanXuan",
+      "artist_en": "",
+      "album_zh": "Path and Mind",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "海浪",
+      "artist_zh": "Deca joins",
+      "artist_en": "",
+      "album_zh": "Go Slow",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "汝",
+      "artist_zh": "海島青年實驗室",
+      "artist_en": "The Youths of the Sea Island",
+      "album_zh": "汝",
+      "album_en": "li",
+      "lyric_time": "50:36",
+      "lyrics_excerpt": "I got a.Glamorous.Set on"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 124.504,
+      "track": 0,
+      "text": "Hear Music."
+    },
+    {
+      "start": 357.656,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 390.328,
+      "track": 0,
+      "text": "Just.Oh."
+    },
+    {
+      "start": 470.936,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1261.816,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1501.368,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1532.056,
+      "track": 5,
+      "text": "You're."
+    },
+    {
+      "start": 1970.2,
+      "track": null,
+      "text": "Dream."
+    },
+    {
+      "start": 2464.504,
+      "track": null,
+      "text": "The."
+    },
+    {
+      "start": 3036.056,
+      "track": 11,
+      "text": "I got a.Glamorous.Set on."
+    },
+    {
+      "start": 3082.232,
+      "track": null,
+      "text": "Chang nei.New.Oh ha."
+    },
+    {
+      "start": 3125.432,
+      "track": null,
+      "text": "Listen.Show me.As you soon.Hear Music.Us."
+    },
+    {
+      "start": 3172.984,
+      "track": null,
+      "text": "Time."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "file": "20260401星夜狂想曲-「細野晴臣的音樂屋」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3182.16,
+  "elapsed_sec": 125.83,
+  "rtf": 0.0395,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 2659.0,
+      "peak_mb": 8207.0,
+      "delta_mb": 5548.0
+    }
+  },
+  "segments": 239,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 83,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 145: overlap"
+  ],
+  "host_stats": {
+    "cues": 174,
+    "min_dur": 0.12,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3012.5
+    ]
+  },
+  "full_stats": {
+    "cues": 230,
+    "min_dur": 0.04,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3021.7
+    ]
+  },
+  "wall_sec": 139.0,
+  "generated_at": "2026-12-11 10:29:46"
+}

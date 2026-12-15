@@ -1,0 +1,49 @@
+{
+  "file": "20250820星夜狂想曲-「Summer Vacation」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3220.25,
+  "elapsed_sec": 62.2,
+  "rtf": 0.0193,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3043.0,
+      "peak_mb": 7221.0,
+      "delta_mb": 4178.0
+    }
+  },
+  "segments": 189,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 90,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 186: overlap"
+  ],
+  "host_stats": {
+    "cues": 77,
+    "min_dur": 0.33,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2989.4
+    ]
+  },
+  "full_stats": {
+    "cues": 186,
+    "min_dur": 0.08,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      3136.3
+    ]
+  },
+  "wall_sec": 75.4,
+  "generated_at": "2026-12-11 11:22:11"
+}

@@ -1,0 +1,197 @@
+{
+  "date": "20251112",
+  "theme": "金音16得獎作品精選",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29155",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29155",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251112星夜狂想曲-「金音16得獎作品精選」",
+    "program_line": "李欣芸 - 20251112星夜狂想曲-「金音16得獎作品精選」 11/12 星夜狂想曲「金音16得獎作品精選」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251112-金音16得獎作品精選"
+  },
+  "summary": "歡迎收聽《星夜狂想曲》，我是李欣芸。哇，最近大家有沒有關注這個金音獎呢？哦，這個頒獎典禮剛剛結束前一陣子，那我看到了這些得獎者，哎，有一些是熟悉的臉孔，但是呢，也有一些是我還不太熟悉的樂團跟新人呢。結果也被金音獎的評審委員把他挑選出來哈。有時候我們都會很感謝這些評審老師，大家常會說啊，金音獎這些什麼樂團吶，什麼歌手啊，都沒聽過。好，沒聽過沒關係。我們這些辛苦的評審老師呢，就是要幫我們過濾的哦，就是要幫我們挑出來。哎，今年創作裡頭，呃，還有這些樂手啊、樂團吶，有哪些是很值得我們聆聽的？那經過千挑萬選哦，一次又一次這個初賽、複賽、決賽，好，終於呢，金音獎的這個得獎名單，我們今天就來聽一下。或許有一些聽眾朋友，哎，從來沒有聽過他們的創作的哦，我們來看看為什麼他們可以得獎呢？好，首先我們來播的呢，這個樂團，呃，其實已經在流行市場很久了哦。那有些很喜歡聽獨立樂團的，非常喜愛這個百合花樂團他們的創作。那他們大部分都是臺語創作為主。哦，而且音…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "怪味",
+      "artist_zh": "百合花",
+      "artist_en": "Lilium",
+      "album_zh": "萬事美妙",
+      "album_en": "Everything Will Go Wonderfully",
+      "lyric_time": "02:41",
+      "lyrics_excerpt": "Just one little breath.I don't know what to do"
+    },
+    {
+      "n": 2,
+      "title": "Ai敢會愛?",
+      "artist_zh": "Robot Swing、陳以恆",
+      "artist_en": "Robot Swing, Yi Heng Chen",
+      "album_zh": "IS IT ALIVE? (Live at Yuchen Cinema Studio)",
+      "album_en": "IS IT ALIVE? (Live at Yuchen Cinema Studio)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "sinisanparavac 你是無比耀眼的",
+      "artist_zh": "戴曉君",
+      "artist_en": "Sauljaljui",
+      "album_zh": "VAIVAIK尋走",
+      "album_en": "VAIVAIK",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "十月",
+      "artist_zh": "林以樂",
+      "artist_en": "YILE LIN",
+      "album_zh": "素顏的樣子",
+      "album_en": "True Colors",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "在台北生的病",
+      "artist_zh": "someshiit山姆",
+      "artist_en": "",
+      "album_zh": "愚公",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Answered Prayers",
+      "artist_zh": "Elle Shimada",
+      "artist_en": "",
+      "album_zh": "Lullaby for thr river in my body",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Platte馬鈴薯大兵",
+      "artist_zh": "Plutato",
+      "artist_en": "",
+      "album_zh": "Ctrl+Z",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "石",
+      "artist_zh": "黃瑞豐、吳政君",
+      "artist_en": "Rich Huang, Alex Wu",
+      "album_zh": "傳奇・雙擊・新視界",
+      "album_en": "Dual Legendary Rhythms: A New Worldview",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Honey If You’re Extra",
+      "artist_zh": "Yufu",
+      "artist_en": "",
+      "album_zh": "Heal Me Good",
+      "album_en": "",
+      "lyric_time": "38:24",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 10,
+      "title": "如果每天都可以happy happy 誰想要sad:))",
+      "artist_zh": "陳嫻靜",
+      "artist_en": "",
+      "album_zh": "如果每天都可以happy happy 誰想要sad:))-一起去度假",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Nothing ever stops me",
+      "artist_zh": "LÜCY",
+      "artist_en": "",
+      "album_zh": "Dance on the Shoreline",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 161.72,
+      "track": 0,
+      "text": "Just one little breath.I don't know what to do."
+    },
+    {
+      "start": 185.368,
+      "track": 0,
+      "text": "I'm sure."
+    },
+    {
+      "start": 214.36,
+      "track": 0,
+      "text": "Kaki."
+    },
+    {
+      "start": 243.704,
+      "track": 0,
+      "text": "See."
+    },
+    {
+      "start": 294.168,
+      "track": null,
+      "text": "Cause he."
+    },
+    {
+      "start": 370.072,
+      "track": null,
+      "text": "Of e."
+    },
+    {
+      "start": 465.20799999999997,
+      "track": null,
+      "text": "I'll be your shelter."
+    },
+    {
+      "start": 767.0,
+      "track": null,
+      "text": "Yeah, the mountains are so high. La la la, la la la, la la la la la.La la la.Samia.Sammy, yeah, yeah, yeah.Samia.Sammy, …"
+    },
+    {
+      "start": 2304.344,
+      "track": 8,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2895.16,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2987.0,
+      "track": null,
+      "text": "Cut you from.The fire.Felt what you were feeling.I held it in.Like you.Here."
+    },
+    {
+      "start": 3026.904,
+      "track": null,
+      "text": "In.They stay.The distance in me."
+    }
+  ]
+}

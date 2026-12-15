@@ -1,0 +1,227 @@
+{
+  "date": "20260318",
+  "theme": "民謠歌手James Tayler",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29649",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29649",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260318星夜狂想曲-「民謠歌手James Tayler」",
+    "program_line": "李欣芸 - 20260318星夜狂想曲-「民謠歌手James Tayler」 03/18 星夜狂想曲「民謠歌手James Tayler」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260318-民謠歌手James Tayler"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。今天我們來聽聽這個比較有點民謠風的呃音樂，哇，有一個歌手其實總是在我的這個 playlist 上面哈，呃，我一直都會覺得民謠是適合任何的時間或者是心情聽的東西，因為呢，民謠的這個伴奏就是這個木吉他嘛，就很簡單的呃很質樸的感覺。那這個 James Taylor 一直在我的名單上面，不管是早晨醒來或是呢想要入睡以前的夜晚，我覺得都非常適合聽 James Taylor。那前一陣子我又把這張老唱片拿出來聽的時候，就會覺得哇，這個詞曲創作者真的是很有才華哎，在七零年代的時候，他的這個木吉他的民謠搖滾。嗯，非常受到聽眾的喜愛，而且還得了五次的這個格萊美獎，非常的動聽的James Taylor，我們今天來回味他的歌曲。首先，我要介紹這首歌曲叫做 Something in the Way She Moves。好，就是這個一個女孩哦，總是能夠穿透這個 James Taylor 的心。她在歌詞裡面說，Dow…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Something in the Way She Moves",
+      "artist_zh": "詹姆士・泰勒",
+      "artist_en": "James Taylor",
+      "album_zh": "詹姆士泰勒精選",
+      "album_en": "The Best of James Taylor",
+      "lyric_time": "02:37",
+      "lyrics_excerpt": "Is something.The way she moves.Looks my way or calls my name.That seems to leave this troubled world behind.If I'm feeli…"
+    },
+    {
+      "n": 2,
+      "title": "Sweet Baby James",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "06:17",
+      "lyrics_excerpt": "A young cowboy.He lives on the range.His horse and his cattle were his only companions.He works in the saddle and he sle…"
+    },
+    {
+      "n": 3,
+      "title": "Fire and Rain",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "11:02",
+      "lyrics_excerpt": "Just yesterday morning.They let me know you were gone.Suzanne, the plans they made put an end to you.I walked out this m…"
+    },
+    {
+      "n": 4,
+      "title": "You've Got a Friend",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "21:02",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 5,
+      "title": "Handy Man",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "24:59",
+      "lyrics_excerpt": "Oh, my.Smile, myself, because I love you.Yes, I do.When you give me that pretty little pout, it turns me inside out.Ther…"
+    },
+    {
+      "n": 6,
+      "title": "Your Smiling Face",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Long Ago and Far Away",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "30:27",
+      "lyrics_excerpt": "Tell me lies, but oh.Time.Save your goodbyes for the morning light.But don't let me be alone.Say goodbye and say hello.I…"
+    },
+    {
+      "n": 8,
+      "title": "Don't Let Me Be Lonely Tonight",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Walking Man",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "33:27",
+      "lyrics_excerpt": "In silent desperation.Keeping an eye.A hypothetical destination.Say who is this walking man?Leaves have come to turn in.…"
+    },
+    {
+      "n": 10,
+      "title": "How Sweet It Is(To Be Loved by You)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "41:38",
+      "lyrics_excerpt": "When this whole world starts getting me down.And people are just too much.For me to face.I'll climb way up.To the top of…"
+    },
+    {
+      "n": 11,
+      "title": "Up on the Roof",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 157.336,
+      "track": 0,
+      "text": "Is something.The way she moves.Looks my way or calls my name.That seems to leave this troubled world behind.If I'm feeli…"
+    },
+    {
+      "start": 377.368,
+      "track": 1,
+      "text": "A young cowboy.He lives on the range.His horse and his cattle were his only companions.He works in the saddle and he sle…"
+    },
+    {
+      "start": 662.072,
+      "track": 2,
+      "text": "Just yesterday morning.They let me know you were gone.Suzanne, the plans they made put an end to you.I walked out this m…"
+    },
+    {
+      "start": 904.096,
+      "track": 2,
+      "text": "You've got a friend.And trouble.And you need a helping hand.Oh, nothing is going.Close your eyes.And soon I will be.So b…"
+    },
+    {
+      "start": 1063.128,
+      "track": null,
+      "text": "All I got to do is call.There.Yeah.You've got a friend.Oh.So cold.They'll hurt you.Will it take your soul if you let the…"
+    },
+    {
+      "start": 1262.744,
+      "track": 3,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1499.9279999999999,
+      "track": 4,
+      "text": "Oh, my.Smile, myself, because I love you.Yes, I do.When you give me that pretty little pout, it turns me inside out.Ther…"
+    },
+    {
+      "start": 1647.832,
+      "track": null,
+      "text": "Things are not the same it seems.Is in such tender.A dream.Slow.Singing sailing ships and Sunday afternoons.Like people …"
+    },
+    {
+      "start": 1827.864,
+      "track": 6,
+      "text": "Tell me lies, but oh.Time.Save your goodbyes for the morning light.But don't let me be alone.Say goodbye and say hello.I…"
+    },
+    {
+      "start": 1941.08,
+      "track": null,
+      "text": "Lonely."
+    },
+    {
+      "start": 2007.96,
+      "track": 8,
+      "text": "In silent desperation.Keeping an eye.A hypothetical destination.Say who is this walking man?Leaves have come to turn in.…"
+    },
+    {
+      "start": 2241.208,
+      "track": 9,
+      "text": "Someone to understand my.Ups and downs.There you.Touching my.And thank you, baby.Yes, I do.So."
+    },
+    {
+      "start": 2294.424,
+      "track": null,
+      "text": "The thing I did was just a boy.Everywhere I went.I've been there.So many.I just want.Thank you, baby.Just like sugar, so…"
+    },
+    {
+      "start": 2370.104,
+      "track": null,
+      "text": "Thank you, baby."
+    },
+    {
+      "start": 2396.856,
+      "track": null,
+      "text": "Just like.To the B, babe."
+    },
+    {
+      "start": 2498.936,
+      "track": 9,
+      "text": "When this whole world starts getting me down.And people are just too much.For me to face.I'll climb way up.To the top of…"
+    },
+    {
+      "start": 2639.16,
+      "track": null,
+      "text": "Telling.Price me."
+    },
+    {
+      "start": 2658.488,
+      "track": null,
+      "text": "I'll see you again.Is blue."
+    }
+  ]
+}

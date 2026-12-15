@@ -1,0 +1,187 @@
+{
+  "date": "20260513",
+  "theme": "2026音樂節精選",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29853",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29853",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260513星夜狂想曲-「2026音樂節精選」",
+    "program_line": "李欣芸 - 20260513星夜狂想曲-「2026音樂節精選」 05/13 星夜狂想曲「2026音樂節精選」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260513-2026音樂節精選"
+  },
+  "summary": "聽眾朋友，晚安。歡迎收聽今晚的《星夜狂想曲》，我是李欣芸。最近有沒有覺得天氣慢慢的暖和了，好像春天來了？呃，大家開始要走向戶外，哈，不會像那個前幾個月，哇，又是梅雨啊，又是天氣冷颼颼的。最近大家就會覺得，哎，趕快來計劃一下，呃，暑假要做什麼？我們臺灣真的很幸福，哈，就是常常有很多的假，呃，年假放完，放春假，春假放完就會很期待暑假的來臨。那今年其實也陸續哈，其實大概都是從春天開始有很多的音樂節，大家很喜歡去戶外看演唱會，對不對？好，我們今天先在錄音室來預習一下這些歌曲呢，就會即將在呃很多的音樂節出現，像 Summer Sonic 啊， Fuji Rock 啊。其實暑假大家就會很想要在戶外看演唱會，然後去聽這些樂團的現場演出，因為其實會覺得聽現場真的是很不一樣。不知道聽眾朋友喜不喜歡看live的？嗯，我自己會覺得，呃，不管聽唱片這種digital的感覺很乾淨，但是呢，在現場的時候你會聽到一些誒尖叫聲啊，會聽到呃有臺上跟臺下互動的感覺…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Good Vibrations",
+      "artist_zh": "",
+      "artist_en": "Nectar Woode",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "03:08",
+      "lyrics_excerpt": "Say.Braid in the bad days.Cause they're long, long.More fantasizing.What could have been another song?Though I'm running…"
+    },
+    {
+      "n": 2,
+      "title": "Intro、VCR",
+      "artist_zh": "The xx",
+      "artist_en": "",
+      "album_zh": "xx",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Pumped Up Kicks",
+      "artist_zh": "Foster the People",
+      "artist_en": "",
+      "album_zh": "Torches",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Hell You Call a Dream",
+      "artist_zh": "The Warning",
+      "artist_en": "",
+      "album_zh": "Keep Me Fed",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Hanging Out To Dry",
+      "artist_zh": "Florence Road",
+      "artist_en": "",
+      "album_zh": "Spring Forward",
+      "album_en": "",
+      "lyric_time": "20:48",
+      "lyrics_excerpt": "Hear Music"
+    },
+    {
+      "n": 6,
+      "title": "Olympus",
+      "artist_zh": "Blondshell",
+      "artist_en": "",
+      "album_zh": "Blondshell",
+      "album_en": "",
+      "lyric_time": "24:11",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 7,
+      "title": "The Adults Are Talking",
+      "artist_zh": "The Strokes",
+      "artist_en": "",
+      "album_zh": "The New Abnormal",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Everything That Happens Will Happen Today",
+      "artist_zh": "David Byrne",
+      "artist_en": "",
+      "album_zh": "Strange Overtones",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Catching Bodies",
+      "artist_zh": "",
+      "artist_en": "Sekou",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "39:07",
+      "lyrics_excerpt": "All of us.I've been drinking, but this ain't real. So we ain't linking up. Might be fun, but that just ain't enough. Alr…"
+    },
+    {
+      "n": 10,
+      "title": "Times Moves Slow",
+      "artist_zh": "BADBADNOTGOOD",
+      "artist_en": "",
+      "album_zh": "IV",
+      "album_en": "",
+      "lyric_time": "43:12",
+      "lyrics_excerpt": "I found you.At the window.Looking out.Watching the leaves falling in.Some.Like a dream"
+    },
+    {
+      "n": 11,
+      "title": "Home、Ripple",
+      "artist_zh": "Good Neighbours",
+      "artist_en": "",
+      "album_zh": "Blue Sky Mentality",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 188.792,
+      "track": 0,
+      "text": "Say.Braid in the bad days.Cause they're long, long.More fantasizing.What could have been another song?Though I'm running…"
+    },
+    {
+      "start": 268.44,
+      "track": null,
+      "text": "On the long way.In case I pass you.Bye.I'll be.Does it take?We could take my.Somewhere in the distance, you're mine, min…"
+    },
+    {
+      "start": 1248.696,
+      "track": 4,
+      "text": "Hear Music."
+    },
+    {
+      "start": 1451.768,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1499.9279999999999,
+      "track": null,
+      "text": "If you."
+    },
+    {
+      "start": 1525.848,
+      "track": null,
+      "text": "It's all."
+    },
+    {
+      "start": 2328.568,
+      "track": 8,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2347.928,
+      "track": 8,
+      "text": "All of us.I've been drinking, but this ain't real. So we ain't linking up. Might be fun, but that just ain't enough. Alr…"
+    },
+    {
+      "start": 2435.64,
+      "track": null,
+      "text": "So we.Might be fun."
+    },
+    {
+      "start": 2592.76,
+      "track": 9,
+      "text": "I found you.At the window.Looking out.Watching the leaves falling in.Some.Like a dream."
+    }
+  ]
+}

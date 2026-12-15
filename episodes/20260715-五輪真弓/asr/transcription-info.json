@@ -1,0 +1,49 @@
+{
+  "file": "20260715星夜狂想曲-「五輪真弓」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3190.3,
+  "elapsed_sec": 71.91,
+  "rtf": 0.0225,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 8805.0,
+      "delta_mb": 5282.0
+    }
+  },
+  "segments": 189,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 105: overlap"
+  ],
+  "host_stats": {
+    "cues": 146,
+    "min_dur": 0.08,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2902.7
+    ]
+  },
+  "full_stats": {
+    "cues": 187,
+    "min_dur": 0.05,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2985.0
+    ]
+  },
+  "wall_sec": 85.1,
+  "generated_at": "2026-12-11 10:03:05"
+}

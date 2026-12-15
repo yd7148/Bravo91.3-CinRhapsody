@@ -1,0 +1,197 @@
+{
+  "date": "20260218",
+  "theme": "New Year, New Songs",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29520",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29520",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260218星夜狂想曲-「New Year, New Songs」",
+    "program_line": "李欣芸 - 20260218星夜狂想曲-「New Year, New Songs」 02/18 星夜狂想曲「New Year, New Songs」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260218-New Year, New Songs"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，大年初二要先跟大家拜年哦，新年快樂！大家新年做什麼計劃呢？呃，今天要為大家介紹的歌曲都是，嗯，我覺得比較喜慶一點，比較活潑一點。當然，不要擔心，我是不會播那種叮咚響的那種賀歲的。音樂呢？你在大賣場聽就好了。在我們《星夜狂想曲》今天我要來呃為大家都是準備這個新歌哦哦，從來沒有在我們節目當中播過的，而且呢都是最近一些非常知名的歌手得獎的啦啊，或是這個青少年大家都很喜歡的這些歌手的歌曲。好，首先我們當然要來熱鬧一下，祝大家新年快樂！我們來聽聽 Bruno Mars，這是他一月今年啊發表的新的單曲。那每次聽到 Bruno Mars 的歌曲，都會覺得嗯，他跳舞的樣子啊，呃，這個演唱的神情啊，就是會讓人家覺得活力四射。 I just might。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "I Just Might",
+      "artist_zh": "火星人布魯諾",
+      "artist_en": "Bruno Mars",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "02:14",
+      "lyrics_excerpt": "Yes, you did"
+    },
+    {
+      "n": 2,
+      "title": "Where Is My Husband",
+      "artist_zh": "蕾伊",
+      "artist_en": "Raye",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "08:51",
+      "lyrics_excerpt": "Husband is coming"
+    },
+    {
+      "n": 3,
+      "title": "Suzanne",
+      "artist_zh": "蕾伊、馬克．朗森",
+      "artist_en": "Raye、Mark Ronson",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "09:54",
+      "lyrics_excerpt": "Her nails are painted green. A cigarette in her mouth, and she mouths, \"Hey, dear, how you been?\" Gray skies out the win…"
+    },
+    {
+      "n": 4,
+      "title": "End  of Beginning、Charlie’s Garden",
+      "artist_zh": "喬．奇瑞",
+      "artist_en": "Djo",
+      "album_zh": "決定》、《The Crux",
+      "album_en": "Decide》、《The Crux",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "One Way Road",
+      "artist_zh": "Cory Wong、Yam Haus",
+      "artist_en": "",
+      "album_zh": "Lost In the Wonder",
+      "album_en": "",
+      "lyric_time": "22:42",
+      "lyrics_excerpt": "Gotta sleep"
+    },
+    {
+      "n": 6,
+      "title": "Blame It On the Moon",
+      "artist_zh": "Cory Wong、Yam Haus",
+      "artist_en": "",
+      "album_zh": "Lost In the Wonder",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Chains of Love、Wall of Sound",
+      "artist_zh": "酷娃恰莉",
+      "artist_en": "Charli xcx",
+      "album_zh": "咆哮山莊原聲帶",
+      "album_en": "Wuthering Heights",
+      "lyric_time": "30:25",
+      "lyrics_excerpt": "Wall of sound.No reason.And I can't escape it. Unbelievable tension. All the sound monolithic. So I'm gonna stay still. …"
+    },
+    {
+      "n": 8,
+      "title": "bad enough",
+      "artist_zh": "Madison Beer",
+      "artist_en": "",
+      "album_zh": "Locket",
+      "album_en": "",
+      "lyric_time": "37:03",
+      "lyrics_excerpt": "So.Take a look in my past.I don't know how to be alone.To be alone.Seems.My friends all say my"
+    },
+    {
+      "n": 9,
+      "title": "bittersweet",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "The Fate of Ophelia",
+      "artist_zh": "泰勒絲",
+      "artist_en": "Taylor Swift",
+      "album_zh": "The Life of a Showgirl",
+      "album_en": "The Life of a Showgirl",
+      "lyric_time": "44:59",
+      "lyrics_excerpt": "Microphone.You wanna see me?Has it?Quite the pyro.You light the match to"
+    },
+    {
+      "n": 11,
+      "title": "Opalite",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 134.968,
+      "track": 0,
+      "text": "Yes, you did."
+    },
+    {
+      "start": 531.992,
+      "track": 1,
+      "text": "Husband is coming."
+    },
+    {
+      "start": 594.616,
+      "track": 2,
+      "text": "Her nails are painted green. A cigarette in her mouth, and she mouths, \"Hey, dear, how you been?\" Gray skies out the win…"
+    },
+    {
+      "start": 665.048,
+      "track": null,
+      "text": "So left it.That's just how you."
+    },
+    {
+      "start": 1362.328,
+      "track": 4,
+      "text": "Gotta sleep."
+    },
+    {
+      "start": 1825.976,
+      "track": 6,
+      "text": "Wall of sound.No reason.And I can't escape it. Unbelievable tension. All the sound monolithic. So I'm gonna stay still. …"
+    },
+    {
+      "start": 2223.832,
+      "track": 7,
+      "text": "So.Take a look in my past.I don't know how to be alone.To be alone.Seems.My friends all say my."
+    },
+    {
+      "start": 2456.984,
+      "track": 7,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2699.672,
+      "track": 9,
+      "text": "Microphone.You wanna see me?Has it?Quite the pyro.You light the match to."
+    },
+    {
+      "start": 2782.584,
+      "track": null,
+      "text": "The cold.New Year, New Songs."
+    },
+    {
+      "start": 2980.664,
+      "track": 9,
+      "text": "Song."
+    },
+    {
+      "start": 3034.712,
+      "track": null,
+      "text": "And don't we try to love?"
+    }
+  ]
+}

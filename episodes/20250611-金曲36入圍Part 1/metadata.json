@@ -1,0 +1,222 @@
+{
+  "date": "20250611",
+  "theme": "金曲36入圍Part 1",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28580",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28580",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250611星夜狂想曲-「金曲36入圍Part 1」",
+    "program_line": "李欣芸 - 20250611星夜狂想曲-「金曲36入圍Part 1」 06/11 星夜狂想曲「金曲36入圍Part 1」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250611-金曲36入圍Part 1"
+  },
+  "summary": "聽眾朋友，晚安！我是李欣芸。哇，好幾周哦，我的聲音都啞啞的哈，要。那個聽眾朋友，包含一下。那不過今天好像好一點了哈。呃，今天要來為大家介紹哇，金曲獎即將到了，對不對？月底，呃，每年金曲獎的時候，其實我們音樂人哦，呃，在業界嘛，總是要關注一下。而且呢，每年都會有新人哈，呃，這個是我覺得最讓人興奮的事情，因為就代表呢，有很多年輕的世代呃一直在玩音樂，可是呢很難出頭，對不對？但是如果你可以啊入圍金曲獎的新人的話，哇，那就全部大家的目光都會特別的關注在這一塊領域上面。那如果在金曲獎得到肯定的時候，其實對音樂人來說真的是一個非常大的榮耀跟成就感。那也會覺得哎，默默努力的這個音樂之路哈不再那麼的寂寞。所以呢，今天我們要為他們打氣一下。呃，今年是金曲獎三十六屆了啊。那這個入圍名單出來的時候，哇，我自己覺得相當精彩哎。今年有很多我們很認識的呃優秀的歌手，但是呢，也有一些陌生的名字。不過呢，就是因為金曲獎的這些評審哦，為我們把關，而且呢，為我們選…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "BUNUN布農",
+      "artist_zh": "阿布絲・塔娜比瑪",
+      "artist_en": "Abus・Tanapima",
+      "album_zh": "Queendom",
+      "album_en": "Queendom",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "二周目",
+      "artist_zh": "呂士軒",
+      "artist_en": "TroutFresh",
+      "album_zh": "好聲豪氣",
+      "album_en": "GOOD SOUND WITH ATTITUDES",
+      "lyric_time": "12:15",
+      "lyrics_excerpt": "You.Thank you.Guess when I.Cuidado a tu voz.O vision.Show.Everybody.Let it go.We do our.Omatis.Woke up"
+    },
+    {
+      "n": 3,
+      "title": "足芳足芳",
+      "artist_zh": "李竺芯",
+      "artist_en": "Siri Lee",
+      "album_zh": "Suí水",
+      "album_en": "Suí",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "南迴之子",
+      "artist_zh": "張淦勛Giyu Tjuljaviya",
+      "artist_en": "Giyu Tjuljaviya",
+      "album_zh": "雲就要翻過山",
+      "album_en": "The Wind that Found Me",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "才二十三",
+      "artist_zh": "方大同",
+      "artist_en": "Khalil Fong",
+      "album_zh": "夢想家",
+      "album_en": "The Dreamer",
+      "lyric_time": "21:31",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 6,
+      "title": "Chromatic",
+      "artist_zh": "丹丹貓貓",
+      "artist_en": "DDMM = aDAN x Miao Miao Flow",
+      "album_zh": "Run Don’t Walk",
+      "album_en": "Run Don’t Walk",
+      "lyric_time": "26:09",
+      "lyrics_excerpt": "Can move my body, rolled my eyes and looked around me. Wish I could get rid of the voices in my head. I try to be calm a…"
+    },
+    {
+      "n": 7,
+      "title": "手術劇院",
+      "artist_zh": "楊又臻爵士大樂團",
+      "artist_en": "Tracy Yang Jazz Orchestra",
+      "album_zh": "OR手術劇院",
+      "album_en": "OR",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "胎內",
+      "artist_zh": "呂紹淳",
+      "artist_en": "Lu Shao Chun",
+      "album_zh": "胎內",
+      "album_en": "Tainai",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Young Man",
+      "artist_zh": "落日飛車、HYUKOH",
+      "artist_en": "SUNSET ROLLERCOASTER、HYUKOH",
+      "album_zh": "AAA",
+      "album_en": "AAA",
+      "lyric_time": "35:43",
+      "lyrics_excerpt": "Hands are beating.We go"
+    },
+    {
+      "n": 10,
+      "title": "謀殺石蓮",
+      "artist_zh": "珂拉琪",
+      "artist_en": "Collage",
+      "album_zh": "Deus Ex Machina",
+      "album_en": "Deus Ex Machina",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "知更",
+      "artist_zh": "陳泳希",
+      "artist_en": "JUD",
+      "album_zh": "JUD陳泳希首張迷你專輯",
+      "album_en": "JUD 1st EP",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "逐日",
+      "artist_zh": "粹垢",
+      "artist_en": "TRAEGO",
+      "album_zh": "純粹污垢",
+      "album_en": "Pure Filth",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 193.848,
+      "track": null,
+      "text": "Oh.Don't be so mad.I'll just put you in the house.Some time ago, some ABC and D.Maslim to kalinga.There's been no night …"
+    },
+    {
+      "start": 253.368,
+      "track": null,
+      "text": "So so.Zam zam sau pu zam ABC in the.Mas ligt o garingan.There's been no nightstand.I don't need to know that it's been a…"
+    },
+    {
+      "start": 321.144,
+      "track": null,
+      "text": "Satu tiga nuliskan islam.Hear Music.My dear, can you make it today?Katupampur.Got to.I'm in the dark."
+    },
+    {
+      "start": 410.648,
+      "track": null,
+      "text": "Sometimes I push them every day.As long as we're together.Despina is Ana.At the night, days fill into double.Oh oh oh."
+    },
+    {
+      "start": 482.264,
+      "track": 1,
+      "text": "One, two, three, four. Pick.Just tear my spotlight.Twenties, twenties, love.New vision.Shine."
+    },
+    {
+      "start": 735.448,
+      "track": 1,
+      "text": "You.Thank you.Guess when I.Cuidado a tu voz.O vision.Show.Everybody.Let it go.We do our.Omatis.Woke up."
+    },
+    {
+      "start": 817.912,
+      "track": null,
+      "text": "Just because."
+    },
+    {
+      "start": 1017.528,
+      "track": null,
+      "text": "Don't."
+    },
+    {
+      "start": 1291.128,
+      "track": 4,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1413.56,
+      "track": null,
+      "text": "A gentle breeze.The sun."
+    },
+    {
+      "start": 1569.56,
+      "track": 5,
+      "text": "Can move my body, rolled my eyes and looked around me. Wish I could get rid of the voices in my head. I try to be calm a…"
+    },
+    {
+      "start": 1639.416,
+      "track": null,
+      "text": "I've had enough of all this nonsense. Can't let nobody know what I've been scheming. My time is purged, but now I'm livi…"
+    },
+    {
+      "start": 2143.928,
+      "track": 8,
+      "text": "Hands are beating.We go."
+    },
+    {
+      "start": 2434.104,
+      "track": null,
+      "text": "I don't."
+    },
+    {
+      "start": 2951.8,
+      "track": null,
+      "text": "You don't need me.Longer."
+    }
+  ]
+}

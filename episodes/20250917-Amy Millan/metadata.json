@@ -1,0 +1,237 @@
+{
+  "date": "20250917",
+  "theme": "Amy Millan",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28958",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28958",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250917星夜狂想曲-「Amy Millan」",
+    "program_line": "李欣芸 - 20250917星夜狂想曲-「Amy Millan」 09/17 星夜狂想曲「Amy Millan」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250917-Amy Millan"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。最近呢，有很多我喜愛的藝人，他們都發新專輯了。好，在介紹他的新專輯之前，我們先來聽聽他過去哈一些讓我非常最新的作品。好，這是誰呢？這來自於加拿大哈，曾經在 Star 這個樂團當中擔任主唱的艾美米蘭。最近有新專輯，不過呢，我們先來聽聽啊，他前幾張專輯，然後慢慢的來介紹他的音樂。哇，我好喜歡艾美哦，呃，因為覺得他是一個渾然天成的創作者，就是他寫出來的旋律，就聽第一遍就會覺得嗯，好好聽哦，就是會跟著他所演唱。然後他的音樂又不是很複雜，可以聽到一些很純粹的特質。好，說那麼多，我們先來欣賞第一首歌曲 Losing You。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Losin You",
+      "artist_zh": "艾米・米蘭",
+      "artist_en": "Amy Millan",
+      "album_zh": "至死不渝的蜜糖",
+      "album_en": "Honey From The Tombs",
+      "lyric_time": "01:52",
+      "lyrics_excerpt": "Lights.Walking around.Yeah, she's the one with the car.I'll go.Smile like.Through.Guess I'll go.Is it for?"
+    },
+    {
+      "n": 2,
+      "title": "Skinny Boy",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "05:05",
+      "lyrics_excerpt": "You're so miserable in the morning.Will.It's sort.And you've got"
+    },
+    {
+      "n": 3,
+      "title": "Ruby II",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "08:24",
+      "lyrics_excerpt": "Like the North Dakota sun, got lips like an ocean and skin like the rain.Key and one.We to Nashville to sing with the ba…"
+    },
+    {
+      "n": 4,
+      "title": "Baby I",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "10:19",
+      "lyrics_excerpt": "Baby, baby, since you've been gone, I ain't doing nothing.So good.Paint my face and go out like I should.Baby, you turne…"
+    },
+    {
+      "n": 5,
+      "title": "Headsfull",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Blue In Yr Eye",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "16:03",
+      "lyrics_excerpt": "I feel as blue as the blue in your eyes.Is a.Shoe on the door.But I don't think I can take this world no more.No other.C…"
+    },
+    {
+      "n": 7,
+      "title": "Bruised Ghosts",
+      "artist_zh": "艾米・米蘭",
+      "artist_en": "Amy Millan",
+      "album_zh": "Masters of the Burial",
+      "album_en": "Masters of the Burial",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Low Sail",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Old Perfume",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "25:42",
+      "lyrics_excerpt": "I've been feeling.Sick all day.Wish I'd.To stay.Cause I need.Taken.Maybe.Didn't know.Tonight"
+    },
+    {
+      "n": 10,
+      "title": "Towers",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "29:40",
+      "lyrics_excerpt": "With the light"
+    },
+    {
+      "n": 11,
+      "title": "Day to Day",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Untethered",
+      "artist_zh": "艾米・米蘭",
+      "artist_en": "Amy Millan",
+      "album_zh": "I Went to Find You",
+      "album_en": "I Went to Find You",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Kiss that summer",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 112.21600000000001,
+      "track": 0,
+      "text": "Lights.Walking around.Yeah, she's the one with the car.I'll go.Smile like.Through.Guess I'll go.Is it for?"
+    },
+    {
+      "start": 202.648,
+      "track": null,
+      "text": "What's it for?Headlights.Night."
+    },
+    {
+      "start": 305.08,
+      "track": 1,
+      "text": "You're so miserable in the morning.Will.It's sort.And you've got."
+    },
+    {
+      "start": 504.536,
+      "track": 2,
+      "text": "Like the North Dakota sun, got lips like an ocean and skin like the rain.Key and one.We to Nashville to sing with the ba…"
+    },
+    {
+      "start": 567.224,
+      "track": null,
+      "text": "Lost all my time, hoping you would come back."
+    },
+    {
+      "start": 587.48,
+      "track": null,
+      "text": "If I ever."
+    },
+    {
+      "start": 619.288,
+      "track": 3,
+      "text": "Baby, baby, since you've been gone, I ain't doing nothing.So good.Paint my face and go out like I should.Baby, you turne…"
+    },
+    {
+      "start": 963.896,
+      "track": 5,
+      "text": "I feel as blue as the blue in your eyes.Is a.Shoe on the door.But I don't think I can take this world no more.No other.C…"
+    },
+    {
+      "start": 1047.32,
+      "track": null,
+      "text": "Shine."
+    },
+    {
+      "start": 1165.656,
+      "track": null,
+      "text": "Just enough.Got your love.Miles away from the love you made.Heaven gets rough.This one."
+    },
+    {
+      "start": 1542.712,
+      "track": 8,
+      "text": "I've been feeling.Sick all day.Wish I'd.To stay.Cause I need.Taken.Maybe.Didn't know.Tonight."
+    },
+    {
+      "start": 1780.504,
+      "track": 9,
+      "text": "With the light."
+    },
+    {
+      "start": 1914.648,
+      "track": null,
+      "text": "Shine."
+    },
+    {
+      "start": 1997.08,
+      "track": null,
+      "text": "Darkness falls across the land.And the first stars twinkled into sight.And the moon.Sun on the trees is beautiful.But no…"
+    },
+    {
+      "start": 2123.384,
+      "track": null,
+      "text": "Trees is beautiful.With you."
+    },
+    {
+      "start": 2156.888,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

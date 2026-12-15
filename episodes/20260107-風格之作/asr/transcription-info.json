@@ -1,0 +1,47 @@
+{
+  "file": "20260107星夜狂想曲-「風格之作」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3179.74,
+  "elapsed_sec": 82.21,
+  "rtf": 0.0259,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 122.0,
+      "peak_mb": 7643.0,
+      "delta_mb": 7521.0
+    }
+  },
+  "segments": 188,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 154,
+    "min_dur": 0.47,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2843.5
+    ]
+  },
+  "full_stats": {
+    "cues": 179,
+    "min_dur": 0.16,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2969.5
+    ]
+  },
+  "wall_sec": 95.8,
+  "generated_at": "2026-12-11 10:50:54"
+}

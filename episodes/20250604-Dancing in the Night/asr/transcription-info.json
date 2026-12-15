@@ -1,0 +1,47 @@
+{
+  "file": "20250604星夜狂想曲-「Dancing in the Night」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3115.37,
+  "elapsed_sec": 67.91,
+  "rtf": 0.0218,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7623.0,
+      "delta_mb": 7498.0
+    }
+  },
+  "segments": 164,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 95,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 104,
+    "min_dur": 0.32,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2894.2
+    ]
+  },
+  "full_stats": {
+    "cues": 161,
+    "min_dur": 0.24,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      2894.2
+    ]
+  },
+  "wall_sec": 81.7,
+  "generated_at": "2026-12-11 11:39:35"
+}

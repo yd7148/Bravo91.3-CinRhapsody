@@ -1,0 +1,102 @@
+{
+  "date": "20250409",
+  "theme": "Fusion",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28349",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28349",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250409星夜狂想曲-「Fusion」",
+    "program_line": "李欣芸 - 20250409星夜狂想曲-「Fusion」 04/09 星夜狂想曲「Fusion」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250409-Fusion"
+  },
+  "summary": "收聽星夜狂想曲啊！最近我開始聽一些 fusion 的音樂，好，當然也就是教書了。我常常跟我的呃小朋友們，跟我的學生們呢，呃，我也會像我做電臺節目這樣，就是呃每一堂課我都希望可以介紹一種音樂曲風或者是一種型別，然後跟他們一起聽音樂，嗯，也聽聽新生代他們對於呃每一種音樂型別的看法跟想法。好，那我覺得音樂是很有趣的，因為它是無形的啊，你看不到它是透明的，但是呢，它的聲響會呃就是跑到我們的耳朵裡頭去。你看我們的感官哈，我們眼睛可以閉起來，嘴巴可以閉起來，呃，鼻子可以暫時停止呼吸，但是耳朵卻沒有辦法哎，大家有發現到嗎？所以呢，呃，我們的耳朵隨時都在接收一些新鮮的訊息。好，今天我們來聽什麼呢？呃，fusion好，這個嗯，通常大家會說啊，它就是一種融合樂。好，那但是什麼加什麼把它融合起來呢？好，fusion其實，在七零年代的時候非常受到大家的歡迎，因為呢，大家開始厭倦了就是那種傳統的爵士，好，或者是說傳統的流行音樂，所以呢，開始會耳朵想要尋找…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "So What",
+      "artist_zh": "邁爾士·戴維斯",
+      "artist_en": "Miles Davis",
+      "album_zh": "泛藍調調",
+      "album_en": "Kind of Blue",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Freddie Freeloader",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "25:16",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 3,
+      "title": "E.S.P.",
+      "artist_zh": "邁爾士·戴維斯",
+      "artist_en": "Miles Davis",
+      "album_zh": "超感應力",
+      "album_en": "E.S.P.",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Cantaloupe Island",
+      "artist_zh": "賀比·漢考克",
+      "artist_en": "Herbie Hancock",
+      "album_zh": "Empyrean Isles",
+      "album_en": "Empyrean Isles",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Watermelon Man",
+      "artist_zh": "賀比·漢考克",
+      "artist_en": "Herbie Hancock",
+      "album_zh": "起飛",
+      "album_en": "Takin' Off",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Maiden Voyage",
+      "artist_zh": "賀比·漢考克",
+      "artist_en": "Herbie Hancock",
+      "album_zh": "處女航",
+      "album_en": "Maiden Voyage",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Chameleon",
+      "artist_zh": "賀比·漢考克",
+      "artist_en": "Herbie Hancock",
+      "album_zh": "獵頭者",
+      "album_en": "Head Hunters",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 1516.632,
+      "track": 1,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

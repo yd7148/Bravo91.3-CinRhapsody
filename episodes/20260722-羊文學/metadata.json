@@ -1,0 +1,152 @@
+{
+  "date": "20260722",
+  "theme": "羊文學",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30043",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30043",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260722星夜狂想曲-「羊文學」",
+    "program_line": "李欣芸 - 20260722星夜狂想曲-「羊文學」 07/22 星夜狂想曲「羊文學」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260722-羊文學"
+  },
+  "summary": "聽眾朋友好，我是李欣芸，今天歡迎收聽《星夜狂想曲》。哦，最近有一個樂團哦蠻紅的，呃，甚至呢來到我們的金曲獎表演，這是來自於日本的另類樂團，叫做羊文學。聽眾朋友有聽過他們嗎？呃，相信有一些年輕的呃喜歡搖滾的、喜歡另類音樂的人應該知道這個樂團。我也是很驚訝，哎，怎麼為我們金曲獎也知道他們哦？然後邀請到在典禮上面演唱，但是呢，大家都會覺得哇，好像呃太短了哈，好像不太過癮。所以呢，羊文學樂團呢，好像要在十月吧，嗯，會來到臺灣再舉辦專場的演唱會。那我們今天呢，就來認識一下這個樂團。好，雖然說也許名稱對於有些聽眾來說可能有點陌生，但是其實他們從二零一八年的時候其實就已經進入這個樂壇，而且有很多的作品哎。好好，我們今天來聽聽。嗯，首先來聽這個是《Don't Let It Off》專輯當中的《Sonodoki》。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "そのとき",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "Don't Laugh It Off",
+      "album_en": "Don't Laugh It Off",
+      "lyric_time": "02:36",
+      "lyrics_excerpt": "なぜ。It"
+    },
+    {
+      "n": 2,
+      "title": "パーティーはすぐそこ",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "our hope",
+      "album_en": "our hope",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Feel",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "Don't Laugh It Off",
+      "album_en": "Don't Laugh It Off",
+      "lyric_time": "11:05",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 4,
+      "title": "聲",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "more than words",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "12 hugs (like butterflies)",
+      "album_en": "12 hugs (like butterflies)",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "光るとき",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "our hope",
+      "album_en": "our hope",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Dogs",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Burning",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "Don't Laugh It Off",
+      "album_en": "Don't Laugh It Off",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "ラッキー",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "our hope",
+      "album_en": "our hope",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "春の嵐",
+      "artist_zh": "羊文學",
+      "artist_en": "Hitsujibungaku",
+      "album_zh": "Don't Laugh It Off",
+      "album_en": "Don't Laugh It Off",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 156.024,
+      "track": 0,
+      "text": "なぜ。It."
+    },
+    {
+      "start": 665.496,
+      "track": 2,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 959.928,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2579.352,
+      "track": null,
+      "text": "Yume no naka.Watashi mita.Da imagine."
+    },
+    {
+      "start": 2830.328,
+      "track": 2,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

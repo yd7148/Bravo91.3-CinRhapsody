@@ -1,0 +1,262 @@
+{
+  "date": "20260617",
+  "theme": "Nick Drake",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29961",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29961",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260617星夜狂想曲-「Nick Drake」",
+    "program_line": "李欣芸 - 20260617星夜狂想曲-「Nick Drake」 06/17 星夜狂想曲「Nick Drake」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260617-Nick Drake"
+  },
+  "summary": "我是李欣芸，歡迎收聽今晚的星夜狂想曲。好，在星夜狂想曲當中，我們有時候會聽爵士樂，有時候會聽流行的歌曲，或者說像一些比較重要的獎項啊，像格萊美獎，呃，或是這個夏天的音樂節，我通常都會另外做一個主題。那今天的主題又是什麼呢？我想一想，覺得嗯，我們好像很久沒有聽民謠了。好，我們今天來聽聽folk。好，說到民謠，其實我們最愛聽的就是這種singer songwriter啊，也就是呢自己寫歌自彈自唱。那最方便的樂器當然就是吉他嘍，哈，就是吉他跟鋼琴應該算是我們就是自彈自唱最方便的樂器。好，其實，在七零年代有一位這個創作型的歌手，我非常的欣賞他的歌曲，但是呢，他這一輩子啊。只有發行過三張唱片，哇，怎麼搞的呢？這個二十六歲就英年早逝的 Nick Drake，好，來自於英國的一位歌手。好，我非常欣賞他的歌曲，總是會讓我覺得有一點點淡淡的哀愁，但是呢，又充滿了詩意。在他的創作裡面呢，我時常會陷入一個夢境，而且會讓我陷入這個沉思。好，是什麼樣的歌…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Pink Moon",
+      "artist_zh": "Nick Drake",
+      "artist_en": "",
+      "album_zh": "Pink Moon",
+      "album_en": "",
+      "lyric_time": "09:00",
+      "lyrics_excerpt": "Which will.Which will you?Would you?You choose from.Which way?Which way you go?I wish you every day.Which way you lie?"
+    },
+    {
+      "n": 2,
+      "title": "Place to Be",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Which Will",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "14:11",
+      "lyrics_excerpt": "No.Can.See.Here we go"
+    },
+    {
+      "n": 4,
+      "title": "Horn",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Free Ride",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "The Thoughts of Mary Jane",
+      "artist_zh": "Nick Drake",
+      "artist_en": "",
+      "album_zh": "Made to Love Magic",
+      "album_en": "",
+      "lyric_time": "17:35",
+      "lyrics_excerpt": "Who can know?Why she flies?Goes out.Where she's been.Sing.In that journey.To the stars.I know.What I dreamed.When they.J…"
+    },
+    {
+      "n": 7,
+      "title": "Time of No Reply",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "21:32",
+      "lyrics_excerpt": "Summer was gone when the heat died down.An autumn reached for her golden crown.Look behind as I heard him say.But this w…"
+    },
+    {
+      "n": 8,
+      "title": "Time Has Told Me",
+      "artist_zh": "Nick Drake",
+      "artist_en": "",
+      "album_zh": "Five Leaves Left",
+      "album_en": "",
+      "lyric_time": "29:44",
+      "lyrics_excerpt": "Betty came by on her way.Said she had a word to say.Things today.Said she hadn't heard the news.Hadn't had the time to c…"
+    },
+    {
+      "n": 9,
+      "title": "River Man",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Cello Song",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "36:29",
+      "lyrics_excerpt": "The sky"
+    },
+    {
+      "n": 11,
+      "title": "Fruit Tree",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "40:49",
+      "lyrics_excerpt": "Famous, but a fruit tree.So very handsome.It can never flourish.Till its stalk is in the ground.So many fame.Can never f…"
+    },
+    {
+      "n": 12,
+      "title": "Saturday Sun",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "47:52",
+      "lyrics_excerpt": "Saturday sun.Came early one morning.The sky.So clear.Saturday sun.Came without warning.So no one knew.What to do?Saturda…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 195.096,
+      "track": 0,
+      "text": "As I'd written and as I'd said.Sun is."
+    },
+    {
+      "start": 267.64,
+      "track": null,
+      "text": "So we.And as I say."
+    },
+    {
+      "start": 338.392,
+      "track": null,
+      "text": "Ways to."
+    },
+    {
+      "start": 392.088,
+      "track": null,
+      "text": "Place to."
+    },
+    {
+      "start": 508.248,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 540.376,
+      "track": 0,
+      "text": "Which will.Which will you?Would you?You choose from.Which way?Which way you go?I wish you every day.Which way you lie?"
+    },
+    {
+      "start": 608.472,
+      "track": null,
+      "text": "Do you dance?Which makes you.Shine.Which will?Was not.Which way?Which can it be?"
+    },
+    {
+      "start": 851.0,
+      "track": 2,
+      "text": "No.Can.See.Here we go."
+    },
+    {
+      "start": 966.776,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1036.728,
+      "track": 5,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1055.096,
+      "track": 5,
+      "text": "Who can know?Why she flies?Goes out.Where she's been.Sing.In that journey.To the stars.I know.What I dreamed.When they.J…"
+    },
+    {
+      "start": 1148.632,
+      "track": null,
+      "text": "From a strange world.Plus."
+    },
+    {
+      "start": 1292.984,
+      "track": 6,
+      "text": "Summer was gone when the heat died down.An autumn reached for her golden crown.Look behind as I heard him say.But this w…"
+    },
+    {
+      "start": 1784.76,
+      "track": 7,
+      "text": "Betty came by on her way.Said she had a word to say.Things today.Said she hadn't heard the news.Hadn't had the time to c…"
+    },
+    {
+      "start": 1905.656,
+      "track": null,
+      "text": "But he said she prayed today.For the sky to blow."
+    },
+    {
+      "start": 1948.248,
+      "track": null,
+      "text": "Riverman.I wanna tell him all.As me.Everflow."
+    },
+    {
+      "start": 2189.752,
+      "track": 9,
+      "text": "The sky."
+    },
+    {
+      "start": 2449.176,
+      "track": 10,
+      "text": "Famous, but a fruit tree.So very handsome.It can never flourish.Till its stalk is in the ground.So many fame.Can never f…"
+    },
+    {
+      "start": 2846.2,
+      "track": 11,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2872.888,
+      "track": 11,
+      "text": "Saturday sun.Came early one morning.The sky.So clear.Saturday sun.Came without warning.So no one knew.What to do?Saturda…"
+    },
+    {
+      "start": 3029.208,
+      "track": null,
+      "text": "And again."
+    },
+    {
+      "start": 3047.64,
+      "track": null,
+      "text": "Star."
+    },
+    {
+      "start": 3064.568,
+      "track": null,
+      "text": "What a day.Side."
+    }
+  ]
+}

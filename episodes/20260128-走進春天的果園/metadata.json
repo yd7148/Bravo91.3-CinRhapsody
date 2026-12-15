@@ -1,0 +1,76 @@
+{
+  "date": "20260128",
+  "theme": "走進春天的果園",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29462",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29462",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260128星夜狂想曲-「走進春天的果園」",
+    "program_line": "李欣芸 - 20260128星夜狂想曲-「走進春天的果園」 01/28 星夜狂想曲「走進春天的果園」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260128-走進春天的果園"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是主持人李欣芸。今天哇，我帶來一個神秘嘉賓哈，一個我以前學古典音樂的學妹哇，現在也是一個創作人，一個鋼琴家，而且呢，她真的是多重身份哦。她以前從一個歌手啊，從一個喜歡彈鋼琴的女孩，蛻變到現在變成一個創作人。最近呢，發行了她的新的創作專輯。我們今天趕快來歡迎非常有才華的冉丹青。嗨，學姐好，大家好。啊，如果有聽過丹青在她自己的電臺哈，我們在這裡就不介紹有臺了。好，她自己本身是一個鋼琴家，一個創作人，而且也是電臺節目的主持人哦，對嗎？是的。所以我們今天要訪問主持人哇。我應該不用訪問了，我應該就是開麥給你，你就可以自己 improvise 了，可以聊天聊天是好。呃，阮丹青剛剛發行新的專輯，所以今天呢，邀請到我們《星夜狂想曲》來分享一下他這個音樂的歷程，好不好？好的。我其實，在東吳大學的時候就認識丹青了，對不對？嗯，哇，那時候就看學姐，就是對，我很奇怪，就是即便我們就是怎麼講，就是感覺其實我們年紀沒有差太多…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "陽光海岸 ( 01/ 20場次 )",
+      "artist_zh": "自然流動樂團",
+      "artist_en": "Sunshine Costa",
+      "album_zh": "走進春天的果園-Live",
+      "album_en": "Four Seasons",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Green Field",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Journey",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Kiss of Life",
+      "artist_zh": "莎黛",
+      "artist_en": "Sade",
+      "album_zh": "華麗愛情",
+      "album_en": "Love Deluxe",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Solace",
+      "artist_zh": "凱特爾．畢卓斯坦",
+      "artist_en": "Ketil Bjørnstad",
+      "album_zh": "Rainbow Sessions",
+      "album_en": "Rainbow Sessions",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": []
+}

@@ -1,0 +1,47 @@
+{
+  "file": "20250205星夜狂想曲-「第67屆葛萊美獎得獎精選」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3467.14,
+  "elapsed_sec": 139.32,
+  "rtf": 0.0402,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 8109.0,
+      "delta_mb": 7995.0
+    }
+  },
+  "segments": 291,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 87,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 153,
+    "min_dur": 0.13,
+    "max_dur": 7.72,
+    "span": [
+      21.3,
+      3293.9
+    ]
+  },
+  "full_stats": {
+    "cues": 286,
+    "min_dur": 0.05,
+    "max_dur": 7.85,
+    "span": [
+      21.3,
+      3442.0
+    ]
+  },
+  "wall_sec": 152.8,
+  "generated_at": "2026-12-11 12:08:24"
+}

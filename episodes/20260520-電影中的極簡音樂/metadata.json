@@ -1,0 +1,152 @@
+{
+  "date": "20260520",
+  "theme": "電影中的極簡音樂",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29881",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29881",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260520星夜狂想曲-「電影中的極簡音樂」",
+    "program_line": "李欣芸 - 20260520星夜狂想曲-「電影中的極簡音樂」 05/20 星夜狂想曲「電影中的極簡音樂」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260520-電影中的極簡音樂"
+  },
+  "summary": "我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。最近大家有沒有去看電影啊？我自己呢，常常在 Bravo 要做節目的時候，因為我自己很喜歡電影配樂嘛，所以如果看到喜歡的電影，就會覺得嗯，我們來介紹一下哈。那最近有什麼片子呢？嗯，不知道大家有沒有去看這個《極限返航》？我很喜歡這部片子，我不知道還有沒有在演，但是他一上映的時候，我馬上就去看了，因為我自己對於這種外星球啊，或是這個男主角 Ryan Gosling 的這種演出哈，我是隻要一看那個是他的片子，我就一定會看，這樣死忠的。嗯，那那部片我覺得呃配樂也還算蠻稱職的。好，那加上最近還有什麼穿著 Prada 的惡魔啊？好，大家看了嗎？或是 Michael Michael Jackson，我準備了哈，下個禮拜也來做一集這個 Michael 的片子。嗯，因為呢，他的歌實在是太好聽了，對不對？我知道大家都會說，哎呀，這個片子根本就沒有拍出那個深度嘛，哈，好像就是在回味他的一些好歌，好像是聽歌大會這…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Hana Bi",
+      "artist_zh": "久石讓",
+      "artist_en": "Joe Hisaishi",
+      "album_zh": "花火電影原聲帶",
+      "album_en": "HANA-BI OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "To the Stars",
+      "artist_zh": "麥克斯·理奇",
+      "artist_en": "Max Richter",
+      "album_zh": "星際救援電影原聲帶",
+      "album_en": "Ad Astra OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Big My Secret",
+      "artist_zh": "麥可·尼曼",
+      "artist_en": "Michael Nyman",
+      "album_zh": "鋼琴師與她的情人電影原聲帶",
+      "album_en": "The Piano OST",
+      "lyric_time": "11:12",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 4,
+      "title": "The Heart Asks Pleasure First +",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "A Bed Of Ferns、The Fling",
+      "artist_zh": "",
+      "artist_en": "The Promise",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Rowing",
+      "artist_zh": "約翰·約翰森",
+      "artist_en": "Jóhann Jóhannsson",
+      "album_zh": "愛的萬物論電影原聲",
+      "album_en": "The Theory Of Everything OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Kangaru",
+      "artist_zh": "約翰·約翰森",
+      "artist_en": "Jóhann Jóhannsson",
+      "album_zh": "異星入境電影原聲帶",
+      "album_en": "Arrival OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Opening、Truman Sleeps",
+      "artist_zh": "菲利普·葛拉斯",
+      "artist_en": "Philip Glass",
+      "album_zh": "楚門的世界電影原聲帶",
+      "album_en": "The Truman Show OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "The Beginning",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Tearing Herself Away",
+      "artist_zh": "菲利普·葛拉斯",
+      "artist_en": "Philip Glass",
+      "album_zh": "時時刻刻電影原聲帶",
+      "album_en": "The Hours OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Morning Passages",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "First View Of Tokyo、Council Of War",
+      "artist_zh": "RADWIMPS",
+      "artist_en": "RADWIMPS",
+      "album_zh": "你的名字電影原聲帶",
+      "album_en": "Your Name OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 672.632,
+      "track": 2,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

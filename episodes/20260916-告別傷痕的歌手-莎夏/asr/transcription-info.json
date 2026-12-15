@@ -1,0 +1,47 @@
+{
+  "file": "20260916星夜狂想曲-「告別傷痕的歌手-莎夏」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2499.62,
+  "elapsed_sec": 96.3,
+  "rtf": 0.0385,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7607.0,
+      "delta_mb": 7493.0
+    }
+  },
+  "segments": 290,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 85,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 101,
+    "min_dur": 0.24,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2323.7
+    ]
+  },
+  "full_stats": {
+    "cues": 286,
+    "min_dur": 0.03,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2448.0
+    ]
+  },
+  "wall_sec": 109.7,
+  "generated_at": "2026-12-11 09:51:18"
+}

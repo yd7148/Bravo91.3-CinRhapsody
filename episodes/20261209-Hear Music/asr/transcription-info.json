@@ -1,0 +1,47 @@
+{
+  "file": "20261209星夜狂想曲-「Hear Music」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3457.94,
+  "elapsed_sec": 97.22,
+  "rtf": 0.0281,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 8395.0,
+      "delta_mb": 8281.0
+    }
+  },
+  "segments": 234,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 801,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 124,
+    "min_dur": 0.56,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      3168.5
+    ]
+  },
+  "full_stats": {
+    "cues": 229,
+    "min_dur": 0.08,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      3168.5
+    ]
+  },
+  "wall_sec": 125.0,
+  "generated_at": "2026-12-11 09:30:08"
+}

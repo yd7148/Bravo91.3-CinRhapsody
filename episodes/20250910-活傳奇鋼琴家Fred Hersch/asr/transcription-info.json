@@ -1,0 +1,47 @@
+{
+  "file": "20250910星夜狂想曲-「活傳奇鋼琴家Fred Hersch」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3317.74,
+  "elapsed_sec": 52.6,
+  "rtf": 0.0159,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 8189.0,
+      "delta_mb": 4666.0
+    }
+  },
+  "segments": 137,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 92,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 136,
+    "min_dur": 0.28,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2978.2
+    ]
+  },
+  "full_stats": {
+    "cues": 135,
+    "min_dur": 0.28,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2978.2
+    ]
+  },
+  "wall_sec": 66.4,
+  "generated_at": "2026-12-11 11:16:21"
+}

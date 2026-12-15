@@ -1,0 +1,47 @@
+{
+  "file": "20250618星夜狂想曲-「另類的ARTPOP」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3146.86,
+  "elapsed_sec": 58.5,
+  "rtf": 0.0186,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7775.0,
+      "delta_mb": 7650.0
+    }
+  },
+  "segments": 134,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 84,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 99,
+    "min_dur": 0.04,
+    "max_dur": 6.12,
+    "span": [
+      21.3,
+      2934.4
+    ]
+  },
+  "full_stats": {
+    "cues": 128,
+    "min_dur": 0.04,
+    "max_dur": 7.64,
+    "span": [
+      21.3,
+      2963.5
+    ]
+  },
+  "wall_sec": 72.1,
+  "generated_at": "2026-12-11 11:36:06"
+}

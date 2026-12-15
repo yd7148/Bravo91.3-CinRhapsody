@@ -1,0 +1,127 @@
+{
+  "date": "20251029",
+  "theme": "Magical Night",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29091",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29091",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251029星夜狂想曲-「Magical Night」",
+    "program_line": "李欣芸 - 20251029星夜狂想曲-「Magical Night」 10/29 星夜狂想曲「Magical Night」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251029-Magical Night"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，這個月底就快要萬聖節了吧？每年這個時候呢，我發現有很多喜歡cosplay的啦，喜歡帶小朋友去遊行啊，大家靈感都爆發哦。尤其是天母，我以前住天母，哇，這個萬聖節的時候可是滿坑滿谷的小朋友跟大人都出來party了哈。然後每一個人造型都是呃一些這個骷髏頭啊、超人啊、蝙蝠俠，很可愛的小朋友們。嗯，我們今天來聽一些比較奇幻，呃，這個有魔法式的這種音樂好了，來助興一下。呃，Magical Night今天想要播的呃這些音樂呢，有些是出現在電影當中啊，那有歌曲也有配樂。好，一提到這個奇幻主題，哈，或是這種魔法系列的電影的配樂，你會想到哪幾部片呢？哈，我自己很喜歡蒐集這個電影配樂，但是呢，特別有這樣子啊奇幻色彩的，尤其是這個 Tim Burton 哈，這個導演，嗯，他常常跟一個配樂大師叫做 Danny Elfman 哈，兩個人一起合作，這也是導演加上配樂的最佳拍檔哈，因為他們兩個人因為合作過，就票房啊…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Main Titles＋The Wedding Song",
+      "artist_zh": "丹尼·艾夫曼",
+      "artist_en": "Danny Elfman",
+      "album_zh": "地獄新娘原聲帶",
+      "album_en": "Corpse Bride OST",
+      "lyric_time": "06:14",
+      "lyrics_excerpt": "We could just have a wedding.He says we will stand beside.And we will defend our one and only love"
+    },
+    {
+      "n": 2,
+      "title": "Alice’s Theme",
+      "artist_zh": "丹尼·艾夫曼",
+      "artist_en": "Danny Elfman",
+      "album_zh": "魔境夢遊原聲帶",
+      "album_en": "Alice in Wonderland OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Wednesday Main Titles＋The End…?",
+      "artist_zh": "丹尼·艾夫曼",
+      "artist_en": "Danny Elfman",
+      "album_zh": "星期三戲劇原聲帶",
+      "album_en": "Wednesday OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Kidnap The Sandy Claws",
+      "artist_zh": "丹尼·艾夫曼",
+      "artist_en": "Danny Elfman",
+      "album_zh": "聖誕夜驚魂電影原聲帶",
+      "album_en": "The Nightmare Before Christmas OST",
+      "lyric_time": "20:51",
+      "lyrics_excerpt": "I want to do it. Let's draw straws.Jack said we should work together. Three of a kind. Birds of a feather. Now and forev…"
+    },
+    {
+      "n": 5,
+      "title": "Galinda Becomes Glinda",
+      "artist_zh": "約翰·包威爾",
+      "artist_en": "John Powell",
+      "album_zh": "魔法壞女巫 原聲帶",
+      "album_en": "Wicked OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Test Drive＋Romantic Flight",
+      "artist_zh": "約翰·包威爾",
+      "artist_en": "John Powell",
+      "album_zh": "馴龍高手 原聲帶",
+      "album_en": "How To Train Your Dragon OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Leaps Of Faith",
+      "artist_zh": "詹姆斯·紐頓·霍華",
+      "artist_en": "James Newton Howard",
+      "album_zh": "魔法褓母麥克菲電影原聲帶",
+      "album_en": "Nanny McPhee Returns OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Underwater Kiss + Overflow of Water",
+      "artist_zh": "亞歷山大·戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "水底情深電影原聲帶",
+      "album_en": "The Shape of Water OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Only the Beginning of The Adventure",
+      "artist_zh": "哈利·葛瑞森-威廉斯",
+      "artist_en": "Harry Gregson-Williams",
+      "album_zh": "納尼亞傳奇：獅子·女巫·魔衣櫥 原聲帶",
+      "album_en": "The Chronics of Narnia: The Lion, The Witch and the Wardrobe OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 374.904,
+      "track": 0,
+      "text": "We could just have a wedding.He says we will stand beside.And we will defend our one and only love."
+    },
+    {
+      "start": 1251.704,
+      "track": 3,
+      "text": "I want to do it. Let's draw straws.Jack said we should work together. Three of a kind. Birds of a feather. Now and forev…"
+    }
+  ]
+}

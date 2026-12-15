@@ -1,0 +1,277 @@
+{
+  "date": "20261028",
+  "theme": "Café De Flore",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30514",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30514",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261028星夜狂想曲-「Café De Flore 」",
+    "program_line": "李欣芸 - 20261028星夜狂想曲-「Café De Flore 」 10/28 星夜狂想曲「Café De Flore 」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261028-Café De Flore"
+  },
+  "summary": "你現在收聽的是FM九一點三《星夜狂想曲》，我是李欣芸。好，我們今天來聽什麼呢？我突然在整理我的CD的時候，發現了一張唱片，而且呢，這勾起了我的回憶。哈，呃，就是我在歐洲，在法國旅行的時候，呃，大家都聽過花神咖啡館嗎？這個鼎鼎大名的咖啡店，曾經有很多的法國的文豪，哈，他們都是很喜歡待在這個咖啡店裡頭談天談地，然後就呃有了一些鉅作。跑出來，好，這個花神咖啡館也是大家觀光客想要去拜訪巴黎的時候的一個必訪的景點吧，好，怎麼會一間咖啡店有名到就是你要去拜訪巴黎的時候一定要去看的？的確，呃，它代表了巴黎，代表了法國，而且呢，在這裡產生了很多的文學、藝術、呃，音樂等等的。所以我在拜訪這個花神咖啡館的時候，當然也忍不住要帶回來他們的專輯CD，在國外非常流行哈，就是知名的店家或是旅館啊，他們有時候就會自己發行呃一個合輯，一個他們的選樂。那當然你在咖啡店裡頭，不僅是要有好的味覺、好的嗅覺，當然你的聽覺也必須要照顧到哦。這個其實呃，歐洲人他們非常的重…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Paris Combo -Señor",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "Café De Flore (Rendez-Vous À Saint-Germain-Des-Prés)",
+      "album_en": "",
+      "lyric_time": "02:42",
+      "lyrics_excerpt": "J'étais dans mon.Frappe.El que.Je suis.Café De Flore.Masson.Il était maçon.Il avait les mains tendres.Il passons, il m'a…"
+    },
+    {
+      "n": 2,
+      "title": "Serge Gainsbourg- Black Trombone",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "10:59",
+      "lyrics_excerpt": "Bass on me.Some.Como si fuera esta noche en la última vez.Bass a me.Hey.Que tengo.But.This.Be somebody.Besame.Just.Como …"
+    },
+    {
+      "n": 3,
+      "title": "Diana Krall- Besame Mucho",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Yuri Buenaventura-L’Eau À La Bouche",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Anna Karina- Petite Lola",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Lakasha- I Feel Blue",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Nery- Les Amants",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Nicoletta- Où Es-Tu Passé Mon Saint-Germain-Des-Prés?",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Brigitte Bardot- Les Hommes Endormis",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Julien Baer- La Folie Douce",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Isabelle Aubret- Il N'Y A Plus D'Abonné Au Numéro Que Vous Avez Demandé",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Nana Mouskouri Et、Michel Legrand -Quand On S'Aime",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "31:42",
+      "lyrics_excerpt": "Passé.Mont Saint Germain.Deeply.Non, rien ne peut plus.Masque tes yeux.You see.Quand te lumière.Hmm.Concert.Café De Flor…"
+    },
+    {
+      "n": 13,
+      "title": "Nina Simone- Tomorrow Is My Turn (L'Amour C'Est Comme Un Jour)",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "48:28",
+      "lyrics_excerpt": "I may reach for the stars. Others will end behind bars.What the future has in store, no one ever knows.As before.Yet we …"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 162.52,
+      "track": 0,
+      "text": "J'étais dans mon.Frappe.El que.Je suis.Café De Flore.Masson.Il était maçon.Il avait les mains tendres.Il passons, il m'a…"
+    },
+    {
+      "start": 259.8,
+      "track": null,
+      "text": "Je m'agace.Café De Flore.Faut que je m'agace.Que je."
+    },
+    {
+      "start": 300.856,
+      "track": null,
+      "text": "J'ai.Dum da ba dum da ba da ba dum da ba dum da ba dum da ba da ba dum da.L'amour.Everyday, everyday.J'ai."
+    },
+    {
+      "start": 416.76,
+      "track": 1,
+      "text": "Black.On board.No tone.Look.Bon.Iona.I'm a thorn.Bayonne.Don't."
+    },
+    {
+      "start": 471.192,
+      "track": null,
+      "text": "Café De Flore.Donna.So."
+    },
+    {
+      "start": 659.192,
+      "track": 1,
+      "text": "Bass on me.Some.Como si fuera esta noche en la última vez.Bass a me.Hey.Que tengo.But.This.Be somebody.Besame.Just.Como …"
+    },
+    {
+      "start": 902.008,
+      "track": null,
+      "text": "A guitar.Café De Flore.State.Como si fuera esta noche la última."
+    },
+    {
+      "start": 948.6,
+      "track": null,
+      "text": "Perdere le spore."
+    },
+    {
+      "start": 1109.912,
+      "track": 1,
+      "text": "Tu te m'as voix, écoute.Écoute mon cœur qui bat, le cèdre vert.J'étais confiant, j'étais sans captive, j'étais docile.Ca…"
+    },
+    {
+      "start": 1157.592,
+      "track": null,
+      "text": "Que c'est.Café De Flore.Bien."
+    },
+    {
+      "start": 1213.944,
+      "track": null,
+      "text": "Café De Flore.Trust."
+    },
+    {
+      "start": 1247.224,
+      "track": null,
+      "text": "來聽也是非常知名的這個法國的女歌手 Anna Karina 好所帶來的 Petite Lola。Je pense à toi.Voir rouler contre un.Sur le boulevard Saint-Germain.Traî…"
+    },
+    {
+      "start": 1884.824,
+      "track": 11,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1902.616,
+      "track": 11,
+      "text": "Passé.Mont Saint Germain.Deeply.Non, rien ne peut plus.Masque tes yeux.You see.Quand te lumière.Hmm.Concert.Café De Flor…"
+    },
+    {
+      "start": 2001.368,
+      "track": null,
+      "text": "Mont Saint Germain.The blue.Jeunesse."
+    },
+    {
+      "start": 2097.592,
+      "track": null,
+      "text": "Yeah.Deux zéro.Et de nous lire.Abandonée.Café De Flore.Une façon déserte en nos vies.Ils ont tous les mêmes manières.Les…"
+    },
+    {
+      "start": 2229.528,
+      "track": null,
+      "text": "These.Avec des.De sourire.Nous les.On les inquiète, on les guette, on les guette.Sam."
+    },
+    {
+      "start": 2330.104,
+      "track": null,
+      "text": "It's a mess.Faisant tout toujours trop vite.Je voudrais encore te retenir.Je sais qu'il faut en finir.Nos histoires d'am…"
+    },
+    {
+      "start": 2387.032,
+      "track": null,
+      "text": "To.De ton.Mais rien à faire, tu me résistes.To make you feel alive.With this.histoire d'amour.Una vista.Sourire et puis …"
+    },
+    {
+      "start": 2455.128,
+      "track": null,
+      "text": "Oh, je vous pardonne.Telefon.Il n'y a plus d'abonnés au numéro que vous avez demandé.Croyez-vous?Faisant ainsi.Mon numér…"
+    },
+    {
+      "start": 2590.264,
+      "track": 11,
+      "text": "She.Café De Flore.Passer l'été.I don't know."
+    },
+    {
+      "start": 2638.648,
+      "track": null,
+      "text": "So."
+    },
+    {
+      "start": 2888.6,
+      "track": 12,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2908.408,
+      "track": 12,
+      "text": "I may reach for the stars. Others will end behind bars.What the future has in store, no one ever knows.As before.Yet we …"
+    }
+  ]
+}

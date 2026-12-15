@@ -1,0 +1,177 @@
+{
+  "date": "20260610",
+  "theme": "心肝寶貝",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29960",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29960",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260610星夜狂想曲-「心肝寶貝」",
+    "program_line": "李欣芸 - 20260610星夜狂想曲-「心肝寶貝」 06/10 星夜狂想曲「心肝寶貝」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260610-心肝寶貝"
+  },
+  "summary": "聽眾朋友好，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。哇，炎炎夏日快到了，大家有沒有什麼計劃呢？哈，通常暑假一到，我就會覺得，哎呀，年輕人就會很想到南部或是到海邊去走走。好，今天呢，我要來介紹一場在橫春的演唱會。好，如果炎熱的夏天還沒有什麼計劃的話呢，今天聽了我這一集，說不定呢，你可以計劃一個小旅行到橫春，好，到墾丁去玩玩，去走走。那我常常跟朋友在聊天，發現其實我們天龍國的很多朋友都還沒有去過墾丁。哎，會不會我們聽眾朋友有人的，就是活動範圍哈，好像不會到遙遠的地方。呃，不過肯定的確是我們臺灣，我自己覺得海岸線最漂亮，天空也是最乾淨的地方。嗯，今天要介紹的呢是七月十一號跟十二號，好，曹雅文呢即將會在橫春這個文化中心的劇場館舉行兩場的演唱會。好，那首先我們先來聽聽曹雅文的歌聲好了。或許有些聽眾朋友如果不常聽這個臺語歌的話，可能會對他的呃嗓音有點陌生嗎？其實他是已經得到我們金曲獎的這個臺語歌後哦。我們先來欣賞他所帶來的思念的歌。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "思念的歌",
+      "artist_zh": "曹雅雯",
+      "artist_en": "Olivia Tsao",
+      "album_zh": "思念的歌",
+      "album_en": "a song of missing",
+      "lyric_time": "09:50",
+      "lyrics_excerpt": "What.In the night"
+    },
+    {
+      "n": 2,
+      "title": "若是明仔載",
+      "artist_zh": "曹雅雯",
+      "artist_en": "Olivia Tsao",
+      "album_zh": "自本",
+      "album_en": "tsu-pun",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "鹹汫",
+      "artist_zh": "曹雅雯",
+      "artist_en": "Olivia Tsao",
+      "album_zh": "自本",
+      "album_en": "tsu-pun",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "風聲人影",
+      "artist_zh": "曹雅雯《零日攻擊》影集主題曲",
+      "artist_en": "Olivia Tsao《Zero Day Attack》Theme Song",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "想要彈同調",
+      "artist_zh": "鳳飛飛",
+      "artist_en": "Fong Fei-fei",
+      "album_zh": "想要彈同調最精選",
+      "album_en": "想要彈同調最精選",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "一個紅蛋",
+      "artist_zh": "鳳飛飛",
+      "artist_en": "Fong Fei-fei",
+      "album_zh": "鳳飛飛金賞輯8",
+      "album_en": "鳳飛飛金賞輯8",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "南都夜曲",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "白牡丹",
+      "artist_zh": "鳳飛飛",
+      "artist_en": "Fong Fei-fei",
+      "album_zh": "鳳飛飛台語最經典",
+      "album_en": "鳳飛飛台語最經典",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "心肝寶貝",
+      "artist_zh": "鳳飛飛",
+      "artist_en": "Fong Fei-fei",
+      "album_zh": "鳳飛飛歌唱生涯回憶錄特別收錄1",
+      "album_en": "鳳飛飛歌唱生涯回憶錄特別收錄1",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "流水年華",
+      "artist_zh": "鳳飛飛",
+      "artist_en": "Fong Fei-fei",
+      "album_zh": "花有情花有愛",
+      "album_en": "Flower Affectionate Love",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "想要跟你飛",
+      "artist_zh": "鳳飛飛",
+      "artist_en": "Fong Fei-fei",
+      "album_zh": "想要跟你飛精選",
+      "album_en": "想要跟你飛精選",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 247.192,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 590.232,
+      "track": 0,
+      "text": "What.In the night."
+    },
+    {
+      "start": 748.952,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 769.976,
+      "track": null,
+      "text": "But.Dilu."
+    },
+    {
+      "start": 2585.176,
+      "track": null,
+      "text": "Bang di kasi gin kong wapap."
+    },
+    {
+      "start": 2684.792,
+      "track": null,
+      "text": "Hear Music."
+    },
+    {
+      "start": 2705.976,
+      "track": null,
+      "text": "Can you run away?I'm your heart's true love."
+    },
+    {
+      "start": 2759.864,
+      "track": null,
+      "text": "Bang di kasi kain kung wadwat."
+    }
+  ]
+}

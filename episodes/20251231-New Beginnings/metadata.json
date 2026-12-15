@@ -1,0 +1,187 @@
+{
+  "date": "20251231",
+  "theme": "New Beginnings",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29353",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29353",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251231星夜狂想曲-「New Beginnings」",
+    "program_line": "李欣芸 - 20251231星夜狂想曲-「New Beginnings」 12/31 星夜狂想曲「New Beginnings」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251231-New Beginnings"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，很快二零二五就要即將結束了。今天晚上大家準備去哪裡跨年呢？呃，我也約了好朋友，晚一點呢，我們要一起吃飯，一起來送走這個非常精彩的這一年。然後呢，明天醒來就是新的一天，新的一年了。好，在今年的最後一天，我要來播一些什麼歌曲陪伴大家呢？呃，今天的歌曲我自己覺得非常精彩，好有非常呃亮麗的節奏的，好來慶祝這個新年。但是呢，也有一些溫馨的。歌曲可以陪伴我們回顧一下二零二五，你自己覺得最讓你難忘的事情是什麼呢？最讓你感動的事情是什麼？每年到了歲末年終的時候，我自己就會啊來回顧一下哈，然後我們也藉著聽這些歌的 moment，好好的把心情整理一下。好，我們首先先來播這個 Paramore 啊，來自於美國的搖滾樂團，呃，有兩首歌我都想要播給大家聽。這個 Paramore 是代表秘密情人的意思，哈，發文的意思。好，我們來欣賞第一首歌 Let's Hope。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Last Hope",
+      "artist_zh": "帕拉摩爾樂團",
+      "artist_en": "Paramore",
+      "album_zh": "帕拉摩爾",
+      "album_en": "Paramore",
+      "lyric_time": "02:19",
+      "lyrics_excerpt": "Push it out.I let go of.New Beginnings。Gotta let it.LetIt's just a spark.But it's enough.Keep me going.When it's dark.Ke…"
+    },
+    {
+      "n": 2,
+      "title": "Hard Times",
+      "artist_zh": "帕拉摩爾樂團",
+      "artist_en": "Paramore",
+      "album_zh": "笑容背後",
+      "album_en": "After Laugher",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "I’m With You",
+      "artist_zh": "艾微兒",
+      "artist_en": "Avril Lavigne",
+      "album_zh": "Let Go",
+      "album_en": "Let Go",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Daydreaming",
+      "artist_zh": "哈利·史泰爾斯",
+      "artist_en": "Harry Styles",
+      "album_zh": "哈利屋",
+      "album_en": "Harry’s House",
+      "lyric_time": "17:24",
+      "lyrics_excerpt": "Like you.New Beginnings"
+    },
+    {
+      "n": 5,
+      "title": "UP! 、Happier",
+      "artist_zh": "Fickle Friends",
+      "artist_en": "",
+      "album_zh": "Fickle Friends",
+      "album_en": "",
+      "lyric_time": "20:26",
+      "lyrics_excerpt": "Stars exist"
+    },
+    {
+      "n": 6,
+      "title": "Living My Best Life",
+      "artist_zh": "Jessie J",
+      "artist_en": "Jessie J",
+      "album_zh": "別用美好時光戲弄我",
+      "album_en": "Don’t Tease Me With A Good Time",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Flashlight",
+      "artist_zh": "Jessie J",
+      "artist_en": "Jessie J",
+      "album_zh": "歌喉讚2",
+      "album_en": "Pitch Perfect 2 Soundtrack",
+      "lyric_time": "29:40",
+      "lyrics_excerpt": "I'll be on my own, feeling frightened of the things that I don't know. When tomorrow comes, tomorrow comes, tomorrow com…"
+    },
+    {
+      "n": 8,
+      "title": "Make You Feel My Love",
+      "artist_zh": "愛黛兒",
+      "artist_en": "Adele",
+      "album_zh": "19",
+      "album_en": "19",
+      "lyric_time": "35:02",
+      "lyrics_excerpt": "When the.Blow.Your face.And the whole world is on.Okay.I could offer you.To make you feel.My love.When the evening shado…"
+    },
+    {
+      "n": 9,
+      "title": "Heal the World",
+      "artist_zh": "麥克傑克森",
+      "artist_en": "Michael Jackson",
+      "album_zh": "危險之旅",
+      "album_en": "Dangerous",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Earth Song",
+      "artist_zh": "麥克傑克森",
+      "artist_en": "Michael Jackson",
+      "album_zh": "他的歷史 昨日 今日 明日－第一輯",
+      "album_en": "History - Past,Present & Future Book 1",
+      "lyric_time": "46:14",
+      "lyrics_excerpt": "New Beginnings.Killing.Is there a time?What about all theSaid it was yours and mine.Did you ever stop to notice?Yet befo…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 139.576,
+      "track": 0,
+      "text": "Push it out.I let go of.New Beginnings。Gotta let it.LetIt's just a spark.But it's enough.Keep me going.When it's dark.Ke…"
+    },
+    {
+      "start": 756.216,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 775.0,
+      "track": null,
+      "text": "I'm standing on the bridge.I'm waiting in the dark.I thought that you'd be here by now.There's nothing but the rain.No f…"
+    },
+    {
+      "start": 1044.504,
+      "track": 3,
+      "text": "Like you.New Beginnings."
+    },
+    {
+      "start": 1226.072,
+      "track": 4,
+      "text": "Stars exist."
+    },
+    {
+      "start": 1780.312,
+      "track": 6,
+      "text": "I'll be on my own, feeling frightened of the things that I don't know. When tomorrow comes, tomorrow comes, tomorrow com…"
+    },
+    {
+      "start": 1843.96,
+      "track": null,
+      "text": "Shadows long.The mountains are.When the rain won't stop."
+    },
+    {
+      "start": 2102.264,
+      "track": 7,
+      "text": "When the.Blow.Your face.And the whole world is on.Okay.I could offer you.To make you feel.My love.When the evening shado…"
+    },
+    {
+      "start": 2399.064,
+      "track": 7,
+      "text": "There's a place in your heart, and I know that it is love.He was brighter than tomorrow.Try.I find there's no need to cr…"
+    },
+    {
+      "start": 2464.312,
+      "track": null,
+      "text": "There's a love that cannot.Love is strong. It only cares for joyful giving.I shall see.This bliss we cannot.Existing and…"
+    },
+    {
+      "start": 2774.136,
+      "track": 9,
+      "text": "New Beginnings.Killing.Is there a time?What about all theSaid it was yours and mine.Did you ever stop to notice?Yet befo…"
+    },
+    {
+      "start": 2836.664,
+      "track": null,
+      "text": "We've.Let you pledge your own.About.Is there a time?About all the.You set your mind.All the children dead from war.You e…"
+    }
+  ]
+}

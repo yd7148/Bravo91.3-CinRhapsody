@@ -1,0 +1,237 @@
+{
+  "date": "20260415",
+  "theme": "Good Songwriting",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29750",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29750",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260415星夜狂想曲-「Good Songwriting」",
+    "program_line": "李欣芸 - 20260415星夜狂想曲-「Good Songwriting」 04/15 星夜狂想曲「Good Songwriting」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260415-Good Songwriting"
+  },
+  "summary": "星夜狂想曲的聽眾，大家好，我是李欣芸。哇，最近我在學校上課嘛，所以有時候也會想要跟年輕的這些音樂人討論什麼是好的。Songwriting，好，那有時候會跟同學們討論說，哎，是先有詞還是先有曲啊？然後一首好歌的組成的元素或是魔力到底是在哪裡呢？大家都在寫歌，但是為什麼有一些歌就是會跳出來，就是會抓住我們的耳朵哈，very catchy，嗯，好像我們的耳朵聽了一遍兩遍，然後就被這個旋律或是被這個歌詞就吸引進去。所以今天呢，我挑了一些我自己覺得很好的Songwriting，哈，也就是這些歌，呃，其實不管歲月怎麼的流逝，還是會覺得哇，這首歌真的很雋永，很經典，陪伴我的好歌。所以呢，今天就挑了幾首大家聽聽看，好，也幫我鑑定一下這是不是一首好歌呢？嗯，好，呃，首先我先來介紹這個。在我心目當中，哈，呃，我常常跟同學說，呃，如果你要學音樂的話，呃，流行音樂，你要真的搞懂這個流行音樂的結構啊、編曲啊、 songwriting啊，其實你最好是玩團。…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "In My Life",
+      "artist_zh": "披頭四",
+      "artist_en": "The Beatles",
+      "album_zh": "橡皮靈魂",
+      "album_en": "Rubber Soul",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "She's Leaving Home",
+      "artist_zh": "披頭四",
+      "artist_en": "The Beatles",
+      "album_zh": "比伯軍曹寂寞芳心俱樂部",
+      "album_en": "Sgt. Pepper’s Lonely Hearts Club Band",
+      "lyric_time": "08:43",
+      "lyrics_excerpt": "Silently closing her bedroom door.Leave.The note that she hoped would say more. She goes downstairs to the kitchen, clut…"
+    },
+    {
+      "n": 3,
+      "title": "Imagine",
+      "artist_zh": "約翰·藍儂",
+      "artist_en": "John Lennon",
+      "album_zh": "Imagine",
+      "album_en": "Imagine",
+      "lyric_time": "17:20",
+      "lyrics_excerpt": "My"
+    },
+    {
+      "n": 4,
+      "title": "Wind Beneath My Wings",
+      "artist_zh": "貝蒂·蜜勒",
+      "artist_en": "Bette Midler",
+      "album_zh": "情比姊妹身原聲帶",
+      "album_en": "Beaches (Original Soundtrack Recording",
+      "lyric_time": "21:18",
+      "lyrics_excerpt": "So I.Stand on.To walk on stormy seas"
+    },
+    {
+      "n": 5,
+      "title": "You Raise Me Up",
+      "artist_zh": "秘密花園",
+      "artist_en": "Secret Garden",
+      "album_zh": "Once in a Red Moon》",
+      "album_en": "Once in a Red Moon",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "BIRDS OF A FEATHER",
+      "artist_zh": "怪奇比莉",
+      "artist_en": "Billie Eilish",
+      "album_zh": "溫柔重擊",
+      "album_en": "Hit Me Hard and Soft",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Both Sides Now",
+      "artist_zh": "瓊妮·蜜雪兒",
+      "artist_en": "Joni Mitchell",
+      "album_zh": "Live Radio Broadcasts",
+      "album_en": "Live Radio Broadcasts",
+      "lyric_time": "28:56",
+      "lyrics_excerpt": "Johnny Mitchell. Both sides now.Moons in June.And Ferris wheel.The dizzy, dancing way that you feel.As every.A fairy tal…"
+    },
+    {
+      "n": 8,
+      "title": "The Sound Of Silence",
+      "artist_zh": "賽門與葛芬柯",
+      "artist_en": "Simon & Garfunkel",
+      "album_zh": "週三凌晨三點",
+      "album_en": "Wednesday Morning, 3 A.M.",
+      "lyric_time": "34:17",
+      "lyrics_excerpt": "Narrow streets of cobblestone.With a halo of a street lamp.I turn my collar to the cold and damp.When my eyes were stare…"
+    },
+    {
+      "n": 9,
+      "title": "Hallelujah",
+      "artist_zh": "K.D. lang",
+      "artist_en": "",
+      "album_zh": "Hymns of the 49th Parallel",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Blowin' In The Wind",
+      "artist_zh": "巴布·狄倫",
+      "artist_en": "Bob Dylan",
+      "album_zh": "Finjan Club 1962",
+      "album_en": "Finjan Club 1962",
+      "lyric_time": "43:08",
+      "lyrics_excerpt": "Answer, my friend.Is blowing in the wind.The answer is blowing in the wind.Yes, and how many years can a mountain exist?…"
+    },
+    {
+      "n": 11,
+      "title": "Make You Feel My Love",
+      "artist_zh": "巴布·狄倫",
+      "artist_en": "Bob Dylan",
+      "album_zh": "Time Out of Mind",
+      "album_en": "Time Out of Mind",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Make You Feel My Love",
+      "artist_zh": "愛黛兒",
+      "artist_en": "Adele",
+      "album_zh": "19",
+      "album_en": "19",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 260.408,
+      "track": null,
+      "text": "In my life."
+    },
+    {
+      "start": 371.064,
+      "track": null,
+      "text": "Good songwriting."
+    },
+    {
+      "start": 523.736,
+      "track": 1,
+      "text": "Silently closing her bedroom door.Leave.The note that she hoped would say more. She goes downstairs to the kitchen, clut…"
+    },
+    {
+      "start": 1040.28,
+      "track": 2,
+      "text": "My."
+    },
+    {
+      "start": 1278.264,
+      "track": 3,
+      "text": "So I.Stand on.To walk on stormy seas."
+    },
+    {
+      "start": 1736.344,
+      "track": 6,
+      "text": "Johnny Mitchell. Both sides now.Moons in June.And Ferris wheel.The dizzy, dancing way that you feel.As every.A fairy tal…"
+    },
+    {
+      "start": 1892.792,
+      "track": null,
+      "text": "Lives you lose.I recall.I really don't know life.Hello."
+    },
+    {
+      "start": 1927.672,
+      "track": null,
+      "text": "I recall.I really don't know life."
+    },
+    {
+      "start": 2057.912,
+      "track": 7,
+      "text": "Narrow streets of cobblestone.With a halo of a street lamp.I turn my collar to the cold and damp.When my eyes were stare…"
+    },
+    {
+      "start": 2318.2,
+      "track": 7,
+      "text": "You saw her bathing on the roof.A beauty.Oh.Tied you to a kitchen chair. She broke your throne and cut your hair."
+    },
+    {
+      "start": 2352.12,
+      "track": 7,
+      "text": "Hallelujah."
+    },
+    {
+      "start": 2370.936,
+      "track": 7,
+      "text": "I've seen this room and I've walked the floor.Used to live alone.But I've seen your flag on the Marble Arch. Our love.Go…"
+    },
+    {
+      "start": 2428.504,
+      "track": null,
+      "text": "A God above.Good songwriting.Not a cry that you hear at night. It's not someone.Good songwriting."
+    },
+    {
+      "start": 2588.536,
+      "track": 9,
+      "text": "Answer, my friend.Is blowing in the wind.The answer is blowing in the wind.Yes, and how many years can a mountain exist?…"
+    },
+    {
+      "start": 2837.912,
+      "track": 9,
+      "text": "Where you belong.So hungry."
+    },
+    {
+      "start": 2864.472,
+      "track": 9,
+      "text": "Feel."
+    },
+    {
+      "start": 3007.096,
+      "track": 9,
+      "text": "When the rain.Blowing.Your face.And the whole world is on.I could offer you.To make you feel.When the evening shadows an…"
+    },
+    {
+      "start": 3074.968,
+      "track": null,
+      "text": "No doubt in my mind.Belong.Good songwriting."
+    }
+  ]
+}

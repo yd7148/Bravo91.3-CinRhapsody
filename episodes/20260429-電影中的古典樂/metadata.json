@@ -1,0 +1,122 @@
+{
+  "date": "20260429",
+  "theme": "電影中的古典樂",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29825",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29825",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260429星夜狂想曲-「電影中的古典樂」",
+    "program_line": "李欣芸 - 20260429星夜狂想曲-「電影中的古典樂」 04/29 星夜狂想曲「電影中的古典樂」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260429-電影中的古典樂"
+  },
+  "summary": "聽眾朋友，晚安！我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。今天為大家選的曲目呢，是來自於電影當中的古典音樂。嗯，我們都知道有很多的電影配樂是這個量身定做的啊，也就是導演呢邀請這個作曲家，有時候哦我很喜歡 Hans Zimmer 的音樂，我很喜歡 John Williams，就請他呢為我的電影哈來操刀，專門寫一段音樂。但是呢，我們常看電影，有時候聽眾朋友有沒有發現，其實也常常聽到一些哎很熟悉的旋律哦，原來是出自於這個莫扎特的作品或者是貝多芬的作品，也是我們兒時能想的古典樂章，居然也被這些導演哦可能太喜愛這些片段，而且跟他的電影。扣到劇情啊，或是說覺得很適合，所以有時候我們在觀賞電影的時候，也會聽到一些我們熟悉的古典旋律。那今天我就挑了幾部片，呃，當中的音樂我都覺得哇，以前就很喜歡的樂章，但是配上了電影以後，又覺得哇，怎麼這麼的貼切？哈，這個貝多芬跟莫扎特以前就曾經寫下來的旋律。好，呃，節目一開始我想要播給大家的是蓋希文的《藍色狂想…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "藍色狂想曲",
+      "artist_zh": "喬治・蓋希文",
+      "artist_en": "George Gershwin",
+      "album_zh": "曼哈頓電影原聲帶",
+      "album_en": "Manhattan OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "A大調單簧管協奏曲 第二樂章",
+      "artist_zh": "莫札特",
+      "artist_en": "Wolfgang Amadeus Mozart",
+      "album_zh": "遠離非洲電影原聲帶",
+      "album_en": "Out of Africa OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Candide: Overture",
+      "artist_zh": "李奧納德·伯恩斯坦",
+      "artist_en": "Leonard Bernstein",
+      "album_zh": "大師風華電影原聲帶",
+      "album_en": "Maestro OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "E小調大提琴協奏曲 第一樂章",
+      "artist_zh": "愛德華·艾爾加",
+      "artist_en": "Edward Elgar",
+      "album_zh": "無情荒地有琴天電影原聲帶",
+      "album_en": "Hilary and Jackie OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Lucia di lammermoor＋The Diva Dance",
+      "artist_zh": "艾瑞克·塞拉",
+      "artist_en": "Eric Serra",
+      "album_zh": "第五元素電影原聲帶",
+      "album_en": "Le Cinquième Élément OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "升C小調夜曲",
+      "artist_zh": "蕭邦",
+      "artist_en": "Frederic Chopin",
+      "album_zh": "戰地琴人電影原聲帶",
+      "album_en": "The Pianst OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "聖母頌",
+      "artist_zh": "舒伯特",
+      "artist_en": "Franz Schubert",
+      "album_zh": "幻想曲電影原聲帶",
+      "album_en": "Fantasia OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "The Belt of Faith",
+      "artist_zh": "鄭在日",
+      "artist_en": "jung jaeil",
+      "album_zh": "寄生上流電影原聲帶",
+      "album_en": "Parasite OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "第七號交響曲第二樂章",
+      "artist_zh": "貝多芬",
+      "artist_en": "Ludwig van Beethoven",
+      "album_zh": "王者之聲：宣戰時刻電影原聲帶",
+      "album_en": "The King’s Speech OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 2108.856,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

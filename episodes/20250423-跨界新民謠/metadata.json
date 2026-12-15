@@ -1,0 +1,147 @@
+{
+  "date": "20250423",
+  "theme": "跨界新民謠",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28380",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28380",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250423星夜狂想曲-「跨界新民謠」",
+    "program_line": "李欣芸 - 20250423星夜狂想曲-「跨界新民謠」 04/23 星夜狂想曲「跨界新民謠」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250423-跨界新民謠"
+  },
+  "summary": "現在收聽的是《星夜狂想曲》，我是李欣芸。哇，我準備了什麼樣的音樂要來陪伴你們呢？呃，今天我想首先先來播一個 Pat Metheny，這是大家都很熟知的這個吉他手。好，也有人說他是吉他之神。哈，呃，除了這個 Eric Clapton 以外呢，如果你有學過電吉他，哈， acoustic guitar 木吉他，你應該會知道 Pat Metheny 是一個比較走這個 fusion 跨界路線的。好，今天首先要來介紹的這張專輯呢，我非常的喜愛，而且呢，我覺得應該很少聽眾哈會知道這張專輯，因為它畢竟比較冷門一點。但是為什麼我覺得今天一開頭呢，想要來介紹這個？因為這個女生呢，這個歌手她的名字叫做 Anna Maria，她是波蘭籍的。好，我們在節目當中應該比較少。播過波蘭的音樂吧，這個民謠好，呃，播這個波蘭大概就只有肖邦吧，感覺上波蘭是一個呃離臺灣蠻遙遠的國家，好，我們也比較不那麼熟悉，好，但是呢，波蘭的確造就了，你看像像肖邦這樣子的音樂家、作曲…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Here Comes The Silent Dusk",
+      "artist_zh": "派特・麥席尼、安娜·瑪莉亞·約佩克",
+      "artist_en": "Pat Metheny & Anna Maria Jopek",
+      "album_zh": "如癡如醉",
+      "album_en": "Upojenie",
+      "lyric_time": "21:53",
+      "lyrics_excerpt": "Recall.Hear Music"
+    },
+    {
+      "n": 2,
+      "title": "So May It May Secretly Begin",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Whiteness",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Tell Her You Saw Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Black Words",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Drifting On The Water",
+      "artist_zh": "香清、阮黎",
+      "artist_en": "Huong Thanh & Nguyên Lê",
+      "album_zh": "Fragile Beauty",
+      "album_en": "Fragile Beauty",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Weaving & Awaiting",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Faithfulness",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Plantation Song",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "The Five Calls Of The Night",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 925.688,
+      "track": null,
+      "text": "Tell her you saw me."
+    },
+    {
+      "start": 1313.24,
+      "track": 0,
+      "text": "Recall.Hear Music."
+    },
+    {
+      "start": 1452.632,
+      "track": null,
+      "text": "I just."
+    },
+    {
+      "start": 2309.848,
+      "track": null,
+      "text": "Night."
+    }
+  ]
+}

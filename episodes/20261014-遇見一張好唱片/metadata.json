@@ -1,0 +1,127 @@
+{
+  "date": "20261014",
+  "theme": "遇見一張好唱片",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30473",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30473",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261014星夜狂想曲-「遇見一張好唱片」",
+    "program_line": "李欣芸 - 20261014星夜狂想曲-「遇見一張好唱片」 10/14 星夜狂想曲「遇見一張好唱片」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261014-遇見一張好唱片"
+  },
+  "summary": "聽眾朋友，晚安！我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。嗯，前一陣子我去高雄出差，好，那就因為我有三年的時間都住在高雄，在工作嘛，所以呢也認識很多當地的朋友。那有時候，呃，因為有一些事情要去辦吶，或是去看音樂會，就會呃趁機哈回去拜訪一下我的老朋友們。好，那我這位朋友呢叫James，他很可愛哦，在高雄開了一間呃唱片行。好，現在我知道有很多年輕世代其實是不喜歡聽唱片，因為很麻煩，又要堆很多地方，然後也不一定有這個黑膠唱片機。但是呢，這個James他就是這個本格派的哈，在高雄開了一間叫做愛比路唱片。嗯，這個。Abbey Road，當然，如果你有聽 Beatles 的歌曲，你一定知道 Abbey Road 哈啊，在英國的這個錄音室，所以呢，嗯，這個 James 他就用這個 Abbey Road 來作為他的唱片行的名字。好，那我這次下去高雄呢，就也去他的店裡坐坐哈，一方面探望一下我的老朋友 James，當然呢，呃，重點也是去逛逛他的唱片…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Your Feet's Too Big",
+      "artist_zh": "漢克・瓊斯、雷・布朗、吉米·史密斯",
+      "artist_en": "Hank Jones, Ray Brown and Jimmie Smith",
+      "album_zh": "Jones-Brown-Smith",
+      "album_en": "Jones-Brown-Smith",
+      "lyric_time": "24:45",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 2,
+      "title": "Dancing on the Ceiling",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "My Ship",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Spring Is Here",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Rockin' in Rhythm",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Bags' Groove",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Alone Together",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "36:04",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 8,
+      "title": "The Girl Next Door",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "The Girl Next Door",
+      "artist_zh": "韋斯・蒙哥梅里",
+      "artist_en": "Wes Montgomery",
+      "album_zh": "Pretty Blue [2-fer]",
+      "album_en": "Pretty Blue [2-fer]",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 1485.304,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2164.856,
+      "track": 6,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

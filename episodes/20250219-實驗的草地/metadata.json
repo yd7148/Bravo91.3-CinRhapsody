@@ -1,0 +1,137 @@
+{
+  "date": "20250219",
+  "theme": "實驗的草地",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28164",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28164",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250219星夜狂想曲-「實驗的草地」",
+    "program_line": "李欣芸 - 20250219星夜狂想曲-「實驗的草地」 02/19 星夜狂想曲「實驗的草地」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250219-實驗的草地"
+  },
+  "summary": "歡迎收聽今晚的星夜狂想曲，我是李欣芸。好久沒有聽後搖滾了，我們今天來呃聆聽幾位樂團跟歌手，都是我這個 playlist 時常出現的好樂團。首先來聽的是 The Sea and Cake，呃，海與蛋糕樂團來自於芝加哥 Four Corners。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Four Corners",
+      "artist_zh": "海與蛋糕樂團",
+      "artist_en": "The Sea and Cake",
+      "album_zh": "臥室",
+      "album_en": "One Bedroom",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Afternoon Speaker",
+      "artist_zh": "海與蛋糕樂團",
+      "artist_en": "The Sea and Cake",
+      "album_zh": "Oui",
+      "album_en": "Oui",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Green Green Grass Of Tunnel",
+      "artist_zh": "múm",
+      "artist_en": "",
+      "album_zh": "Finally We Are No One",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "We Have a Maps of the Piano",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Hi Chaos",
+      "artist_zh": "Mogwai",
+      "artist_en": "",
+      "album_zh": "The Bad Fire",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Take Me Somewhere Nice",
+      "artist_zh": "Mogwai",
+      "artist_en": "",
+      "album_zh": "Rock Action",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Pacific Theme",
+      "artist_zh": "崩世光景",
+      "artist_en": "Broken Social Scene",
+      "album_zh": "You Forgot It in People",
+      "album_en": "You Forgot It in People",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Percolator",
+      "artist_zh": "立體聲實驗室",
+      "artist_en": "Stereolab",
+      "album_zh": "Emperor Tomato Ketchup",
+      "album_en": "Emperor Tomato Ketchup",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Captain Easychord",
+      "artist_zh": "立體聲實驗室",
+      "artist_en": "Stereolab",
+      "album_zh": "Sound-Dust",
+      "album_en": "Sound-Dust",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Miss Modular",
+      "artist_zh": "立體聲實驗室",
+      "artist_en": "Stereolab",
+      "album_zh": "Serene Velocity",
+      "album_en": "Serene Velocity",
+      "lyric_time": "48:40",
+      "lyrics_excerpt": "(無歌詞文字)"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 2348.632,
+      "track": null,
+      "text": "That's it.Je suis très fatiguée, mais beaucoup moins.Naviguer une direction."
+    },
+    {
+      "start": 2920.376,
+      "track": 9,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

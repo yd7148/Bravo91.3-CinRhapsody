@@ -1,0 +1,47 @@
+{
+  "file": "20250326星夜狂想曲-「在流行音樂當中的古典樂」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2981.3,
+  "elapsed_sec": 105.19,
+  "rtf": 0.0353,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 547.0,
+      "peak_mb": 8535.0,
+      "delta_mb": 7988.0
+    }
+  },
+  "segments": 308,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 86,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 122,
+    "min_dur": 0.51,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2723.5
+    ]
+  },
+  "full_stats": {
+    "cues": 295,
+    "min_dur": 0.12,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2928.7
+    ]
+  },
+  "wall_sec": 118.4,
+  "generated_at": "2026-12-11 11:54:43"
+}

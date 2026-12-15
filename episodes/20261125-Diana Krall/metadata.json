@@ -1,0 +1,227 @@
+{
+  "date": "20261125",
+  "theme": "Diana Krall",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30600",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30600",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261125星夜狂想曲-「Diana Krall」",
+    "program_line": "李欣芸 - 20261125星夜狂想曲-「Diana Krall」 11/25 星夜狂想曲「Diana Krall」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261125-Diana Krall"
+  },
+  "summary": "聽眾朋友好，歡迎收聽今晚的《星夜狂想曲》，我是星雲。哇，最近演唱會很多哈。這個年底了，有很多音樂節啊，有很多這個國外的藝人來臺灣演唱。那這個禮拜呢，剛好會有一個絕世天后哦。不曉得我們的聽眾朋友有沒有人有買他的票哈？我可不是來催票的，呃，應該是快要賣光了吧哈。我前幾天有check過，然後我自己也在掙扎，嗯，要不要去看他的演唱會呢？哈，呃，其實他。前幾年應該來臺灣好多次了啊。然後呃，我之前有看過他的演唱會，所以就告訴自己說：“哎呀，省個錢吧，這個在家裡聽專輯還不是也差不多哈？說不定音質啊細節還聽的比較多。但是呢，有時候這個我覺得看演唱會的這種心情，就是會覺得說，嗯，看到這個藝人這個歌手在你的面前唱歌，然後呢，這就是once in a lifetime哈，你又不知道下一次他什麼時候還會再來啊？那呃，看現場的那種感受度，好，我覺得的確是不一樣的。你旁邊就是擠滿了觀眾，然後都是他的樂迷，然後大家一起唱他的歌，哈，那種氣氛的確是呃，這個在家…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "I’m an Errand Girl for Rhythm",
+      "artist_zh": "黛安娜·克瑞兒",
+      "artist_en": "Diana Krall",
+      "album_zh": "真心獻給你",
+      "album_en": "All for You (A Dedication to the Nat King Cole Trio)",
+      "lyric_time": "03:10",
+      "lyrics_excerpt": "Here's something that I'd like to bring to you.Wrapped all in cellophane.Designed for you.Tell you what it's all about. …"
+    },
+    {
+      "n": 2,
+      "title": "Gee Baby, Ain’t I Good to You",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "07:47",
+      "lyrics_excerpt": "The way that I do.Baby, am I good to you?There's nothing in this whole world too good for a boy so sweet and true.Gee, b…"
+    },
+    {
+      "n": 3,
+      "title": "Frim Fram Sauce",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "13:32",
+      "lyrics_excerpt": "I don't want French fried potatoes, red ripe tomato.I'm never satisfied.All the vamp, vamp souls with the odds and fate,…"
+    },
+    {
+      "n": 4,
+      "title": "All Or Nothing At All",
+      "artist_zh": "黛安娜·克瑞兒",
+      "artist_en": "Diana Krall",
+      "album_zh": "愛情故事",
+      "album_en": "Love Scenes",
+      "lyric_time": "17:19",
+      "lyrics_excerpt": "All.Nothing at all.Half a love.Never appealed to me.If your heart.Never could ye.Then I'd rather have nothing.At all.Oh.…"
+    },
+    {
+      "n": 5,
+      "title": "Peel Me A Grape",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "21:08",
+      "lyrics_excerpt": "Crush me some ice.Skin me a peach. Save the fuzz for my pillow. Talk to me nice.Talk to me nice. You've got to wind me.B…"
+    },
+    {
+      "n": 6,
+      "title": "Gentle Rain",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "24:56",
+      "lyrics_excerpt": "We.People are lost.And the low.Walk with me.A gentle.Don't.And I"
+    },
+    {
+      "n": 7,
+      "title": "S'Wonderful",
+      "artist_zh": "黛安娜·克瑞兒",
+      "artist_en": "Diana Krall",
+      "album_zh": "愛的容顏",
+      "album_en": "The Look of Love",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Besame Mucho",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "32:44",
+      "lyrics_excerpt": "Basement.Como si fuera esta noche en la última vez.Bass a me.Base.Que tengo.Perdido.This.Face on me.Diana Krall.Show.Com…"
+    },
+    {
+      "n": 9,
+      "title": "Let's Fall In Love",
+      "artist_zh": "黛安娜·克瑞兒",
+      "artist_en": "Diana Krall",
+      "album_zh": "溫柔眼神",
+      "album_en": "When I Look In Your Eyes",
+      "lyric_time": "36:48",
+      "lyrics_excerpt": "I have a feeling.It's a feeling.I'm concealing.I don't.Why?It's just a mantle.Sentimental.I'll.But I.I adore you.So stro…"
+    },
+    {
+      "n": 10,
+      "title": "Do It Again",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "39:39",
+      "lyrics_excerpt": "Oh.Do.Again.May say no.No.Do.It's just ache.To have you take.The kiss.That's waiting for you.You.Know if you do.You won'…"
+    },
+    {
+      "n": 11,
+      "title": "Why Should I Care?",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "43:00",
+      "lyrics_excerpt": "Was there something more?I could have done.Or was I?To be the one.Where's the life?I thought.We would share.And should I…"
+    },
+    {
+      "n": 12,
+      "title": "Fascinating Rhythm",
+      "artist_zh": "東尼·班奈特、黛安娜·克瑞兒",
+      "artist_en": "Tony Bennett 、Diana Krall",
+      "album_zh": "Love Is Here to Stay",
+      "album_en": "Love Is Here to Stay",
+      "lyric_time": "47:40",
+      "lyrics_excerpt": "Fascinating rhythm, you got me on the go. Fascinating rhythm, I'm all a quiver. What a mess you're making! The neighbors…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 190.61599999999999,
+      "track": 0,
+      "text": "Here's something that I'd like to bring to you.Wrapped all in cellophane.Designed for you.Tell you what it's all about. …"
+    },
+    {
+      "start": 342.264,
+      "track": null,
+      "text": "One variety.Diana Krall.And call on me. I'm an errand.Me."
+    },
+    {
+      "start": 467.832,
+      "track": 1,
+      "text": "The way that I do.Baby, am I good to you?There's nothing in this whole world too good for a boy so sweet and true.Gee, b…"
+    },
+    {
+      "start": 812.088,
+      "track": 2,
+      "text": "I don't want French fried potatoes, red ripe tomato.I'm never satisfied.All the vamp, vamp souls with the odds and fate,…"
+    },
+    {
+      "start": 1039.64,
+      "track": 3,
+      "text": "All.Nothing at all.Half a love.Never appealed to me.If your heart.Never could ye.Then I'd rather have nothing.At all.Oh.…"
+    },
+    {
+      "start": 1268.376,
+      "track": 4,
+      "text": "Crush me some ice.Skin me a peach. Save the fuzz for my pillow. Talk to me nice.Talk to me nice. You've got to wind me.B…"
+    },
+    {
+      "start": 1496.728,
+      "track": 5,
+      "text": "We.People are lost.And the low.Walk with me.A gentle.Don't.And I."
+    },
+    {
+      "start": 1553.336,
+      "track": null,
+      "text": "I feel your.Fall."
+    },
+    {
+      "start": 1667.896,
+      "track": null,
+      "text": "Fall."
+    },
+    {
+      "start": 1964.504,
+      "track": 7,
+      "text": "Basement.Como si fuera esta noche en la última vez.Bass a me.Base.Que tengo.Perdido.This.Face on me.Diana Krall.Show.Com…"
+    },
+    {
+      "start": 2208.344,
+      "track": 8,
+      "text": "I have a feeling.It's a feeling.I'm concealing.I don't.Why?It's just a mantle.Sentimental.I'll.But I.I adore you.So stro…"
+    },
+    {
+      "start": 2379.256,
+      "track": 9,
+      "text": "Oh.Do.Again.May say no.No.Do.It's just ache.To have you take.The kiss.That's waiting for you.You.Know if you do.You won'…"
+    },
+    {
+      "start": 2580.728,
+      "track": 10,
+      "text": "Was there something more?I could have done.Or was I?To be the one.Where's the life?I thought.We would share.And should I…"
+    },
+    {
+      "start": 2739.352,
+      "track": null,
+      "text": "While a promise.Should I?"
+    },
+    {
+      "start": 2860.088,
+      "track": 11,
+      "text": "Fascinating rhythm, you got me on the go. Fascinating rhythm, I'm all a quiver. What a mess you're making! The neighbors…"
+    },
+    {
+      "start": 2943.736,
+      "track": null,
+      "text": "Fascinating rhythm, you got me on the go. Fascinating rhythm, I'm all a quiver. What a mess you're making, the neighbors…"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "file": "20250625星夜狂想曲-「金曲36入圍Part 2」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3164.21,
+  "elapsed_sec": 102.6,
+  "rtf": 0.0324,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7965.0,
+      "delta_mb": 7840.0
+    }
+  },
+  "segments": 279,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 86,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 230,
+    "min_dur": 0.08,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2894.9
+    ]
+  },
+  "full_stats": {
+    "cues": 266,
+    "min_dur": 0.04,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2933.7
+    ]
+  },
+  "wall_sec": 116.2,
+  "generated_at": "2026-12-11 11:34:54"
+}

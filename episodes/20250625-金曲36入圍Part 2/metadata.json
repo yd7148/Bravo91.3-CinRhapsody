@@ -1,0 +1,222 @@
+{
+  "date": "20250625",
+  "theme": "金曲36入圍Part 2",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28639",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28639",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250625星夜狂想曲-「金曲36入圍Part 2」",
+    "program_line": "李欣芸 - 20250625星夜狂想曲-「金曲36入圍Part 2」 06/25 星夜狂想曲「金曲36入圍part2」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250625-金曲36入圍Part 2"
+  },
+  "summary": "聽眾朋友好，我是李欣芸，歡迎收聽今晚的星夜狂想曲。哇，這個禮拜六就即將是金曲獎頒獎典禮嘍！大家有沒有覺得很興奮吶？今年到底金曲歌王歌后到底是誰呢？還有這些最佳樂團吶、最佳新人哦，這個獎項永遠都是每年競爭最激烈的。呃，我還記得有一次我擔任這個評審，然後呢，大家就覺得哇，每一年的新人大家都很期待哦。呃，所以都會增加這個名額哈。原本金曲獎我們一般來說都是有五位的這個入圍者，不過呢有時候哈這個評審大概會很想要鼓勵每一個很厲害的新人，所以呢有時候我們會增加到六位，甚至到七位。好，那今年呢也有很多很多，也許聽眾朋友以前沒有聽過的名字，不過我覺得這太好了。就在金曲獎的頒獎典禮上面，我們就可以看到，嗯，有哪些是我們值得關注的這些新星。好，節目一開始我想要先播的這位藝人呢，這個歌手其實呢他早在很多年前他就已經啊在幕後操刀，常常寫歌給這個田馥甄啊、陳奕迅啊、呃林宥嘉等等有很多人曾經唱過他的歌。不過呢今年還算是他第一次啊用自己的專輯來入圍，而且呢哇好…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "有色眼鏡",
+      "artist_zh": "林家謙",
+      "artist_en": "Terence Lam",
+      "album_zh": "隱形色",
+      "album_en": "CAMOUFLAGE",
+      "lyric_time": "02:54",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 2,
+      "title": "Made For You",
+      "artist_zh": "Karencici",
+      "artist_en": "",
+      "album_zh": "Made For You",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "芬蘭距離",
+      "artist_zh": "蔡健雅",
+      "artist_en": "Tanya Chua",
+      "album_zh": "不夠善良的我們 戲劇音樂設計專輯",
+      "album_en": "Imperfect Us：Original Soundtrack",
+      "lyric_time": "12:16",
+      "lyrics_excerpt": "Can you imagine?That I.Make.The sun"
+    },
+    {
+      "n": 4,
+      "title": "Get a Little Higher",
+      "artist_zh": "鄭雙雙",
+      "artist_en": "SherryZ",
+      "album_zh": "Time",
+      "album_en": "Time",
+      "lyric_time": "15:36",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 5,
+      "title": "星球",
+      "artist_zh": "JADE",
+      "artist_en": "",
+      "album_zh": "Creeper",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Oh I Thought That We Cared",
+      "artist_zh": "陳以恆",
+      "artist_en": "Chen Yi Heng",
+      "album_zh": "罐頭塔",
+      "album_en": "can cancan cancancan",
+      "lyric_time": "25:43",
+      "lyrics_excerpt": "Big"
+    },
+    {
+      "n": 7,
+      "title": "高麗菜粥",
+      "artist_zh": "王彙筑、洪佩瑜",
+      "artist_en": "Hui Chu Wang、Pei-Yu Hung",
+      "album_zh": "滴滴答答",
+      "album_en": "Drip-Drop",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "修理車",
+      "artist_zh": "FunkyMo",
+      "artist_en": "FunkyMo",
+      "album_zh": "物件・所在",
+      "album_en": "People, Places, Things",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "來春",
+      "artist_zh": "林美秀",
+      "artist_en": "Lin Mei Hsiu",
+      "album_zh": "Lady Pum Pum",
+      "album_en": "Lady Pum Pum",
+      "lyric_time": "44:40",
+      "lyrics_excerpt": "Dampo a tam"
+    },
+    {
+      "n": 10,
+      "title": "偏南風",
+      "artist_zh": "謝銘祐",
+      "artist_en": "Ming-Yo Hsieh",
+      "album_zh": "偏南",
+      "album_en": "phian-lâm",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "麵包咖哩刺蝟",
+      "artist_zh": "戴曉君",
+      "artist_en": "Sauljaljui",
+      "album_zh": "VAIVAIK尋走",
+      "album_en": "VAIVAIK",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 174.36,
+      "track": 0,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 297.048,
+      "track": null,
+      "text": "I'm dreaming."
+    },
+    {
+      "start": 476.888,
+      "track": 0,
+      "text": "Magic."
+    },
+    {
+      "start": 736.792,
+      "track": 2,
+      "text": "Can you imagine?That I.Make.The sun."
+    },
+    {
+      "start": 790.328,
+      "track": null,
+      "text": "Just."
+    },
+    {
+      "start": 936.952,
+      "track": 3,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 1543.704,
+      "track": 5,
+      "text": "Big."
+    },
+    {
+      "start": 2031.416,
+      "track": null,
+      "text": "But I just go peek, and be right.So.Before.We are the stars.Tiêu tháo khát.I.Guitar.You."
+    },
+    {
+      "start": 2150.936,
+      "track": null,
+      "text": "Lisa.I got roses."
+    },
+    {
+      "start": 2363.704,
+      "track": null,
+      "text": "Be."
+    },
+    {
+      "start": 2597.848,
+      "track": 8,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2637.016,
+      "track": 8,
+      "text": "Penam eto."
+    },
+    {
+      "start": 2680.6,
+      "track": 8,
+      "text": "Dampo a tam."
+    },
+    {
+      "start": 2750.488,
+      "track": null,
+      "text": "But.Why.Sing啊，sing。"
+    },
+    {
+      "start": 2777.432,
+      "track": null,
+      "text": "My.In the shadow, I feel so alone.On a blue.Ah."
+    },
+    {
+      "start": 2827.704,
+      "track": null,
+      "text": "Legends."
+    },
+    {
+      "start": 2895.736,
+      "track": null,
+      "text": "To.Aadad malunaj mattevettevette imaza imaza imoris.Pajita, pajita.Yumavila vinga.Today.Oh, I say, oh, I say, oh, I say,…"
+    }
+  ]
+}

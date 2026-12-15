@@ -1,0 +1,157 @@
+{
+  "date": "20251217",
+  "theme": "Keith’s night",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29300",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29300",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20251217星夜狂想曲-「Keith’s night」",
+    "program_line": "李欣芸 - 20251217星夜狂想曲-「Keith’s night」 12/17 星夜狂想曲「Keith’s night」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20251217-Keith’s night"
+  },
+  "summary": "收聽《星夜狂想曲》，我是李欣芸。哇，最近開始十二月嘍，大家有沒有覺得有意思？的含義呢？這個毛線衣啊、大衣是不是都拿出來保暖哦？呃，北部我自己住在淡水，所以會特別覺得哇，那個冷空氣，尤其是半夜的時候，會覺得哇，真的是有住在北方的感覺。嗯，不過有這樣子的涼意呢，其實有一些音樂蠻適合聽的。呃，我自己有時候下雨天呢，或是這種嗯灰灰暗暗的陰雨的日子，有時候我會特別喜歡聽鋼琴的獨奏。嗯，我今天就要介紹一張我自己非常心愛的呃這個鋼琴家的專輯。那再來呼應一些歌曲啊。嗯，我自己很喜歡鋼琴這個樂器。嗯，比如說像管樂器哦，他們就是隻能演奏一個單一的旋律嘛。哈，這樣講好像對管樂的人有一點點不敬。不過呢，比較起來，鋼琴呢是一個你可以在右手演奏這個旋律的部分，或是呢左手就可以擔任一些和聲啊、伴奏啊。所以，呃，為什麼我們學音樂，大家常會說啊，就先從鋼琴開始吧。啊，就是鋼琴是一個比較快可以上手，然後又如果你是初階的，也很快就可以彈奏。呃，有旋律有和聲，聽起來就…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "I Loves You, Porgy",
+      "artist_zh": "凱斯·傑瑞",
+      "artist_en": "Keith Jarrett",
+      "album_zh": "The Melody at Night, with You",
+      "album_en": "The Melody at Night, with You",
+      "lyric_time": "20:56",
+      "lyrics_excerpt": "The poets say that all who love are blind.But I'm in love, and I know what time it is.The good book says, \"Go seek, and …"
+    },
+    {
+      "n": 2,
+      "title": "I Loves You, Porgy",
+      "artist_zh": "艾拉·費茲潔拉",
+      "artist_en": "Ella Fitzgerald",
+      "album_zh": "Ella Live on Stage: The George and Ira Gershwin Songbook",
+      "album_en": "Ella Live on Stage: The George and Ira Gershwin Songbook",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "I Got It Bad (and That Ain't Good)",
+      "artist_zh": "凱斯·傑瑞",
+      "artist_en": "Keith Jarrett",
+      "album_zh": "The Melody at Night, with You",
+      "album_en": "The Melody at Night, with You",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "I Got It Bad (and That Ain't Good)",
+      "artist_zh": "艾拉·費茲潔拉",
+      "artist_en": "Ella Fitzgerald",
+      "album_zh": "The Best Of The Song Books",
+      "album_en": "The Best Of The Song Books",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Don't Ever Leave Me",
+      "artist_zh": "凱斯·傑瑞",
+      "artist_en": "Keith Jarrett",
+      "album_zh": "The Melody at Night, with You",
+      "album_en": "The Melody at Night, with You",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Someone to Watch over Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "37:13",
+      "lyrics_excerpt": "That love is blind.Still, we're often told, \"Seek, and ye shall find.\"So I'm going to seek a certain lad. I've.Looking e…"
+    },
+    {
+      "n": 7,
+      "title": "Someone to Watch over Me",
+      "artist_zh": "艾拉·費茲潔拉",
+      "artist_en": "Ella Fitzgerald",
+      "album_zh": "The Complete Original Song Books",
+      "album_en": "The Complete Original Song Books",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "My Wild Irish Rose",
+      "artist_zh": "凱斯·傑瑞",
+      "artist_en": "Keith Jarrett",
+      "album_zh": "The Melody at Night, with You",
+      "album_en": "The Melody at Night, with You",
+      "lyric_time": "43:12",
+      "lyrics_excerpt": "(無歌詞文字)"
+    },
+    {
+      "n": 9,
+      "title": "Blame It on My Youth",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 551.384,
+      "track": 0,
+      "text": "Stay.Too decent.Understand.When I see.Ties me.Oh.Day.He's gonna handle.It's gonna be.Because.Oh.Love you.Let him have."
+    },
+    {
+      "start": 1256.216,
+      "track": 0,
+      "text": "The poets say that all who love are blind.But I'm in love, and I know what time it is.The good book says, \"Go seek, and …"
+    },
+    {
+      "start": 1334.904,
+      "track": null,
+      "text": "You.That is."
+    },
+    {
+      "start": 1394.52,
+      "track": null,
+      "text": "Again."
+    },
+    {
+      "start": 1591.672,
+      "track": null,
+      "text": "Things I tell my pillow, no.And she.I got it bad."
+    },
+    {
+      "start": 2233.08,
+      "track": 5,
+      "text": "That love is blind.Still, we're often told, \"Seek, and ye shall find.\"So I'm going to seek a certain lad. I've.Looking e…"
+    },
+    {
+      "start": 2292.152,
+      "track": null,
+      "text": "There's a somebody."
+    },
+    {
+      "start": 2592.824,
+      "track": 7,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

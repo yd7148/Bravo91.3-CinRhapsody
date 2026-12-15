@@ -1,0 +1,132 @@
+{
+  "date": "20260826",
+  "theme": "新團搶先聽",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30208",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30208",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260826星夜狂想曲-「新團搶先聽」",
+    "program_line": "李欣芸 - 20260826星夜狂想曲-「新團搶先聽」 08/26 星夜狂想曲「新團搶先聽」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260826-新團搶先聽"
+  },
+  "summary": "聽友朋友晚安，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。最近我聽到兩個很喜歡的樂團，我等不及要跟你們分享了，因為呢，我覺得他們的音樂好酷哦，特別是在這個呃夏天暑假的時候，我覺得我們來聽一些新鮮的聲音。好，這個樂團呢，他們不是用唱的，而是用演奏的。好，呃，是來自於魁北克法語區的兩人組。那我覺得這個團體很特別的是，他們很會裝扮自己。好，呃，有這個頭上戴著這個帽子啊，然後呃臉也遮起來，而且全身上下呢化妝的都是呃這個白底黑點點，或是黑底白圓點。好，大家知道這個 polka dot 嗎？哦，就是這個小圓點。嗯，有很多女生的洋裝啊，或是裙子啊，最新一季也非常流行這種黑白配色的小圓點。呃，這兩個人呢，就把自己裝扮成，就是從頭到腳，你看不到他們的臉哦，哦，他都有這個面具啦，哎，頭罩啦，然後呃，身體連皮膚你都看不到他的原色，他們都全部漆成這個黑白圓點，好酷的兩人組哦，他們的音樂也非常的前衛，先來播第一首曲子讓大家聽聽看，有一點點放克的感覺。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Fabienk",
+      "artist_zh": "Angine de Poitrine",
+      "artist_en": "",
+      "album_zh": "Vol.II",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Mata Zyklek",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Sarniez",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Sherpa",
+      "artist_zh": "Angine de Poitrine",
+      "artist_en": "",
+      "album_zh": "Vol.I",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Angor",
+      "artist_zh": "Angine de Poitrine",
+      "artist_en": "",
+      "album_zh": "Vol.II",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Hopopono",
+      "artist_zh": "走走企鵝",
+      "artist_en": "GoGo Penguin",
+      "album_zh": "v2.0",
+      "album_en": "v2.0",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Mount Analogue",
+      "artist_zh": "走走企鵝",
+      "artist_en": "GoGo Penguin",
+      "album_zh": "Necessary Fictions",
+      "album_en": "Necessary Fictions",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Umbra",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Fallowfield Loops",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "What We Are And What We Are Meant To Be",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 917.016,
+      "track": null,
+      "text": "Sarnihez."
+    }
+  ]
+}

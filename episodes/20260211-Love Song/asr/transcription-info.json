@@ -1,0 +1,47 @@
+{
+  "file": "20260211星夜狂想曲-「Love Song」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3195.24,
+  "elapsed_sec": 77.6,
+  "rtf": 0.0243,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 8635.0,
+      "delta_mb": 8510.0
+    }
+  },
+  "segments": 197,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 84,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 122,
+    "min_dur": 0.24,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2924.7
+    ]
+  },
+  "full_stats": {
+    "cues": 190,
+    "min_dur": 0.06,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3018.4
+    ]
+  },
+  "wall_sec": 91.3,
+  "generated_at": "2026-12-11 10:41:19"
+}

@@ -1,0 +1,47 @@
+{
+  "file": "20250305星夜狂想曲-「新聲噪動」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3265.61,
+  "elapsed_sec": 119.94,
+  "rtf": 0.0367,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 9017.0,
+      "delta_mb": 8892.0
+    }
+  },
+  "segments": 308,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 265,
+    "min_dur": 0.04,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3184.1
+    ]
+  },
+  "full_stats": {
+    "cues": 291,
+    "min_dur": 0.04,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3184.1
+    ]
+  },
+  "wall_sec": 133.6,
+  "generated_at": "2026-12-11 12:00:11"
+}

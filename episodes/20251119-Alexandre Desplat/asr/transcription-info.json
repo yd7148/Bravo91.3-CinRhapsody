@@ -1,0 +1,47 @@
+{
+  "file": "20251119星夜狂想曲-「Alexandre Desplat」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3087.74,
+  "elapsed_sec": 66.05,
+  "rtf": 0.0214,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 3523.0,
+      "peak_mb": 8147.0,
+      "delta_mb": 4624.0
+    }
+  },
+  "segments": 146,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 92,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 144,
+    "min_dur": 0.52,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2992.1
+    ]
+  },
+  "full_stats": {
+    "cues": 141,
+    "min_dur": 0.52,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2992.1
+    ]
+  },
+  "wall_sec": 79.6,
+  "generated_at": "2026-12-11 11:01:30"
+}

@@ -1,0 +1,50 @@
+{
+  "file": "20260114星夜狂想曲-「City Pop之父」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3214.97,
+  "elapsed_sec": 62.64,
+  "rtf": 0.0195,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7299.0,
+      "delta_mb": 7174.0
+    }
+  },
+  "segments": 154,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 85,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 71: overlap",
+    "cue 130: overlap"
+  ],
+  "host_stats": {
+    "cues": 118,
+    "min_dur": 0.33,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2975.8
+    ]
+  },
+  "full_stats": {
+    "cues": 147,
+    "min_dur": 0.12,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2975.8
+    ]
+  },
+  "wall_sec": 76.5,
+  "generated_at": "2026-12-11 10:49:18"
+}

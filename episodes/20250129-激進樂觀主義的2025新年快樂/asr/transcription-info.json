@@ -1,0 +1,47 @@
+{
+  "file": "20250129星夜狂想曲-激進樂觀主義的2025新年快樂.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3325.2,
+  "elapsed_sec": 85.44,
+  "rtf": 0.0257,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7507.0,
+      "delta_mb": 7382.0
+    }
+  },
+  "segments": 181,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 90,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 144,
+    "min_dur": 0.36,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3055.4
+    ]
+  },
+  "full_stats": {
+    "cues": 173,
+    "min_dur": 0.08,
+    "max_dur": 8.0,
+    "span": [
+      21.3,
+      3324.7
+    ]
+  },
+  "wall_sec": 99.2,
+  "generated_at": "2026-12-11 12:10:03"
+}

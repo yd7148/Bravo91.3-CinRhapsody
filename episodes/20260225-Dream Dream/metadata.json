@@ -1,0 +1,172 @@
+{
+  "date": "20260225",
+  "theme": "Dream Dream",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29546",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29546",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260225星夜狂想曲-「Dream Dream」",
+    "program_line": "李欣芸 - 20260225星夜狂想曲-「Dream Dream」 02/25 星夜狂想曲「Dream Dream」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260225-Dream Dream"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哇，今天要為大家選播的歌曲呢，我覺得都是比較點亮心情的。好，呃，雖然說二月應該是春天的季節哦，不過其實，在臺灣，嗯，十二月到二月，其實我覺得都還算是比較冬天的感覺。好，所以呢，特別是在冷冷的天氣，我就會很想要播一些比較有活力啊，比較有朝氣的歌曲。好，首先我們來聽的呢，這個 Casey Musgraves，他寫了一首歌有關於櫻花。嗯，大家是不是春天都要去追櫻花呢？我們來聽聽 Cherry Blossom。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "cherry blossom",
+      "artist_zh": "凱西·瑪絲葛蕾芙",
+      "artist_en": "Kacey Musgraves",
+      "album_zh": "star-crossed",
+      "album_en": "star-crossed",
+      "lyric_time": "01:41",
+      "lyrics_excerpt": "It's up to me"
+    },
+    {
+      "n": 2,
+      "title": "Butterflies",
+      "artist_zh": "凱西·瑪絲葛蕾芙",
+      "artist_en": "Kacey Musgraves",
+      "album_zh": "Golden Hour",
+      "album_en": "Golden Hour",
+      "lyric_time": "05:14",
+      "lyrics_excerpt": "Was just coasting.To stay in there"
+    },
+    {
+      "n": 3,
+      "title": "No Rush",
+      "artist_zh": "Tokyo Tea Room",
+      "artist_en": "",
+      "album_zh": "No Rush",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Things Are Changing",
+      "artist_zh": "Tokyo Tea Room",
+      "artist_en": "",
+      "album_zh": "Dream Room",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Honey Water",
+      "artist_zh": "Japanese Breakfast",
+      "artist_en": "",
+      "album_zh": "For Melancholy Brunettes》、《Psychopomp",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Everybody Wants to Love You",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Happiness",
+      "artist_zh": "",
+      "artist_en": "Bubble Tea and Cigarettes",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Santa Monica",
+      "artist_zh": "Bubble Tea and Cigarettes",
+      "artist_en": "",
+      "album_zh": "There’s Nothing But Pleasure",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Slow Dance",
+      "artist_zh": "Clairo",
+      "artist_en": "",
+      "album_zh": "Charm",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Bags",
+      "artist_zh": "Clairo",
+      "artist_en": "",
+      "album_zh": "Immunity",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Velvet Sunshine",
+      "artist_zh": "Joe Jonas",
+      "artist_en": "",
+      "album_zh": "Music For People Who Believe In Love",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Heart By Heart",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 101.944,
+      "track": 0,
+      "text": "It's up to me."
+    },
+    {
+      "start": 314.648,
+      "track": 1,
+      "text": "Was just coasting.To stay in there."
+    },
+    {
+      "start": 378.136,
+      "track": null,
+      "text": "You've always been.You brought me up.A chrysalis."
+    },
+    {
+      "start": 2894.136,
+      "track": null,
+      "text": "I know your heart."
+    },
+    {
+      "start": 2988.472,
+      "track": null,
+      "text": "Seems way too hard.Pulls you out the dark.We don't ever let your spark.Dream, dream.Heart by heart."
+    }
+  ]
+}

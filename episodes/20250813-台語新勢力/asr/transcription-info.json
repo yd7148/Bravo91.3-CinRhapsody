@@ -1,0 +1,47 @@
+{
+  "file": "20250813星夜狂想曲-「台語新勢力」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3155.18,
+  "elapsed_sec": 96.78,
+  "rtf": 0.0307,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7643.0,
+      "delta_mb": 7529.0
+    }
+  },
+  "segments": 253,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 80,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 220,
+    "min_dur": 0.12,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2965.7
+    ]
+  },
+  "full_stats": {
+    "cues": 243,
+    "min_dur": 0.11,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2981.3
+    ]
+  },
+  "wall_sec": 110.4,
+  "generated_at": "2026-12-11 11:24:01"
+}

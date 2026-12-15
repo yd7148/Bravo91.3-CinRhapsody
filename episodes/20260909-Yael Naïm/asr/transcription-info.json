@@ -1,0 +1,47 @@
+{
+  "file": "20260909星夜狂想曲-「Yael Naïm」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 2857.87,
+  "elapsed_sec": 65.61,
+  "rtf": 0.023,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7397.0,
+      "delta_mb": 7283.0
+    }
+  },
+  "segments": 173,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 84,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 77,
+    "min_dur": 0.8,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2666.4
+    ]
+  },
+  "full_stats": {
+    "cues": 168,
+    "min_dur": 0.16,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2666.4
+    ]
+  },
+  "wall_sec": 78.8,
+  "generated_at": "2026-12-11 09:52:37"
+}

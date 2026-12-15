@@ -1,0 +1,187 @@
+{
+  "date": "20250319",
+  "theme": "獨立女聲",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28273",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28273",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250319星夜狂想曲-「獨立女聲」",
+    "program_line": "李欣芸 - 20250319星夜狂想曲-「獨立女聲」 03/19 星夜狂想曲「獨立女聲」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250319-獨立女聲"
+  },
+  "summary": "歡迎收聽今晚的星夜狂想曲，我是李欣芸。呃，今天我選了兩位獨立的女生啊，通常大家會覺得她們是走比較另類路線的，但其實她們知名了以後，有非常多的粉絲，哎，就是喜歡她們這種怪怪的另類的味道。哎，首先我要介紹的是 My Love My All Mine，這個是 Missy 密斯奇的新歌，一起來欣賞。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "My Love Mine All Mine",
+      "artist_zh": "蜜絲琪",
+      "artist_en": "Mitski",
+      "album_zh": "The Land Is Inhospitable and So Are We",
+      "album_en": "The Land Is Inhospitable and So Are We",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Washing Machine Heart",
+      "artist_zh": "蜜絲琪",
+      "artist_en": "Mitski",
+      "album_zh": "當一個牛仔",
+      "album_en": "Be the Cowboy",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Nobody",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "07:05",
+      "lyrics_excerpt": "Hear Music.Was destroyed.My global"
+    },
+    {
+      "n": 4,
+      "title": "Why Didn't You Stop Me?",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "The Only Heartbreaker",
+      "artist_zh": "蜜絲琪",
+      "artist_en": "Mitski",
+      "album_zh": "Laurel Hell",
+      "album_en": "Laurel Hell",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Love Me More",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "This Is A Life",
+      "artist_zh": "Son Lux、Mitski、David Byrne",
+      "artist_en": "Son Lux、Mitski、David Byrne",
+      "album_zh": "媽的多重宇宙原聲帶",
+      "album_en": "Everything Everywhere All at Once",
+      "lyric_time": "20:47",
+      "lyrics_excerpt": "Hear Music"
+    },
+    {
+      "n": 8,
+      "title": "Nomad",
+      "artist_zh": "克萊羅",
+      "artist_en": "Clairo",
+      "album_zh": "Charm",
+      "album_en": "Charm",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Sexy to Someone",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Sofia",
+      "artist_zh": "克萊羅",
+      "artist_en": "Clairo",
+      "album_zh": "Immunity",
+      "album_en": "Immunity",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Slow Dance",
+      "artist_zh": "克萊羅",
+      "artist_en": "Clairo",
+      "album_zh": "Charm",
+      "album_en": "Charm",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 12,
+      "title": "Juna",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 13,
+      "title": "Add Up My Love",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 425.24,
+      "track": 2,
+      "text": "Hear Music.Was destroyed.My global."
+    },
+    {
+      "start": 1247.768,
+      "track": 6,
+      "text": "Hear Music."
+    },
+    {
+      "start": 1275.48,
+      "track": 6,
+      "text": "So."
+    },
+    {
+      "start": 1876.696,
+      "track": null,
+      "text": "Sophia。"
+    },
+    {
+      "start": 2362.008,
+      "track": null,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 2609.112,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

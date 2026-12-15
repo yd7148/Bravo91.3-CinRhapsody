@@ -1,0 +1,49 @@
+{
+  "file": "20260218星夜狂想曲-「New Year, New Songs」.mp3",
+  "status": "warning",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3167.45,
+  "elapsed_sec": 75.17,
+  "rtf": 0.0237,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 137.0,
+      "peak_mb": 8033.0,
+      "delta_mb": 7896.0
+    }
+  },
+  "segments": 184,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 94,
+  "host_srt_problems": [],
+  "full_srt_problems": [
+    "cue 115: overlap"
+  ],
+  "host_stats": {
+    "cues": 127,
+    "min_dur": 0.59,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2940.2
+    ]
+  },
+  "full_stats": {
+    "cues": 181,
+    "min_dur": 0.28,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3035.8
+    ]
+  },
+  "wall_sec": 88.3,
+  "generated_at": "2026-12-11 10:39:47"
+}

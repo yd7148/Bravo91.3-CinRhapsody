@@ -1,0 +1,142 @@
+{
+  "date": "20261111",
+  "theme": "歐洲配樂家之夜",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30556",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30556",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261111星夜狂想曲-「歐洲配樂家之夜」",
+    "program_line": "李欣芸 - 20261111星夜狂想曲-「歐洲配樂家之夜」 11/11 星夜狂想曲「歐洲配樂家之夜」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261111-歐洲配樂家之夜"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。嗯，播了幾周的這個法國歌曲，哎，我突然覺得好久沒有聽配樂了。其實我在生活當中也常常聽這個配樂，所以今天呢，我們來懷念一下好了。嗯，我做了一集都是歐洲的配樂家之夜。好，嗯，其實大家如果常常蒐集電影配樂的話，會發現，哎，美國的這個作曲家跟歐洲的配樂家，或是日本、亞洲其他的國家的，其實每一個作曲家好像，呃，都會因為他的土地吧，他的養分不一樣，所以那個音樂其實，我覺得這個地域性也做出了一些區隔。那我們今天呢，就來聽聽歐洲的作曲家，哎，跟我們比較平常美式的John Williams啊，這個有什麼樣的不同？哈。首先要為大家介紹，當然就是這個最知名、最知名的這個 Michel Legrand 的哈，米歇爾·格蘭。只要講到這個歐洲的電影配樂大師，當然大家都會提到這個法國的作曲家哈。秋水伊人的這個電影裡頭呢，我覺得最特別的就是他是音樂劇哦，嗯，他是邊唱邊演哈，呃，所以所有的歌詞都是劇情當中，而且都譜上了歌…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Generique + Scene du garage",
+      "artist_zh": "米榭．李葛蘭",
+      "artist_en": "Michel Legrand",
+      "album_zh": "秋水伊人電影原聲帶",
+      "album_en": "The Umbrellas of Cherbourg OST",
+      "lyric_time": "05:42",
+      "lyrics_excerpt": "Je peux faire une heure ce soir.Ce soir, ça m'est difficile, mais je pense que Pierre est libre.Ce que tu peux rester ce…"
+    },
+    {
+      "n": 2,
+      "title": "Chanson des jumelles",
+      "artist_zh": "米榭．李葛蘭",
+      "artist_en": "Michel Legrand",
+      "album_zh": "柳媚花嬌 電影原聲帶",
+      "album_en": "Les demoiselles de Rochefort OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Soy Marco + Maria Santisima de Araceli",
+      "artist_zh": "阿爾伯特．伊格勒西雅斯",
+      "artist_en": "Alberto Iglesias",
+      "album_zh": "悄悄告訴他 電影原聲帶",
+      "album_en": "Hable Con Ella OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Moonshine",
+      "artist_zh": "亞歷山大．戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "歡迎來到布達佩斯大飯店 電影原聲帶",
+      "album_en": "The Grand Budapest Hotel OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Philomena + No Thought Of Ireland",
+      "artist_zh": "亞歷山大．戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "遲來的守護者 電影原聲帶",
+      "album_en": "Philomena OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Letters + Still Your Husband",
+      "artist_zh": "亞歷山大．戴斯培",
+      "artist_en": "Alexandre Desplat",
+      "album_zh": "為妳說謊 電影原聲帶",
+      "album_en": "The Light Between Oceans OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Peter + The Kite",
+      "artist_zh": "詹恩．凱茲梅利克",
+      "artist_en": "Jan A. P. Kaczmarek",
+      "album_zh": "尋找新樂園 電影原聲帶",
+      "album_en": "Finding Neverland OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Gabriel’s Oboe + The Falls",
+      "artist_zh": "顏尼歐．莫利克奈",
+      "artist_en": "Ennio Morricone",
+      "album_zh": "Yo-Yo Ma Plays Ennio Morricone",
+      "album_en": "Yo-Yo Ma Plays Ennio Morricone",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Playing Love + Nostalgia + Looking for you",
+      "artist_zh": "阿爾伯特．伊格勒西雅斯",
+      "artist_en": "Alberto Iglesias",
+      "album_zh": "Yo-Yo Ma Plays Ennio Morricone",
+      "album_en": "Yo-Yo Ma Plays Ennio Morricone",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 308.024,
+      "track": 0,
+      "text": "J'ai terminé.We.Le moteur cliquette encore un peu à froid, mais c'est normal.Merci.Merci."
+    },
+    {
+      "start": 342.584,
+      "track": 0,
+      "text": "Je peux faire une heure ce soir.Ce soir, ça m'est difficile, mais je pense que Pierre est libre.Ce que tu peux rester ce…"
+    },
+    {
+      "start": 516.408,
+      "track": null,
+      "text": "Tu crois?Nous sommes de ces jumelles.Le signe des Gémeaux mis face à la.Rémi Fazal, Sal, Sal, Redou, toute une nuit.Hear…"
+    },
+    {
+      "start": 705.112,
+      "track": null,
+      "text": "Ce que j'ai fait de mon poudrier."
+    },
+    {
+      "start": 1299.064,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

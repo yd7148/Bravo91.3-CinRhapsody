@@ -1,0 +1,187 @@
+{
+  "date": "20250430",
+  "theme": "雨",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28432",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28432",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250430星夜狂想曲-「雨」",
+    "program_line": "李欣芸 - 20250430星夜狂想曲-「雨」 04/30 星夜狂想曲「雨」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250430-雨"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。哎，最近這個嗯春天吧，總會覺得好像一下子下雨，一下子潮溼，然後一下子大太陽又跑出來。哦，這個氣候變遷的確是我們這個時代好像沒有辦法避免了。這個春天有時候 suppose 應該是暖綿綿的，然後呃這個微風徐徐。從上個禮拜到這個禮拜，就會覺得啊，有時候突然下雨，然後天空會灰灰暗暗的。但是呢，今天我想用雨 rain 來作為一個主題。其實用下雨天這個題材寫歌的歌手還不少呢。嗯，我們首先先來聽聽 King No 雨光燦爛。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "雨光燦爛",
+      "artist_zh": "King Gnu",
+      "artist_en": "",
+      "album_zh": "THE GREATEST UNKNOWN",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "傘",
+      "artist_zh": "King Gnu",
+      "artist_en": "",
+      "album_zh": "Ceremony",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "走在雨中",
+      "artist_zh": "齊豫",
+      "artist_en": "",
+      "album_zh": "橄欖樹",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "你是我所有的回憶",
+      "artist_zh": "齊豫",
+      "artist_en": "",
+      "album_zh": "你是我所有的回憶",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Stories",
+      "artist_zh": "齊豫",
+      "artist_en": "",
+      "album_zh": "英文個人聲音自傳(敢夢)",
+      "album_en": "",
+      "lyric_time": "21:17",
+      "lyrics_excerpt": "I remember quite clearly now when the story happened.The autumn leaves were floating and measured down to the ground.Rec…"
+    },
+    {
+      "n": 6,
+      "title": "Rain And Tears",
+      "artist_zh": "愛神之子",
+      "artist_en": "Aphrodite's Child",
+      "album_zh": "End of the World",
+      "album_en": "End of the World",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Rainy Days and Mondays",
+      "artist_zh": "木匠兄妹",
+      "artist_en": "Carpenters",
+      "album_zh": "木匠兄妹",
+      "album_en": "Carpenters",
+      "lyric_time": "30:08",
+      "lyrics_excerpt": "Talking to myself and feeling old.Sometimes I'd like to quit.Nothing ever seems to fit.Hanging.Nothing to do but cry.Rai…"
+    },
+    {
+      "n": 8,
+      "title": "The Rain Song",
+      "artist_zh": "齊柏林飛船",
+      "artist_en": "Led Zeppelin",
+      "album_zh": "神聖之屋",
+      "album_en": "House of the Holy",
+      "lyric_time": "34:11",
+      "lyrics_excerpt": "Are the sunlight in my room?So little warmth.I've felt before.It isn't hard to feel me glow.I watch the fire.That grew s…"
+    },
+    {
+      "n": 9,
+      "title": "umbrella",
+      "artist_zh": "世界末日",
+      "artist_en": "SEKAI NO OWARI",
+      "album_zh": "scent of memory",
+      "album_en": "scent of memory",
+      "lyric_time": "42:17",
+      "lyrics_excerpt": "You're that.So, she.I guess I'll do it. I guess I'll do it.I"
+    },
+    {
+      "n": 10,
+      "title": "Rain",
+      "artist_zh": "世界末日",
+      "artist_en": "SEKAI NO OWARI",
+      "album_zh": "Lip",
+      "album_en": "Lip",
+      "lyric_time": "46:37",
+      "lyrics_excerpt": "Mahua.いつか。Toke.And I'll be there.僕らは知ってる。Tzuki ga.As I walk.Sashi dasu.I can't let you go.Stay my love.You.Da.How's it g…"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 519.32,
+      "track": null,
+      "text": "We start."
+    },
+    {
+      "start": 556.824,
+      "track": null,
+      "text": "Let's discover the stars.波の中を必死に立っていた。Nothing can change my mind.Oh, I'm not the one you're looking for."
+    },
+    {
+      "start": 1277.4,
+      "track": 4,
+      "text": "I remember quite clearly now when the story happened.The autumn leaves were floating and measured down to the ground.Rec…"
+    },
+    {
+      "start": 1393.688,
+      "track": null,
+      "text": "It was killing the last days of summer.You had been killing my last breath of love.I still don't think I'm gonna make it…"
+    },
+    {
+      "start": 1808.984,
+      "track": 6,
+      "text": "Talking to myself and feeling old.Sometimes I'd like to quit.Nothing ever seems to fit.Hanging.Nothing to do but cry.Rai…"
+    },
+    {
+      "start": 1935.32,
+      "track": null,
+      "text": "But it seems that it's the only thing to do.Run and find.Loves me.It's coming.And go.For.No need to talk it out.It's all…"
+    },
+    {
+      "start": 2051.032,
+      "track": 7,
+      "text": "Are the sunlight in my room?So little warmth.I've felt before.It isn't hard to feel me glow.I watch the fire.That grew s…"
+    },
+    {
+      "start": 2520.664,
+      "track": 8,
+      "text": "I'm the one you're waiting for."
+    },
+    {
+      "start": 2537.624,
+      "track": 8,
+      "text": "You're that.So, she.I guess I'll do it. I guess I'll do it.I."
+    },
+    {
+      "start": 2607.864,
+      "track": null,
+      "text": "I want to be your love.I wish I could.I'll give you all my love.Five four three two one."
+    },
+    {
+      "start": 2797.496,
+      "track": 9,
+      "text": "Mahua.いつか。Toke.And I'll be there.僕らは知ってる。Tzuki ga.As I walk.Sashi dasu.I can't let you go.Stay my love.You.Da.How's it g…"
+    },
+    {
+      "start": 2933.912,
+      "track": null,
+      "text": "There you are.I got a feeling.So."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "date": "20260624",
+  "theme": "金曲37入圍精選",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "29987",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29987",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20260624星夜狂想曲-「金曲37入圍精選」",
+    "program_line": "李欣芸 - 20260624星夜狂想曲-「金曲37入圍精選」 06/24 星夜狂想曲「金曲37入圍精選」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20260624-金曲37入圍精選"
+  },
+  "summary": "我是李欣芸，歡迎收聽今晚的星夜狂想曲。哇，每一次都在想說今天要準備什麼主題給你們聽呢？哎，最近有沒有發現金曲獎的入圍名單出來了？好，我馬上就整理了一份，因為呢，我們節目呃，我一直都希望我們可以關照一下這個格萊美獎啊、奧斯卡金像獎啊，或是我們臺灣自己音樂的最高獎項，也就是這個金曲獎。每年呢，其實大家都會關注哦。今年有哪些新人是我沒聽過的啊？哦，或是這個最佳的華語女歌手、男歌手啊，還有很多的這個原住民的專輯，或是臺語的專輯、客語的專輯。其實我們每一年都可以迎來很多很多的新星哦，new star。這個我覺得也是我們金曲獎流行音樂產業當中的活水，對不對？好，我們首先來關心的，這是哇，今年他其實之前就有曾經入圍過了，但是呢，今年可是一個大贏家哦。光是入圍就有七項，有年度專輯、華語專輯、呃，這個男歌手、製作人、編曲、作詞、作曲，哇，等於是最重要的獎項他都入圍了。他是誰呢？你聽過他的名字嗎？裘德。我們要介紹的這首歌曲《銀色荒原》哈，它在敘述一…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "銀色荒原",
+      "artist_zh": "裘德",
+      "artist_en": "Jude Chiu",
+      "album_zh": "離開銀色荒原",
+      "album_en": "Back to the Flesh",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "梅雨季",
+      "artist_zh": "張震嶽",
+      "artist_en": "Ayal Komod",
+      "album_zh": "跟著感覺走",
+      "album_en": "Go With The Flow",
+      "lyric_time": "13:31",
+      "lyrics_excerpt": "Floating like a"
+    },
+    {
+      "n": 3,
+      "title": "SEVEN",
+      "artist_zh": "蔡依林",
+      "artist_en": "JOLIN",
+      "album_zh": "Pleasure",
+      "album_en": "Pleasure",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "一哄而散",
+      "artist_zh": "洪佩瑜",
+      "artist_en": "Pei-Yu Hung",
+      "album_zh": "開",
+      "album_en": "Still Moving",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "成人之美",
+      "artist_zh": "彭佳慧",
+      "artist_en": "Julia Peng",
+      "album_zh": "完整的大人",
+      "album_en": "Incompletely Fully Grown",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "老翅膀",
+      "artist_zh": "陳小霞",
+      "artist_en": "Salsa Chen",
+      "album_zh": "老翅膀",
+      "album_en": "Worn Wings",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "心跳119",
+      "artist_zh": "JOYCE就以斯",
+      "artist_en": "JOYCE",
+      "album_zh": "才華換桃花",
+      "album_en": "Talent Flower",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "是誰",
+      "artist_zh": "巴奈",
+      "artist_en": "Panai",
+      "album_zh": "來了",
+      "album_en": "Minsumin",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "代替雞蛋共你捽",
+      "artist_zh": "PiA吳蓓雅",
+      "artist_en": "PiA Wu",
+      "album_zh": "離婚初體驗",
+      "album_en": "Divorce Debut",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "太陽與地球",
+      "artist_zh": "盧廣仲",
+      "artist_en": "Crowd Lu",
+      "album_zh": "傷心早餐店",
+      "album_en": "HeartBreakFast",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Lotong 猴子",
+      "artist_zh": "漂流出口",
+      "artist_en": "Outlet Drift",
+      "album_zh": "Masonolay i Cepo'",
+      "album_en": "Masonolay i Cepo'",
+      "lyric_time": "50:00",
+      "lyrics_excerpt": "Hear Music.Hey"
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 475.416,
+      "track": 1,
+      "text": "Yeah."
+    },
+    {
+      "start": 811.64,
+      "track": 1,
+      "text": "Floating like a."
+    },
+    {
+      "start": 2267.288,
+      "track": null,
+      "text": "Oh."
+    },
+    {
+      "start": 2386.04,
+      "track": null,
+      "text": "Just let me go.Yeah, I can see."
+    },
+    {
+      "start": 2437.272,
+      "track": null,
+      "text": "I'm not a fool."
+    },
+    {
+      "start": 2756.312,
+      "track": null,
+      "text": "Show.Oh."
+    },
+    {
+      "start": 2790.008,
+      "track": null,
+      "text": "So.In color."
+    },
+    {
+      "start": 3000.088,
+      "track": 10,
+      "text": "Hear Music.Hey."
+    },
+    {
+      "start": 3032.504,
+      "track": 10,
+      "text": "(無歌詞文字)"
+    },
+    {
+      "start": 3059.192,
+      "track": 10,
+      "text": "Hey."
+    }
+  ]
+}

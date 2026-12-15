@@ -1,0 +1,147 @@
+{
+  "date": "20250528",
+  "theme": "歐陸配樂大師",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "28536",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28536",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250528星夜狂想曲-「歐陸配樂大師」",
+    "program_line": "李欣芸 - 20250528星夜狂想曲-「歐陸配樂大師」 05/28 星夜狂想曲「歐陸配樂大師」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250528-歐陸配樂大師"
+  },
+  "summary": "朋友好，我是李欣芸，歡迎收聽今天的《星夜狂想曲》。每週我都在設計這個主題哈，呃，這個禮拜我們來聽什麼呢？我覺得好久沒有聽電影配樂了，呃，最近我在臺大也有開一堂課，就是這個電影音樂。好，那除了國片吶、西洋片吶這些好萊塢的呃這種主流的商業片以外呢，其實這個禮拜我想要播給同學們的是一個歐洲的配樂大師。嗯，不曉得聽眾朋友在啊看電影的時候，或者你們喜愛的配樂的時候，有沒有去分析？哎，這到底是誰做的啊？呃，到底是哪一國的作曲家可以寫出這麼動聽的音樂？其實我覺得歐陸的作曲家跟美國還是有一點點不一樣哎。呃，今天我們就來聽聽幾個作品。好，先不聽這個好萊塢的，我們來聽聽一些呃平常比較少去關注的作曲家。其實，在歐洲，他們也建立了自己一套這個配樂的系統，甚至呢，他們在錄音的時候也不一定跑去好萊塢啊。就是歐洲有他們自己的錄音室，他們的作曲家，呃，這種歐派的寫作呃手法，我們等一下來分析一下。首先，先來介紹一個我非常喜愛的法國作曲家，他做過的這個配樂哈，幾乎…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "The Windmills of Your Mind",
+      "artist_zh": "米榭‧李葛蘭",
+      "artist_en": "Michel Legrand",
+      "album_zh": "Paris Was Made for Lovers",
+      "album_en": "Paris Was Made for Lovers",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "I Will Wait for You",
+      "artist_zh": "米榭‧李葛蘭",
+      "artist_en": "Michel Legrand",
+      "album_zh": "電影秋水伊人",
+      "album_en": "The Umbrellas of Cherbourg",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Summer of 42",
+      "artist_zh": "米榭‧李葛蘭",
+      "artist_en": "Michel Legrand",
+      "album_zh": "Presenting Michel Legrand",
+      "album_en": "Presenting Michel Legrand",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "Arrivée des camionneurs",
+      "artist_zh": "米榭‧李葛蘭",
+      "artist_en": "Michel Legrand",
+      "album_zh": "電影柳媚花嬌",
+      "album_en": "Les demoiselles de Rochefort",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Main Title",
+      "artist_zh": "約翰・巴瑞",
+      "artist_en": "John Barry",
+      "album_zh": "電影遠離非洲",
+      "album_en": "Out Of Africa",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "The Mission (Main Theme)",
+      "artist_zh": "顏尼歐·莫利克奈",
+      "artist_en": "Ennio Morricone",
+      "album_zh": "電影教會",
+      "album_en": "The Mission",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "The Mission (Main Theme)",
+      "artist_zh": "顏尼歐·莫利克奈",
+      "artist_en": "Ennio Morricone",
+      "album_zh": "電影海上鋼琴師",
+      "album_en": "The Legend of 1900",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Briony",
+      "artist_zh": "達利歐·馬利安內利",
+      "artist_en": "Dario Marianelli",
+      "album_zh": "電影贖罪",
+      "album_en": "Atonement",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "By The Sea",
+      "artist_zh": "埃萊妮·卡雷恩德魯",
+      "artist_en": "Eleni Karaindrou",
+      "album_zh": "電影永遠的一天",
+      "album_en": "Eternity and a Day",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 10,
+      "title": "Where Is Mr. Barrie",
+      "artist_zh": "詹恩·凱茲梅利克",
+      "artist_en": "Jan A. P. Kaczmarek",
+      "album_zh": "電影尋找新樂園",
+      "album_en": "Finding Neverland score",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 11,
+      "title": "Hable Con Ella",
+      "artist_zh": "阿爾伯特•伊格勒西雅斯",
+      "artist_en": "Alberto Iglesias",
+      "album_zh": "悄悄告訴她",
+      "album_en": "Hable Con Ella",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 1367.736,
+      "track": null,
+      "text": "Mi sol mi fa fa mi fa re fa do fa si fa la fa si la si sol si fa si mi si re si.Sol fa sol mi sol re sol do sol si sol d…"
+    },
+    {
+      "start": 2348.952,
+      "track": null,
+      "text": "(無歌詞文字)"
+    }
+  ]
+}

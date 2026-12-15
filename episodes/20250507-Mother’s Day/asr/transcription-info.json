@@ -1,0 +1,47 @@
+{
+  "file": "20250507星夜狂想曲-「Mother’s Day」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3074.54,
+  "elapsed_sec": 80.36,
+  "rtf": 0.0261,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 8441.0,
+      "delta_mb": 8316.0
+    }
+  },
+  "segments": 234,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 87,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 136,
+    "min_dur": 0.58,
+    "max_dur": 7.88,
+    "span": [
+      21.3,
+      2733.8
+    ]
+  },
+  "full_stats": {
+    "cues": 231,
+    "min_dur": 0.12,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2753.1
+    ]
+  },
+  "wall_sec": 93.9,
+  "generated_at": "2026-12-11 11:45:53"
+}

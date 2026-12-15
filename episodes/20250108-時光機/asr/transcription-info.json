@@ -1,0 +1,47 @@
+{
+  "file": "20250108星夜狂想曲-「時光機」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3266.4,
+  "elapsed_sec": 153.64,
+  "rtf": 0.047,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7705.0,
+      "delta_mb": 7580.0
+    }
+  },
+  "segments": 342,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 78,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 142,
+    "min_dur": 0.08,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3028.1
+    ]
+  },
+  "full_stats": {
+    "cues": 332,
+    "min_dur": 0.06,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      3250.6
+    ]
+  },
+  "wall_sec": 167.1,
+  "generated_at": "2026-12-11 12:15:47"
+}

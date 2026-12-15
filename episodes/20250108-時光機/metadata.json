@@ -1,0 +1,257 @@
+{
+  "date": "20250108",
+  "theme": "時光機",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "27978",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=27978",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20250108星夜狂想曲-「時光機」",
+    "program_line": "李欣芸 - 20250108星夜狂想曲-「時光機」 01/08 星夜狂想曲「時光機」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20250108-時光機"
+  },
+  "summary": "聽眾朋友晚安，我是李欣芸，歡迎收聽今晚的《星夜狂想曲》。每當華燈初上，我們的節目開始，今晚我們就要一起度過這一小時，一起聽音樂。我覺得這個感覺非常的好。這一集呢，我想要來回顧一下，每年一月哈，我自己是這樣，就是好像我們比呃西方國家好像還要再過一個農曆年啊，要把這個舊曆年過完以後，才會覺得嗯，真正的進入二零二五年。那心情上面呢，也是會覺得比較浮動一點，就會回想二零二四到底我還有哪些願望沒有實現呢？呃，或是說過去還有什麼遺憾呢？然後呢，感覺這個一月呢，還在回味呃二零二四的一些點滴當中，然後慢慢的來影響未來的新的一年。所以今天呢，呃，想要做一個時光機。類似這樣子回憶過去，呃，這些往事的心情，然後來好好整理一下，來迎接二零二五的來臨。嗯，首先為大家選播的這首歌曲，我自己覺得很懷舊，很好聽。但是這個旋律呢，一直都呃，雖然是一九八幾年的歌曲，但是現在還是常常會聽到哦。Dennis DeYoung 的 Desert Moon。",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Desert Moon",
+      "artist_zh": "丹尼斯·狄揚",
+      "artist_en": "Dennis DeYoung",
+      "album_zh": "沙漠之月",
+      "album_en": "Desert Moon",
+      "lyric_time": "02:13",
+      "lyrics_excerpt": "Into desert moon.Was all she said.But I knew I'd heard that stranger's voice before.I turn to look.But she moved away.Tr…"
+    },
+    {
+      "n": 2,
+      "title": "Seasons In The Sun",
+      "artist_zh": "泰瑞·傑克斯",
+      "artist_en": "Terry Jacks",
+      "album_zh": "陽光季節",
+      "album_en": "Seasons In The Sun",
+      "lyric_time": "09:17",
+      "lyrics_excerpt": "My trusted friend.Known each other since we were nine or ten.Together we've climbed hills and trees.Learned of love and …"
+    },
+    {
+      "n": 3,
+      "title": "信～給十五歲的你",
+      "artist_zh": "安潔拉亞季",
+      "artist_en": "Angela Aki",
+      "album_zh": "答案",
+      "album_en": "ANSWER",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "大正浪漫",
+      "artist_zh": "",
+      "artist_en": "YOASOBI",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Leo",
+      "artist_zh": "優里",
+      "artist_en": "",
+      "album_zh": "壹",
+      "album_en": "",
+      "lyric_time": "24:15",
+      "lyrics_excerpt": "I'm in love with you.Down.A time machine.So many days, you.Not my.A.Gorgeous.Tikunaru hodo ni.The time is running out.Ho…"
+    },
+    {
+      "n": 6,
+      "title": "Save You A Seat",
+      "artist_zh": "艾力克斯·華納",
+      "artist_en": "Alex Warren",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 7,
+      "title": "Yesterday Once More",
+      "artist_zh": "木匠兄妹",
+      "artist_en": "Carpenters",
+      "album_zh": "過往今昔",
+      "album_en": "Now & Then",
+      "lyric_time": "31:43",
+      "lyrics_excerpt": "Not so long"
+    },
+    {
+      "n": 8,
+      "title": "時光機",
+      "artist_zh": "世界末日",
+      "artist_en": "SEKAI NO OWARI",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 9,
+      "title": "Dancing With Your Ghost",
+      "artist_zh": "莎夏·斯隆",
+      "artist_en": "Sasha Sloan",
+      "album_zh": "自畫像",
+      "album_en": "Self Portrait",
+      "lyric_time": "40:42",
+      "lyrics_excerpt": "Screaming at the world.Baby, why'd you go away? I'm still your girl.Holding on too tight.Head up in the clouds.Heaven on…"
+    },
+    {
+      "n": 10,
+      "title": "Melody",
+      "artist_zh": "玉置浩二",
+      "artist_en": "Tamaki Koji",
+      "album_zh": "Cafe Japan",
+      "album_en": "Cafe Japan",
+      "lyric_time": "44:14",
+      "lyrics_excerpt": "Ah.I love you.The.Madam.Dice.No.Casually.So.Sakamishikute.あの頃は。何も。"
+    },
+    {
+      "n": 11,
+      "title": "Dommage",
+      "artist_zh": "艾爾扎·穆科利",
+      "artist_en": "Erza Muqoli",
+      "album_zh": "艾爾扎·穆科利",
+      "album_en": "Erza Muqoli",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 133.464,
+      "track": 0,
+      "text": "Into desert moon.Was all she said.But I knew I'd heard that stranger's voice before.I turn to look.But she moved away.Tr…"
+    },
+    {
+      "start": 557.048,
+      "track": 1,
+      "text": "My trusted friend.Known each other since we were nine or ten.Together we've climbed hills and trees.Learned of love and …"
+    },
+    {
+      "start": 724.248,
+      "track": null,
+      "text": "Had seasons in the.Fish on.Get your."
+    },
+    {
+      "start": 850.648,
+      "track": null,
+      "text": "You are.どこで何をしているのだろう。I was.Darling.I can't stop.There are seeds.Aye.Takahiku dekami na.Oh, so.Uchi akerareru da.Starlig…"
+    },
+    {
+      "start": 943.512,
+      "track": null,
+      "text": "I know.Hear Music.You.I wish, but I don't.Asu no kishibe.Just a sip."
+    },
+    {
+      "start": 1174.0720000000001,
+      "track": null,
+      "text": "始まりはいつの手紙送りぬ。A time machine."
+    },
+    {
+      "start": 1455.672,
+      "track": 4,
+      "text": "I'm in love with you.Down.A time machine.So many days, you.Not my.A.Gorgeous.Tikunaru hodo ni.The time is running out.Ho…"
+    },
+    {
+      "start": 1572.664,
+      "track": null,
+      "text": "伝えに変え。Take a look."
+    },
+    {
+      "start": 1685.944,
+      "track": null,
+      "text": "But you picture.Let me stand.This.Just.I'll save you a seat.Next to me.The table."
+    },
+    {
+      "start": 1746.232,
+      "track": null,
+      "text": "That you.Down our corridor.You find.Tell me, are you with me?The world.To stay.Just.I'll save you a seat."
+    },
+    {
+      "start": 1808.024,
+      "track": null,
+      "text": "I'll save you a seat."
+    },
+    {
+      "start": 1833.176,
+      "track": null,
+      "text": "Save you a seat.Next to me.At the table, hope you're proud.What you see.Watching.The angel."
+    },
+    {
+      "start": 1903.224,
+      "track": 6,
+      "text": "Not so long."
+    },
+    {
+      "start": 2061.336,
+      "track": null,
+      "text": "Yesterday."
+    },
+    {
+      "start": 2149.688,
+      "track": null,
+      "text": "Time machine, I'm on it.Tick tack, tick tick.Kissed away the memories.Hear Music.すべてなかったこと。"
+    },
+    {
+      "start": 2189.624,
+      "track": null,
+      "text": "A season that you will not.Said.I just wanna.There.Can."
+    },
+    {
+      "start": 2256.184,
+      "track": null,
+      "text": "No, no"
+    },
+    {
+      "start": 2442.232,
+      "track": 8,
+      "text": "Screaming at the world.Baby, why'd you go away? I'm still your girl.Holding on too tight.Head up in the clouds.Heaven on…"
+    },
+    {
+      "start": 2513.72,
+      "track": null,
+      "text": "Bird."
+    },
+    {
+      "start": 2579.0,
+      "track": null,
+      "text": "Stay.This."
+    },
+    {
+      "start": 2654.584,
+      "track": 9,
+      "text": "Ah.I love you.The.Madam.Dice.No.Casually.So.Sakamishikute.あの頃は。何も。"
+    },
+    {
+      "start": 3028.856,
+      "track": null,
+      "text": "Mains dans les poches et les poches vides, vides d'y penser.Je voyais pas tout ça finir les yeux.Elle est pas moche, moc…"
+    },
+    {
+      "start": 3093.56,
+      "track": null,
+      "text": "Dommage, on semblait.Heureux.On some days.Vous pouvez me juger malhabile, je vous rejoindrais.Mais ne me dites pas diffi…"
+    },
+    {
+      "start": 3249.656,
+      "track": null,
+      "text": "Hear Music."
+    }
+  ]
+}

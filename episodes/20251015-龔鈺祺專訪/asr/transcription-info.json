@@ -1,0 +1,47 @@
+{
+  "file": "20251015星夜狂想曲-「龔鈺祺專訪」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3127.03,
+  "elapsed_sec": 155.0,
+  "rtf": 0.0496,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 8421.0,
+      "delta_mb": 8296.0
+    }
+  },
+  "segments": 416,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 50,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 421,
+    "min_dur": 0.16,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2922.4
+    ]
+  },
+  "full_stats": {
+    "cues": 412,
+    "min_dur": 0.16,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2922.4
+    ]
+  },
+  "wall_sec": 168.7,
+  "generated_at": "2026-12-11 11:10:13"
+}

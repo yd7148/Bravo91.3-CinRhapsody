@@ -1,0 +1,47 @@
+{
+  "file": "20250716星夜狂想曲-「夏日節奏」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3231.89,
+  "elapsed_sec": 92.2,
+  "rtf": 0.0285,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 125.0,
+      "peak_mb": 7683.0,
+      "delta_mb": 7558.0
+    }
+  },
+  "segments": 246,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 79,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 166,
+    "min_dur": 0.32,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2917.0
+    ]
+  },
+  "full_stats": {
+    "cues": 237,
+    "min_dur": 0.06,
+    "max_dur": 7.84,
+    "span": [
+      21.3,
+      2917.0
+    ]
+  },
+  "wall_sec": 105.5,
+  "generated_at": "2026-12-11 11:30:25"
+}

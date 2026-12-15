@@ -1,0 +1,47 @@
+{
+  "file": "20261111星夜狂想曲-「歐洲配樂家之夜」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3181.22,
+  "elapsed_sec": 78.56,
+  "rtf": 0.0247,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 7623.0,
+      "delta_mb": 7509.0
+    }
+  },
+  "segments": 185,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 82,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 115,
+    "min_dur": 0.17,
+    "max_dur": 7.52,
+    "span": [
+      21.3,
+      2694.0
+    ]
+  },
+  "full_stats": {
+    "cues": 180,
+    "min_dur": 0.04,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2694.0
+    ]
+  },
+  "wall_sec": 92.3,
+  "generated_at": "2026-12-11 09:39:05"
+}

@@ -1,0 +1,202 @@
+{
+  "date": "20261118",
+  "theme": "Glass Heart",
+  "host": "李欣芸",
+  "airtime": "每週三 19:00-20:00",
+  "source": {
+    "song_id": "30579",
+    "page_url": "https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=30579",
+    "program_url": "https://bravo913.com.tw/index.php?route=choice/program_detail&choice_program_id=133",
+    "mp3_title": "20261118星夜狂想曲-「Glass Heart」",
+    "program_line": "李欣芸 - 20261118星夜狂想曲-「Glass Heart」 11/18 星夜狂想曲「Glass Heart」"
+  },
+  "youtube": {
+    "url": "",
+    "playlist": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLHtyBMfc3Hq0"
+  },
+  "github": {
+    "repo": "https://github.com/yd7148/Bravo91.3-CinRhapsody",
+    "path": "episodes/20261118-Glass Heart"
+  },
+  "summary": "你現在收聽的是《星夜狂想曲》，我是李欣芸。嗯，前一陣子暑假追了蠻多的劇，嗯，但是有一部劇呢，我覺得它的原聲帶，它的當中的歌曲是非介紹不可的哈。呃，其實我觀察這部劇已經很久了，其實只要跟音樂相關的劇呢，我都會很有興趣，更何況這部劇呢是在講一個樂團，好，就是從這個樂團整個呃發展崛起，然後到中間很多呃這個樂手團員們互相的感情交流也好啊，吵架也好，整個成長的故事，哇，這個只要玩過團的人一定都非看不可吧？大家知道我在講哪一部嗎？或許有些聽眾朋友跟我一樣已經看過了這一部，呃，玻璃之心 Glass Heart 好，呃，裡面這個佐藤健。男主角就是曾經演過《初戀》吧，好，如果你們曾經看過滿島光跟佐藤健的這部劇，應該就知道這個男主角，呃，當然是很帥沒錯，但是呢，我看了這部劇，我才知道，哇，原來他在音樂上面也很有才華哎，而且呃，非常的有想法，所以呢，《Glass Heart》這部劇裡頭，居然佐藤健還擔任了這個製作，好，就是他為了求好心切，想要把這部片…",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Crystalline Echo",
+      "artist_zh": "TENBLANK",
+      "artist_en": "TENBLANK",
+      "album_zh": "玻璃之心影集原聲帶",
+      "album_en": "Glass Heart OST",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 2,
+      "title": "Citrus",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 3,
+      "title": "Unbroken",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 4,
+      "title": "A Song For Us To Sing",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 5,
+      "title": "Lucky Me",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 6,
+      "title": "Glass Heart",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "02:54",
+      "lyrics_excerpt": "確かに觸れたはずなのに夢か映つつ仕分け作業。そもそもどれだけの意味があるんだっけ？雨粒たちが僕らの理解など遙か遠いを。This day, this life, I'm holding on. Maybe it's enough. Maybe…"
+    },
+    {
+      "n": 7,
+      "title": "Forever Eve",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    },
+    {
+      "n": 8,
+      "title": "Chasing Blurry Lines",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "34:56",
+      "lyrics_excerpt": "Set the.Just because the things.I'll have you"
+    },
+    {
+      "n": 9,
+      "title": "Play Out Loud",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "38:45",
+      "lyrics_excerpt": "Glass Heart.So no so-called, we got together.He makes every day a dream.I'll keep on running"
+    },
+    {
+      "n": 10,
+      "title": "Matrix",
+      "artist_zh": "",
+      "artist_en": "",
+      "album_zh": "",
+      "album_en": "",
+      "lyric_time": "",
+      "lyrics_excerpt": ""
+    }
+  ],
+  "music_blocks": [
+    {
+      "start": 174.68,
+      "track": 5,
+      "text": "確かに觸れたはずなのに夢か映つつ仕分け作業。そもそもどれだけの意味があるんだっけ？雨粒たちが僕らの理解など遙か遠いを。This day, this life, I'm holding on. Maybe it's enough. Maybe…"
+    },
+    {
+      "start": 230.328,
+      "track": null,
+      "text": "So, how do I put it?"
+    },
+    {
+      "start": 275.928,
+      "track": null,
+      "text": "Glass Heart."
+    },
+    {
+      "start": 717.4639999999999,
+      "track": 5,
+      "text": "Glass Heart.The strange part about you."
+    },
+    {
+      "start": 961.912,
+      "track": null,
+      "text": "Kimmy.Tochikaku de.Dinah.I want to feel your glass heart.I stare so.Kimi to utatte dainaru.Glass Heart.Hear Music.I'm fa…"
+    },
+    {
+      "start": 1061.656,
+      "track": null,
+      "text": "She's a."
+    },
+    {
+      "start": 1282.072,
+      "track": null,
+      "text": "If the hell.Glass Heart。Pride.Of the dark.The loved.Never lost, never paid. Don't know the cost.Looked at all and left a…"
+    },
+    {
+      "start": 1821.016,
+      "track": 5,
+      "text": "Uta ga kikoeta.So.Glass Heart.Kimi no arashi.A glass heart.ただの偶然と。心が処理する間もなく。Your sound flowed into the gaps in my heart…"
+    },
+    {
+      "start": 1906.776,
+      "track": null,
+      "text": "Glass Heart.なぜか不安。Glass Heart.I lost it."
+    },
+    {
+      "start": 2096.92,
+      "track": 7,
+      "text": "Set the.Just because the things.I'll have you."
+    },
+    {
+      "start": 2191.448,
+      "track": null,
+      "text": "Glass Heart.いつも君がいた君の。On the other side."
+    },
+    {
+      "start": 2325.592,
+      "track": 8,
+      "text": "Glass Heart.So no so-called, we got together.He makes every day a dream.I'll keep on running."
+    },
+    {
+      "start": 2423.384,
+      "track": null,
+      "text": "Glass heart.A glass heart.Another kind of glass heart."
+    },
+    {
+      "start": 2602.2,
+      "track": null,
+      "text": "So, I'll sing again. I don't know how to make you stop. Now, I don't know the answer. It's not a glass heart.Much respec…"
+    },
+    {
+      "start": 2698.584,
+      "track": null,
+      "text": "On your heart."
+    }
+  ]
+}

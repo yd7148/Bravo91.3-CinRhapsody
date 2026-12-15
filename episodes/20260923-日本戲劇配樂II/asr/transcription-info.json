@@ -1,0 +1,47 @@
+{
+  "file": "20260923星夜狂想曲-「日本戲劇配樂II」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3337.68,
+  "elapsed_sec": 74.83,
+  "rtf": 0.0224,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 114.0,
+      "peak_mb": 8137.0,
+      "delta_mb": 8023.0
+    }
+  },
+  "segments": 174,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 83,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 129,
+    "min_dur": 0.16,
+    "max_dur": 7.92,
+    "span": [
+      21.3,
+      2999.0
+    ]
+  },
+  "full_stats": {
+    "cues": 167,
+    "min_dur": 0.06,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2999.0
+    ]
+  },
+  "wall_sec": 88.3,
+  "generated_at": "2026-12-11 09:49:28"
+}

@@ -1,0 +1,47 @@
+{
+  "file": "20251231星夜狂想曲-「New Beginnings」.mp3",
+  "status": "ok",
+  "model": "Qwen3-ASR-1.7B",
+  "engine": "qwen-asr+vad",
+  "audio_duration": 3120.38,
+  "elapsed_sec": 82.6,
+  "rtf": 0.0265,
+  "vram_peak_mb": {
+    "0": {
+      "baseline_mb": 14793.0,
+      "peak_mb": 14793.0,
+      "delta_mb": 0.0
+    },
+    "1": {
+      "baseline_mb": 419.0,
+      "peak_mb": 8345.0,
+      "delta_mb": 7926.0
+    }
+  },
+  "segments": 215,
+  "device": "cuda:1",
+  "ast_device": "cuda:0",
+  "context_chars": 89,
+  "host_srt_problems": [],
+  "full_srt_problems": [],
+  "host_stats": {
+    "cues": 127,
+    "min_dur": 0.4,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2761.6
+    ]
+  },
+  "full_stats": {
+    "cues": 209,
+    "min_dur": 0.18,
+    "max_dur": 7.96,
+    "span": [
+      21.3,
+      2871.5
+    ]
+  },
+  "wall_sec": 96.2,
+  "generated_at": "2026-12-11 10:52:30"
+}
