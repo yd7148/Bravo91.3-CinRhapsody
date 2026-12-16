@@ -3,7 +3,7 @@
 - 主持人：李欣芸
 - 播出：BRAVO FM91.3，每週三 19:00-20:00
 - 原始節目頁：https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28275
-- YouTube：（上傳後補上）
+- YouTube：https://www.youtube.com/watch?v=M8MlRBh5log
 - 播放清單：Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody
 - 影片檔：`20250326-在流行音樂當中的古典樂.mp4`
 

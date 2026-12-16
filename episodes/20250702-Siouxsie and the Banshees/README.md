@@ -3,7 +3,7 @@
 - 主持人：李欣芸
 - 播出：BRAVO FM91.3，每週三 19:00-20:00
 - 原始節目頁：https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=28668
-- YouTube：（上傳後補上）
+- YouTube：https://www.youtube.com/watch?v=b1hOxYF7fp8
 - 播放清單：Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody
 - 影片檔：`20250702-Siouxsie and the Banshees.mp4`
 
