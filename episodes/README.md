@@ -2,7 +2,7 @@
 
 | # | 日期 | 主題 | 曲目 | YouTube | GitHub |
 |---|---|---|---|---|---|
-| 1 | 20261209 | Hear Music | 12 | - | [資料](https://github.com/yd7148/Bravo91.3-CinRhapsody/tree/main/episodes/20261209-Hear%20Music) |
+| 1 | 20261209 | Hear Music | 12 | [影片](https://www.youtube.com/watch?v=4TVNIZd3Ljc) | [資料](https://github.com/yd7148/Bravo91.3-CinRhapsody/tree/main/episodes/20261209-Hear%20Music) |
 | 2 | 20261202 | 2026西洋新曲快報 | 13 | - | [資料](https://github.com/yd7148/Bravo91.3-CinRhapsody/tree/main/episodes/20261202-2026%E8%A5%BF%E6%B4%8B%E6%96%B0%E6%9B%B2%E5%BF%AB%E5%A0%B1) |
 | 3 | 20261125 | Diana Krall | 12 | - | [資料](https://github.com/yd7148/Bravo91.3-CinRhapsody/tree/main/episodes/20261125-Diana%20Krall) |
 | 4 | 20261118 | Glass Heart | 10 | - | [資料](https://github.com/yd7148/Bravo91.3-CinRhapsody/tree/main/episodes/20261118-Glass%20Heart) |
