@@ -270,13 +270,13 @@
     }
   ],
   "bilibili": {
-    "bvid": "",
-    "url": "",
+    "bvid": "BV1Q8UtzKEWc",
+    "url": "https://www.bilibili.com/video/BV1Q8UtzKEWc",
     "favlist": "星夜狂想曲-李欣芸CinRhapsody",
     "favlist_url": "https://space.bilibili.com/108162664/favlist?fid=4906983864&ftype=create",
     "playlist_full_name": "Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody",
     "partition": "音樂 (human_type2=1003)",
     "copyright": "转载 (copyright=2)",
-    "status": "pending"
+    "status": "done"
   }
 }

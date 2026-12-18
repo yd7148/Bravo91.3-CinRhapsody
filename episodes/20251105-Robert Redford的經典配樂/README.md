@@ -4,7 +4,7 @@
 - 播出：BRAVO FM91.3，每週三 19:00-20:00
 - 原始節目頁：https://bravo913.com.tw/index.php?route=choice/program_detail_song&choice_program_song_id=29142
 - YouTube：https://www.youtube.com/watch?v=NSdMHQwi9DM
-- Bilibili：尚未上傳（收藏夾「星夜狂想曲-李欣芸CinRhapsody」：https://space.bilibili.com/108162664/favlist?fid=4906983864&ftype=create）
+- Bilibili：https://www.bilibili.com/video/BV1r4U4zJEmQ（收藏夾「星夜狂想曲-李欣芸CinRhapsody」：https://space.bilibili.com/108162664/favlist?fid=4906983864&ftype=create）
 - 播放清單：Bravo91.3-星夜狂想曲-李欣芸-CinRhapsody
 - 影片檔：`20251105-Robert Redford的經典配樂.mp4`
 
